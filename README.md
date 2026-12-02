@@ -645,7 +645,9 @@ repository, such as on a schedule or when you push. This repository has two **wo
 
 Each run starts on a fresh, empty computer, so the job monitor workflow installs Python,
 the packages and a browser, runs `job_monitor.py`, and then **saves `state.json` (and
-`left_out.md`) to the `monitor-state` branch**. That file is how the next run knows which
+`left_out.md`) to the `monitor-state` branch**, gzipped there as `state.json.gz` (about a seventh
+of the size: 41 MB became 6 MB in Dec 2026, far from GitHub's 100 MB limit for a file; to read it,
+download and gunzip it). That file is how the next run knows which
 postings you've already seen and which are waiting to be emailed. The branch always holds a
 single commit, which each run replaces, so it doesn't fill the history, and `main` only
 changes when you change it. To read the full left-out list, open `left_out.md` on that branch
@@ -845,7 +847,7 @@ run that uses the `monitor-state` branch; after that it isn't used or updated.
 | `config_all.json` | Shipped settings; used by default (see step 2) |
 | `targets/*.json` | The companies and lists `config_all.json` checks (big tech, new-grad lists, startups) |
 | `config.json` | Your own settings; use it with `--config config.json` if `config_all.json` exists |
-| `state.json` | Postings already seen, and those waiting to be emailed (auto-managed, don't edit; on GitHub it lives on the `monitor-state` branch) |
+| `state.json` | Postings already seen, and those waiting to be emailed (auto-managed, don't edit; on GitHub it lives on the `monitor-state` branch, gzipped as `state.json.gz`) |
 | `left_out.md` | Every posting the filters left out in the last 7 days (auto-managed; on the `monitor-state` branch) |
 | `boards.md` | Every startup and mid-size company job board checked (auto-managed; on the `monitor-state` branch) |
 | `.github/workflows/` | The GitHub Actions workflows (job monitor and tests) |
