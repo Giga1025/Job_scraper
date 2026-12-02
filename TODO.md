@@ -57,9 +57,8 @@ Jobright aren't needed.
 
 ## Fewer wrong roles
 - [x] **Old roles from the lists** (Dec 2026): a list row first seen is emailed only if the list dates
-      it within `new_within_days` (7), and only if its company's board, checked since before today,
-      didn't already have it without emailing it; the others go to the left-out section with the
-      reason. Possible later: use the company board's own posting date where we read the board.
+      it within `new_within_days` (7), and only if its company's board didn't already have it at its
+      first check a week or more ago; the others go to the left-out section with the reason. Possible later: use the company board's own posting date where we read the board.
 - [ ] **Filter clean-up**: SmartRecruiters' big non-tech employers bring non-software roles through
       loose title words ("Back End" night shift, CNC programmer, sales representative for
       infrastructure, curriculum developer, civil and environmental engineers). Decide on postdocs.

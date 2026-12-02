@@ -2954,26 +2954,73 @@ class ListRowAgeTests(MonitorTestCase):
         # Without new_within_days, a row first seen is new whatever its date (as before).
         self.assertEqual(self.run_list(*rows, simplify_row("Delta", "Data Engineer", days_ago=60), new_within_days=None), ["Data Engineer"])
 
-    def test_a_row_its_company_board_saw_before_today_is_listed_as_left_out(self):
-        self.pages[GH_ACME] = gh_dated((1, "Software Engineer", 30), (2, "Backend Software Engineer", 20), (3, "ML Engineer", 25))
+    def test_a_row_its_company_board_had_at_its_first_check_a_week_ago_is_listed_as_left_out(self):
+        self.pages[GH_ACME] = gh_dated((1, "Software Engineer", 30), (2, "Backend Software Engineer", 20), (3, "ML Engineer", 25),
+                                       (6, "Associate Developer", 22), (7, "Platform Software Engineer", 26))
         first = simplify_row("Acme", "Software Engineer", url=gh_link(1), days_ago=1)
         self.run_list(first, boards=True)
-        self.run_list(first, boards=True)  # (the list links Acme's board: its first check records all three, too old to email)
-        known = self.saved_state()[jm.BOARDS_KEY]
-        self.assertEqual([i["url"] for i in known["known"].values()], [GH_ACME])
-        late = simplify_row("Acme", "Backend Software Engineer", url=gh_link(2), days_ago=1)
-        # Caught up today: its record may come from a first check this list set off, so the list decides (as before).
-        self.assertEqual(self.run_list(first, late, boards=True), ["Backend Software Engineer"])
-        # Caught up before today: the board saw the role earlier and didn't email it, so it's listed as left out.
-        meta = self.saved_state()[jm.BOARDS_KEY]
-        for info in meta["known"].values():
-            info["caught_up"] = (datetime.now() - timedelta(days=2)).date().isoformat()
-        jm.save_state({}, boards=meta)
-        newer = simplify_row("Acme", "ML Engineer", url=gh_link(3), days_ago=1)
-        fresh = simplify_row("Acme", "Data Engineer", url=gh_link(4), days_ago=1)  # (not on the board yet: the list's is new)
-        self.assertEqual(self.run_list(first, late, newer, fresh, boards=True), ["Data Engineer"])
-        self.assertIn("ML Engineer", [t for titles in self.left_out.values() for t in titles])
-        self.assertEqual(self.left_out_summary["by_reason"].get("seen on its company board"), 1)
+        self.run_list(first, boards=True)  # (the list links Acme's board: its first check records them all, too old to email)
+        self.assertEqual([i["url"] for i in self.saved_state()[jm.BOARDS_KEY]["known"].values()], [GH_ACME])
+        listed = [first]
+
+        def show(n, title, caught_up_days_ago):
+            meta = self.saved_state()[jm.BOARDS_KEY]
+            for info in meta["known"].values():
+                info["caught_up"] = (datetime.now() - timedelta(days=caught_up_days_ago)).date().isoformat()
+            jm.save_state({}, boards=meta)
+            listed.append(simplify_row("Acme", title, url=gh_link(n), days_ago=1))
+            return self.run_list(*listed, boards=True)
+        # Its first check was today, or 3 days ago: the role may be newer than a week, so the list decides (as before).
+        self.assertEqual(show(2, "Backend Software Engineer", 0), ["Backend Software Engineer"])
+        self.assertEqual(show(3, "ML Engineer", 3), ["ML Engineer"])
+        # A week or more ago, and the board would have emailed the title: it was there then, so it's that old.
+        self.assertEqual(show(7, "Platform Software Engineer", 8), [])
+        logged = [(r.get("title"), r.get("reason", "")[:25]) for r in self.saved_state().get("_left_out_log") or []]
+        self.assertIn(("Platform Software Engineer", "seen on its company board"), logged)
+        # But a title the board's own filters leave out (no "software" or "engineer") says nothing about its age.
+        self.assertEqual(show(6, "Associate Developer", 8), ["Associate Developer"])
+        # Nor does a role not on the board (not read there yet): the list's is new.
+        self.assertEqual(show(4, "Data Engineer", 8), ["Data Engineer"])
+
+    def test_a_row_listed_as_old_doesnt_hide_another_lists_posting_by_title(self):
+        self.pages[SPEEDY_URL] = "## x\n"
+        lists = lambda: [target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"],
+                                max_age_days=90, new_within_days=7),
+                         target(name="speedyapply New Grad SWE", url=SPEEDY_URL, mode="feed", format="speedyapply", max_age_days=120,
+                                new_within_days=7)]
+        run = lambda: sorted(t for v in self.run_monitor(lists(), email=WORKING_EMAIL, role_filter=REPO_ROLE_FILTER, us_only=True)[1].values() for t in v)
+        self.pages[SIMPLIFY_URL] = json.dumps([simplify_row("Beta", "Software Engineer I", days_ago=1)])
+        run()
+        self.pages[SIMPLIFY_URL] = json.dumps([simplify_row("Beta", "Software Engineer I", days_ago=1),
+                                               simplify_row("Beta", "Backend Software Engineer", days_ago=40)])
+        self.assertEqual(run(), [])  # (old: left out)
+        # The other list then shows a posting with the old one's company and title, under another link and dated
+        # yesterday: it isn't hidden by the old one (which you weren't shown), so it's judged on its own.
+        self.pages[SPEEDY_URL] = ("| Company | Position | Location | Posting | Age |\n|---|---|---|---|---|\n"
+                                  '| Beta | Backend Software Engineer | NYC, NY | <a href="https://jobs.lever.co/beta/' + "1" * 8 + '-1111-2222-3333-444444444444">Apply</a> | 1d |\n')
+        self.assertEqual(run(), ["Backend Software Engineer"])
+
+    def test_another_citys_posting_of_a_workday_requisition_isnt_the_same_role(self):
+        # Workday posts one requisition per city (..._R-123 and ..._R-123-1): the board recording another city's
+        # posting (outside the US, say) says nothing about the list's.
+        mine = "https://acme.wd1.myworkdayjobs.com/en-US/External/job/Austin-TX/Software-Engineer_R-123"
+        theirs = "https://acme.wd1.myworkdayjobs.com/en-US/External/job/Toronto-ON/Software-Engineer_R-123-1"
+        site = jm.board_api_url(mine)[1]
+        info = {"url": site, "name": "Acme", "caught_up": (datetime.now() - timedelta(days=10)).date().isoformat()}
+        meta = {"known": {jm._registry_key(site): info}}
+        board = {"url": site, "name": "Acme", "_tech_titles": None, "_skip_titles": None}
+        job = {"title": "Software Engineer", "url": mine, "posted": datetime.now(timezone.utc).isoformat()}
+        self.assertTrue(jm.job_keys(mine) & jm.job_keys(theirs))  # (one requisition)
+        self.assertFalse(jm._seen_on_its_board(job, {site: [{"url": theirs}]}, meta, {site: board}, None, 7, {}))
+        self.assertTrue(jm._seen_on_its_board(job, {site: [{"url": mine}]}, meta, {site: board}, None, 7, {}) or
+                        not jm._posting_ids(mine))  # (the same posting would count, where its link names one)
+
+    def test_a_simplify_row_with_an_impossible_date_is_skipped_alone(self):
+        self.pages[SIMPLIFY_URL] = json.dumps([simplify_row("Acme", "Software Engineer", days_ago=1),
+                                               {**simplify_row("Beta", "Data Engineer"), "date_posted": 1.8e18},
+                                               {**simplify_row("Gamma", "ML Engineer"), "date_posted": float("inf")}])
+        jobs = jm.fetch_feed_jobs(target(url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"], max_age_days=90))
+        self.assertEqual([j["title"] for j in jobs], ["Software Engineer"])
 
 
 def gh_redirect(board, job):

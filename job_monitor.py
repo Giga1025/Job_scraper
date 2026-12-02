@@ -1351,6 +1351,10 @@ def _read_simplify_feed(resp, target: dict, max_age_days: float) -> list[dict]:
         posted = row.get("date_posted")
         if not isinstance(posted, (int, float)) or posted < cutoff:
             continue
+        try:
+            posted_iso = datetime.fromtimestamp(posted, timezone.utc).isoformat(timespec="seconds")
+        except (ValueError, OverflowError, OSError):
+            continue  # (a date no time can have: milliseconds, inf, NaN)
         title, url = _to_text(row.get("title")), _to_text(row.get("url"))
         if not title or not url.startswith(("http://", "https://")):
             continue
@@ -1360,7 +1364,7 @@ def _read_simplify_feed(resp, target: dict, max_age_days: float) -> list[dict]:
             "url": url,
             "company": _to_text(row.get("company_name"))[:120],
             "location": "; ".join(locations)[:300],
-            "posted": datetime.fromtimestamp(posted, timezone.utc).isoformat(timespec="seconds"),  # (the list's date)
+            "posted": posted_iso,  # (the list's date)
         }
         if not row.get("active"):
             job["listed"] = False
@@ -3340,6 +3344,9 @@ def _workday_place_wanted(target: dict, keywords: list[str], role_patterns: dict
         and bool(split_new_jobs([job], keywords, role_patterns)[0])
 
 
+OLD_MARK = "old"  # a list's row listed as left out for its age (old, or seen on its company board): not one you were shown
+
+
 def _feed_new_within_days(target: dict) -> float | None:
     """A list's "new_within_days": how recent (by the list's own date) a row first seen must be to be emailed."""
     try:
@@ -3349,20 +3356,27 @@ def _feed_new_within_days(target: dict) -> float | None:
     return days if days > 0 else None
 
 
-def _seen_on_its_board(job: dict, state: dict, meta: dict, cache: dict) -> bool:
-    """Whether the company job board a list's posting links to (one in the registry, caught up before
-    today, so its record isn't from a first check this list's row set off) recorded the posting
-    without emailing it: a role a list shows only now that its company's board saw earlier was old
-    there, or left out by its filters. cache: board URL -> the job_keys of its unemailed records."""
+def _seen_on_its_board(job: dict, state: dict, meta: dict, boards: dict, role_patterns, days: float, cache: dict) -> bool:
+    """Whether a list's posting is a role its company's job board had when the board was first checked,
+    at least `days` (new_within_days) ago, so it was that old: the board the posting links to (boards:
+    this run's board targets by URL) recorded the same posting (_posting_ids: not a Workday requisition
+    shared with other cities) without emailing it, and would have emailed its title (its tech_titles
+    and the like: a record it left out by its own filters says nothing about the role's age; after its
+    first check a board emails every new posting it wants, so an unemailed record it would want is from
+    that first check). cache: board URL -> the _posting_ids of its unemailed records."""
     board = board_api_url(job["url"])
     info = meta.get("known", {}).get(_registry_key(board[1])) if board else None
-    if not isinstance(info, dict) or not str(info.get("caught_up") or "9") < datetime.now().date().isoformat():
+    target = boards.get(info.get("url")) if isinstance(info, dict) else None
+    if target is None or not job.get("posted"):
         return False
-    url = info.get("url")
+    cutoff = (datetime.now() - timedelta(days=days)).date().isoformat()
+    if not str(info.get("caught_up") or "9") <= cutoff or not _title_wanted(target, job, role_patterns):
+        return False
+    url = target["url"]
     if url not in cache:
         cache[url] = {key for row in state.get(url) or [] if isinstance(row, dict) and isinstance(row.get("url"), str)
-                      and not row.get(REPORTED_MARK) for key in job_keys(row["url"])}
-    return bool(job_keys(job["url"]) & cache[url])
+                      and not row.get(REPORTED_MARK) for key in _posting_ids(row["url"])}
+    return bool(_posting_ids(job["url"]) & cache[url])
 
 
 def check_target(
@@ -3597,7 +3611,8 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
     new_matches: list[dict] = []
     new_left_out: list[dict] = []
     first_checks: set[str] = set()
-    board_seen: dict = {}  # (each board's unemailed records' job_keys, for _seen_on_its_board)
+    board_seen: dict = {}  # (each board's unemailed records' _posting_ids, for _seen_on_its_board)
+    boards_by_url = {b["url"]: b for b in board_targets}
     # Your entries that couldn't be read or found nothing (state[HEALTH_KEY]), and this run's news.
     health = state.get(HEALTH_KEY) if isinstance(state.get(HEALTH_KEY), dict) else {}
     health_updates: dict = {}
@@ -3675,14 +3690,21 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         if is_feed:
             new_jobs, left_out = (_drop_repeats(jobs, state, url, feed_urls, seen_board_urls) for jobs in (new_jobs, left_out))
             if new_jobs and _feed_new_within_days(target):
-                # (a role its company's board saw before today and didn't email: old there, or left out by its filters)
-                seen = [j for j in new_jobs if _seen_on_its_board(j, state, board_meta, board_seen)]
+                # (a role its company's board already had when first checked, a week or more ago: that old)
+                seen = [j for j in new_jobs if _seen_on_its_board(j, state, board_meta, boards_by_url, role_patterns,
+                                                                  _feed_new_within_days(target), board_seen)]
                 if seen:
-                    log.info(f"  [boards] {len(seen)} of them were on their company's board before today, not emailed there")
+                    log.info(f"  [boards] {len(seen)} of them were on their company's board when it was first checked")
                     seen_ids = {id(j) for j in seen}
                     new_jobs = [j for j in new_jobs if id(j) not in seen_ids]
-                    left_out = left_out + [{**j, "reason": "seen on its company board (before today, not emailed there)"}
-                                           for j in seen]
+                    left_out = left_out + [{**j, "reason": "seen on its company board (there at its first check, "
+                                                           f"{_feed_new_within_days(target):g}+ days ago)"} for j in seen]
+            # (a row moved to left out for its age isn't one you were shown: _drop_repeats doesn't match other
+            # lists' postings to it by title)
+            old_ids = {compute_job_id(j) for j in left_out if str(j.get("reason", "")).startswith(("old", "seen on its company board"))}
+            if old_ids and isinstance(state.get(url), list):
+                state[url] = [{**j, OLD_MARK: True} if isinstance(j, dict) and isinstance(j.get("url"), str)
+                              and compute_job_id(j) in old_ids else j for j in state[url]]
         elif is_board:
             # A board's left-out postings aren't listed (see below), so only its matches are checked.
             new_jobs, left_out = _drop_repeats(new_jobs, state, url, feed_urls, seen_board_urls, match_titles=False), []
@@ -4099,7 +4121,8 @@ def _drop_repeats(jobs: list[dict], state: dict, current_url: str, feed_urls: se
             known_keys |= keys
             if job.get(REPORTED_MARK) and job.get(GREENHOUSE_JOB_KEY):
                 shown_jobs.add(str(job[GREENHOUSE_JOB_KEY]))
-            if match_titles and url in feed_urls and url != current_url and str(job.get("first_seen", "")) >= cutoff:
+            if match_titles and url in feed_urls and url != current_url and str(job.get("first_seen", "")) >= cutoff \
+                    and not job.get(OLD_MARK):
                 known_titles.add((company_key(job.get("company")), _title_key(job.get("title"))))
     fresh = []
     for job in jobs:

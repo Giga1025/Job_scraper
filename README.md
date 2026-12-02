@@ -165,9 +165,12 @@ They live in `targets/new_grad_lists.json`. Each feed remembers every posting it
 `new_within_days` (7): the lists add many roles late, some a month or more after they went up
 (in Nov 2026 about 17 a day across the three lists were over a week old). A row the list dates
 further back is listed in the email's left-out section and `left_out.md` as "old (posted
-...)", not emailed. So is a row its company's job board (one the monitor has checked since
-before today) already had without emailing it: the board saw the role earlier and found it
-old, or left it out by its filters ("seen on its company board"). Closed postings are remembered
+...)", not emailed. So is a row its company's job board already had when the board was first
+checked, a week or more ago, without emailing it ("seen on its company board"): the role is at
+least that old, whatever the list's date says. Only a title the board would have emailed counts
+(one its own title filter skips says nothing about the role's age), and only the same posting
+(not another city's posting of one Workday requisition). A row listed as left out this way
+doesn't hide another list's posting with the same title. Closed postings are remembered
 too but never emailed, so one that is re-opened doesn't come back as new. A posting that was already found,
 by a company's own entry or another feed, isn't emailed again, even under a different link:
 the job number in the link (Greenhouse, Ashby, Lever, Workday) is compared, and feeds are also
