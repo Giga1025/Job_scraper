@@ -161,8 +161,13 @@ company ("Clay (via SimplifyJobs New Grad)"). `config_all.json` uses three:
 | [speedyapply 2027 SWE](https://github.com/speedyapply/2027-SWE-College-Jobs) and [AI](https://github.com/speedyapply/2027-AI-College-Jobs) | `speedyapply` | the tables in `NEW_GRAD_USA.md` |
 
 They live in `targets/new_grad_lists.json`. Each feed remembers every posting it has listed in the last `max_age_days` (90 for Simplify,
-120 for speedyapply) and emails a link it hasn't seen before, whatever its posting date:
-Simplify often adds a posting days or weeks after it went up. Closed postings are remembered
+120 for speedyapply), and emails a link it hasn't seen before only if the list dates it within
+`new_within_days` (7): the lists add many roles late, some a month or more after they went up
+(in Nov 2026 about 17 a day across the three lists were over a week old). A row the list dates
+further back is listed in the email's left-out section and `left_out.md` as "old (posted
+...)", not emailed. So is a row its company's job board (one the monitor has checked since
+before today) already had without emailing it: the board saw the role earlier and found it
+old, or left it out by its filters ("seen on its company board"). Closed postings are remembered
 too but never emailed, so one that is re-opened doesn't come back as new. A posting that was already found,
 by a company's own entry or another feed, isn't emailed again, even under a different link:
 the job number in the link (Greenhouse, Ashby, Lever, Workday) is compared, and feeds are also

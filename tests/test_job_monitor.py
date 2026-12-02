@@ -2012,6 +2012,8 @@ class FeedTests(MonitorTestCase):
         self.pages[SPEEDY_URL] = SPEEDY_MD
         jobs = jm.fetch_feed_jobs(target(url=SPEEDY_URL, mode="feed", format="speedyapply", max_age_days=7))
         self.assertEqual({j.pop("first_seen") for j in jobs}, {datetime.now().date().isoformat()})
+        # (each row's date, from its Age: the list's own date)
+        self.assertEqual([(datetime.now(timezone.utc) - datetime.fromisoformat(j.pop("posted"))).days for j in jobs], [1, 2])
         self.assertEqual(jobs, [
             {"title": "Software Engineer - Test Frameworks & Tooling", "url": "https://careers.roblox.com/jobs/8229705?gh_jid=8229705",
              "company": "Roblox", "location": "San Mateo, CA"},
@@ -2922,6 +2924,56 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
                                   (5, "Data Engineer", self.now, "United States - Remote"))
         self.assertEqual(self.run_lists(companies=companies), {"Nuvo": ["Data Engineer"]})
         self.assertIn("1 Gem.", jm.boards_page_path().read_text())
+
+
+class ListRowAgeTests(MonitorTestCase):
+    """A list's rows first seen are emailed only if the list dates them recently, and only if their company's board
+    (checked since before today) didn't already have them without emailing them; the others are listed as left out."""
+
+    def run_list(self, *rows, new_within_days=7, boards=False):
+        self.pages[SIMPLIFY_URL] = json.dumps(list(rows))
+        feed = target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify",
+                      categories=["Software"], max_age_days=90, **({"new_within_days": new_within_days} if new_within_days else {}))
+        targets = [feed] + ([{"name": "Company job boards", "mode": "boards", "every_hours": 1, "catch_up_days": 3,
+                              "platforms": ["greenhouse"], "tech_titles": ["software", "engineer"]}] if boards else [])
+        reported = self.run_monitor(targets, email=WORKING_EMAIL, role_filter=REPO_ROLE_FILTER, us_only=True)[1]
+        return sorted(t for titles in reported.values() for t in titles)
+
+    def test_a_row_the_list_dates_long_ago_is_listed_as_left_out(self):
+        first = simplify_row("Acme", "Software Engineer I", days_ago=1)
+        self.run_list(first)
+        rows = [first, simplify_row("Acme", "Software Engineer II", days_ago=2),
+                simplify_row("Beta", "Backend Software Engineer", days_ago=40),  # (added to the list weeks late)
+                simplify_row("Gamma", "Senior Software Engineer", days_ago=40)]  # (left out for its level anyway)
+        self.assertEqual(self.run_list(*rows), ["Software Engineer II"])
+        self.assertIn("Backend Software Engineer", [t for titles in self.left_out.values() for t in titles])
+        self.assertEqual(self.left_out_summary["by_reason"].get("old"), 1)
+        saved = {r["title"]: r for r in self.saved_state()[SIMPLIFY_URL]}
+        self.assertEqual(len(saved), 4)  # (all remembered: an old row isn't emailed later either)
+        self.assertEqual(self.run_list(*rows), [])
+        # Without new_within_days, a row first seen is new whatever its date (as before).
+        self.assertEqual(self.run_list(*rows, simplify_row("Delta", "Data Engineer", days_ago=60), new_within_days=None), ["Data Engineer"])
+
+    def test_a_row_its_company_board_saw_before_today_is_listed_as_left_out(self):
+        self.pages[GH_ACME] = gh_dated((1, "Software Engineer", 30), (2, "Backend Software Engineer", 20), (3, "ML Engineer", 25))
+        first = simplify_row("Acme", "Software Engineer", url=gh_link(1), days_ago=1)
+        self.run_list(first, boards=True)
+        self.run_list(first, boards=True)  # (the list links Acme's board: its first check records all three, too old to email)
+        known = self.saved_state()[jm.BOARDS_KEY]
+        self.assertEqual([i["url"] for i in known["known"].values()], [GH_ACME])
+        late = simplify_row("Acme", "Backend Software Engineer", url=gh_link(2), days_ago=1)
+        # Caught up today: its record may come from a first check this list set off, so the list decides (as before).
+        self.assertEqual(self.run_list(first, late, boards=True), ["Backend Software Engineer"])
+        # Caught up before today: the board saw the role earlier and didn't email it, so it's listed as left out.
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        for info in meta["known"].values():
+            info["caught_up"] = (datetime.now() - timedelta(days=2)).date().isoformat()
+        jm.save_state({}, boards=meta)
+        newer = simplify_row("Acme", "ML Engineer", url=gh_link(3), days_ago=1)
+        fresh = simplify_row("Acme", "Data Engineer", url=gh_link(4), days_ago=1)  # (not on the board yet: the list's is new)
+        self.assertEqual(self.run_list(first, late, newer, fresh, boards=True), ["Data Engineer"])
+        self.assertIn("ML Engineer", [t for titles in self.left_out.values() for t in titles])
+        self.assertEqual(self.left_out_summary["by_reason"].get("seen on its company board"), 1)
 
 
 def gh_redirect(board, job):
