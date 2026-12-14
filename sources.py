@@ -40,7 +40,7 @@ DEFAULT_SUMMARY_HOUR = 14   # ...else once a UTC day, from this hour (8 AM US Ce
 
 PLATFORM_NAMES = {"greenhouse": "Greenhouse", "ashby": "Ashby", "lever": "Lever", "workable": "Workable",
                   "smartrecruiters": "SmartRecruiters", "oracle": "Oracle", "workday": "Workday",
-                  "jibe": "iCIMS (Jibe)", "rippling": "Rippling", "gem": "Gem"}
+                  "jibe": "iCIMS (Jibe)", "icims": "iCIMS", "rippling": "Rippling", "gem": "Gem"}
 
 
 def _when(stamp) -> datetime | None:

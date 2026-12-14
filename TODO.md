@@ -12,10 +12,13 @@ Jobright aren't needed.
       Jibe sites count a posting seen for the first time as new only if it went up in the last 7
       days (`_new_within_days`); check the emails for old Oracle postings, and give Oracle the
       same rule if they show up.
-- [ ] **iCIMS classic portals** (`*.icims.com`, about 340 in the lists, like Bank OZK's): no JSON
-      API; read the portal's search page (`/jobs/search?ss=1&in_iframe=1`, newest first) and the
-      JSON-LD on each new posting's page, in `boards/icims.py`. A portal whose company also has a
-      Jibe site is already covered (its postings have the same numbers).
+- [x] **iCIMS classic portals** (Dec 2026): about 390 portals the lists link (General Dynamics
+      Mission Systems, Charles Schwab, SAS, Rambus...), read whole from their search pages, with a
+      new posting's place and date from its own page where its card lacks them (`boards/icims.py`).
+      About 36 are covered by their company's Jibe site and skipped; Bank OZK's and VTG's portals
+      now lead to Jibe sites, which are added instead.
+- [ ] **Portals that lead elsewhere**: Atlassian's iCIMS portals now send visitors to
+      atlassian.com/company/careers (not a platform read here); find how that page lists jobs.
 - [x] **Workday**: about 37% of the lists' postings (about 1,340 company sites: about 640 from the
       new-grad lists, about 700 more from the internship list). Read through the headless browser
       when Workday refuses plain requests from GitHub's machines (since Nov 16), a few minutes per
@@ -44,8 +47,8 @@ Jobright aren't needed.
 - [x] **Rippling and Gem** (Nov 2026): about 180 Rippling boards the lists link, and Gem boards
       (Nuvo, Casap, 43North's companies, Albacore), read whole each hour (`boards/rippling.py`, `boards/gem.py`).
 - [ ] **Other job sites the lists link**: TikTok/ByteDance, Jobvite, BambooHR.
-- [ ] **Companies on job sites not read yet** (Nov 2026, from a list of companies to cover): iCIMS
-      classic portals (Bank OZK: see above), JazzHR (H2O.ai, SWJ Technology), Dayforce
+- [ ] **Companies on job sites not read yet** (Nov 2026, from a list of companies to cover):
+      JazzHR (H2O.ai, SWJ Technology), Dayforce
       (Interactive Brokers, Ultimus), Avature (Koch / Molex), SuccessFactors / Eightfold (NetApp),
       Recruitee (Aikido Security), Paylocity, UltiPro (Salk Institute), RippleHire (UST), and own
       sites (TCS, Mphasis, FullStack). JazzHR and Recruitee have public job APIs.

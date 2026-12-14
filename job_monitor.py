@@ -58,7 +58,7 @@ except ImportError:
 
 # Job-board readers live in the boards/ package, one module per job site.
 import sources
-from boards import gem, greenhouse, jibe, oracle, rippling, workable, workday
+from boards import gem, greenhouse, icims, jibe, oracle, rippling, workable, workday
 from boards.common import HEADERS, MONITOR_USER_AGENT, hours_since as _hours_since, posted_at as _posted_at
 
 # ---------------------------------------------------------------------------
@@ -1081,6 +1081,14 @@ def fetch_jibe_jobs(url: str, get_json=None) -> list[dict] | None:
     return None if jobs is None else _dedupe_jobs(jobs)
 
 
+def fetch_icims_jobs(url: str, get_json=None) -> list[dict] | None:
+    """https://<name>.icims.com/jobs/search?ss=1&in_iframe=1 : an iCIMS classic portal, read page by page
+    (boards/icims.py), with a new posting's place and date from its own page where its card lacks them."""
+    get_json = get_json or _board_get_json(None, {}, timeout=60, log_failures=True)
+    jobs = icims.read_portal(urlparse(url).netloc.lower(), lambda u: get_json(u, text=True))
+    return None if jobs is None else _dedupe_jobs(jobs)
+
+
 # Rippling boards being caught up this run (their first check): url -> which jobs need a date (set by run()),
 # the seconds spent asking for dates this run (all boards together, at most RIPPLING_DATING_SECONDS), whether
 # Rippling stopped answering this run (no more dates asked), and the boards whose dates couldn't all be had
@@ -1485,7 +1493,7 @@ def job_keys(url: str) -> set[tuple]:
         keys |= {("uuid", u) for u in _UUID_RE.findall(parsed.path)}
     if oracle.job_number(url):  # (host and requisition number, whatever the language or site in the link; GS and Uber's own links too)
         keys.add(("oracle",) + oracle.job_number(url))
-    for key in (jibe.job_key(url), gem.job_key(url)):  # (an iCIMS job by its customer, on any of its sites; a Gem post)
+    for key in (jibe.job_key(url), icims.job_key(url), gem.job_key(url)):  # (an iCIMS job by its customer, on any of its sites, or on its portal; a Gem post)
         if key:
             keys.add(key)
     if "myworkday" in host:
@@ -1521,6 +1529,7 @@ BOARD_MISSING_RETRY_HOURS = 24  # a board that answers 404 is tried again a day 
 # check (most answered "not modified"), two at a time, paced, sent under the monitor's own
 # name, and nothing more this run once it answers "too many requests" or refuses.
 SMARTRECRUITERS_WORKERS = 2
+ICIMS_WORKERS = 8            # iCIMS portals (each on its own host, read page by page) get readers of their own, alongside the rest
 SMARTRECRUITERS_DELAY_SECONDS = 1.0
 SMARTRECRUITERS_MAX_PAGES = 3          # more than one page only while a full page is all from the last few days
 SMARTRECRUITERS_RECENT_DAYS = 3
@@ -1572,6 +1581,8 @@ def board_api_url(job_url) -> tuple[str, str] | None:
         return ("gem", gem.api_url(board)) if board else None
     elif jibe.site_of(job_url):
         return "jibe", jibe.api_url(jibe.site_of(job_url))  # (an iCIMS Jibe site, on any domain: boards/jibe.py)
+    elif icims.portal_of(job_url):
+        return "icims", icims.api_url(icims.portal_of(job_url))  # (an iCIMS classic portal: boards/icims.py)
     else:
         return None
     return (platform, api.format(slug)) if _BOARD_SLUG.match(slug) else None
@@ -1608,6 +1619,8 @@ def _board_page(api_url: str) -> str:
         return oracle.page_url(api_url)
     if _board_platform(api_url) == "jibe":
         return jibe.page_url(api_url)
+    if _board_platform(api_url) == "icims":
+        return icims.page_url(api_url)
     if _board_platform(api_url) == "rippling":
         return rippling.page_url(api_url)
     if _board_platform(api_url) == "gem":
@@ -1627,6 +1640,8 @@ def _board_platform(api_url: str) -> str:
         return "oracle"
     if jibe.is_api_url(api_url):
         return "jibe"
+    if icims.is_api_url(api_url):
+        return "icims"
     if rippling.is_api_url(api_url):
         return "rippling"
     if gem.is_api_url(api_url):
@@ -1667,7 +1682,7 @@ def grow_board_registry(known: dict, links, via: str, today: str) -> int:
     for key in sorted(urls):
         slug = workday.tenant_of(urls[key]) if _board_platform(urls[key]) == "workday" else \
             urlparse(urls[key]).netloc.split(".")[0] if _board_platform(urls[key]) == "oracle" else \
-            urlparse(urls[key]).netloc if _board_platform(urls[key]) == "jibe" else \
+            urlparse(urls[key]).netloc if _board_platform(urls[key]) in ("jibe", "icims") else \
             (rippling.board_of(urls[key]) or gem.board_of(urls[key]) or "") if _board_platform(urls[key]) in ("rippling", "gem") else \
             urls[key].rstrip("/").split("/")[-2 if "greenhouse" in key else -1]
         name = names[key].most_common(1)[0][0] if names[key] else slug
@@ -1705,7 +1720,7 @@ def _board_get_json(etag: str | None, outcome: dict, user_agent: str | None = No
     base = {**HEADERS, "User-Agent": user_agent} if user_agent else HEADERS
     default_timeout = timeout
 
-    def get(url, params=None, timeout=default_timeout):
+    def get(url, params=None, timeout=default_timeout, text=False):
         first = "status" not in outcome
         headers = {**base, "If-None-Match": etag} if etag and first else base
         get.last_status = None  # (this request's status, for a reader that needs it: boards/jibe.py)
@@ -1725,6 +1740,8 @@ def _board_get_json(etag: str | None, outcome: dict, user_agent: str | None = No
                 log.warning(f"  [api] Failed to fetch {url}: HTTP {resp.status_code}")
             return None
         outcome.setdefault("etag", resp.headers.get("ETag") or resp.headers.get("etag"))
+        if text:  # (a page, not JSON: an iCIMS portal's)
+            return resp.text
         try:
             return resp.json()
         except ValueError:
@@ -1737,7 +1754,8 @@ def _board_get_json(etag: str | None, outcome: dict, user_agent: str | None = No
 def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
     """Fetch these boards. Returns {url: (status, jobs, etag)}, status being "ok" (jobs is
     the list), "unchanged" (304), "missing" (404) or "failed". Lever and SmartRecruiters boards
-    are read by a few paced readers; SmartRecruiters reading stops for this run at its first
+    are read by a few paced readers, and iCIMS portals (many pages each) by readers of their own
+    alongside the rest; SmartRecruiters reading stops for this run at its first
     "429 Too Many Requests" or "403" (the rest are "failed", so they're read next time)."""
     throttled: set = set()
 
@@ -1762,7 +1780,8 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
             return "failed", None, None
         return "ok", jobs, outcome.get("etag")
 
-    paced = {"lever": (LEVER_WORKERS, LEVER_DELAY_SECONDS), "smartrecruiters": (SMARTRECRUITERS_WORKERS, SMARTRECRUITERS_DELAY_SECONDS)}
+    paced = {"lever": (LEVER_WORKERS, LEVER_DELAY_SECONDS), "smartrecruiters": (SMARTRECRUITERS_WORKERS, SMARTRECRUITERS_DELAY_SECONDS),
+             "icims": (ICIMS_WORKERS, 0)}
     others = [b for b in boards if _board_platform(b["url"]) not in paced]
     results: dict[str, tuple] = {}
 
@@ -1873,6 +1892,9 @@ def plan_boards(entry: dict, targets: list[dict], state: dict, meta: dict, due: 
                        if t.get("url") and t.get("mode") != "feed" and not oracle.knows_links_of(t["url"])} - {""}
     skip |= _greenhouse_boards_yours_cover(targets, state, meta)
     skip |= _jibe_sites_yours_cover(targets, known)
+    # (an iCIMS portal whose company's Jibe site is read, under the same job numbers, or that now sends visitors elsewhere)
+    skip |= {key for key, info in known.items() if isinstance(info, dict) and _board_platform(info.get("url", "")) == "icims"
+             and (info.get("moved_to") or urlparse(info["url"]).netloc.lower() in jibe._CLIENTS)}
     twins = jibe.same_client(known, skip, set(meta.get("missing") or {}))  # (one company's two Jibe addresses: read once)
     skip |= twins
     skip_companies = {_entry_key(n) for n in entry.get("skip_companies") or []} - {""}
@@ -1918,12 +1940,31 @@ def plan_boards(entry: dict, targets: list[dict], state: dict, meta: dict, due: 
              "_catch_up_since": catch_up(info), "_recent_since": since,
              **(workday_rules if _board_platform(info["url"]) == "workday" else {}),
              **(jibe_rules(info) if _board_platform(info["url"]) == "jibe" else {}),
+             **({"_new_within_days": icims.NEW_WITHIN_DAYS} if _board_platform(info["url"]) == "icims" else {}),
              **({"_forget_gone_days": FORGET_GONE_DAYS} if _board_platform(info["url"]) in FORGET_GONE_PLATFORMS else {})}
             for key, info in sorted(known.items(), key=lambda kv: (str(kv[1].get("name")).lower(), kv[0]))
             if key not in skip and _board_platform(info["url"]) in platforms
             and _entry_key(info.get("name")) not in skip_companies
             and not (_board_platform(info["url"]) == "workday" and _entry_key(info.get("name")) in yours)
             and not (_board_platform(info["url"]) == "oracle" and _entry_key(info.get("name")) in yours_unmatched)]
+
+
+def _note_moved_portals(known: dict, today: str):
+    """The iCIMS portals this run found sending visitors to another site (boards/icims.py, MOVED): each
+    is noted ("moved_to", so it's no longer read), and a site it moved to that is an iCIMS Jibe site
+    (careers-ozk.icims.com -> careers.ozk.com/careers-home/jobs) joins the registry under its name."""
+    by_host = {urlparse(i["url"]).netloc.lower(): i for i in known.values()
+               if isinstance(i, dict) and isinstance(i.get("url"), str) and _board_platform(i["url"]) == "icims"}
+    for host, target in icims.MOVED.items():
+        info = by_host.get(host)
+        if info is None:
+            continue
+        info["moved_to"] = target
+        link = target + ("&" if "?" in target else "?") + "icims=1"
+        if jibe.site_of(link):
+            added = grow_board_registry(known, [(link, info.get("name"))], "an iCIMS portal that moved", today)
+            log.info(f"  [icims] {info.get('name')}: its portal now sends visitors to {target}"
+                     + (" (an iCIMS Jibe site: added)" if added else ""))
 
 
 def _jibe_sites_yours_cover(targets: list[dict], known: dict) -> set[str]:
@@ -2017,7 +2058,7 @@ def boards_due(entry: dict, meta: dict) -> bool:
 def _platform_label(api_url: str) -> str:
     """A board's platform as boards.md names it: "Greenhouse", ..., "iCIMS (Jibe)"."""
     platform = _board_platform(api_url)
-    return "iCIMS (Jibe)" if platform == "jibe" else platform.title()
+    return {"jibe": "iCIMS (Jibe)", "icims": "iCIMS"}.get(platform) or platform.title()
 
 
 def format_boards_page(meta: dict, checked: list[dict]) -> str:
@@ -2034,7 +2075,7 @@ def format_boards_page(meta: dict, checked: list[dict]) -> str:
         "# Company job boards the monitor checks",
         "",
         "Checked about every hour for tech roles. A company is added the first time one of the lists "
-        "the monitor reads links to its Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Workday, Oracle, iCIMS (Jibe), Rippling or Gem board, and stays from then on. To add "
+        "the monitor reads links to its Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Workday, Oracle, iCIMS (Jibe or a classic portal), Rippling or Gem board, and stays from then on. To add "
         "one yourself, add it under `companies` in targets/startups.json (for a Workable company, with a link to "
         "one of its postings: it is matched in Workable's job file through its job codes or, failing that, its name).",
         "",
@@ -2042,7 +2083,7 @@ def format_boards_page(meta: dict, checked: list[dict]) -> str:
         f"{counts['workable']} Workable" + (f" ({waiting} not matched in Workable's file yet, so not checked yet)" if waiting else "")
         + f", {counts['smartrecruiters']} SmartRecruiters" + (f", {counts['workday']} Workday" if counts["workday"] else "")
         + (f", {counts['oracle']} Oracle" if counts["oracle"] else "")
-        + (f", {counts['jibe']} iCIMS (Jibe)" if counts["jibe"] else "") + (f", {counts['rippling']} Rippling" if counts["rippling"] else "")
+        + (f", {counts['jibe']} iCIMS (Jibe)" if counts["jibe"] else "") + (f", {counts['icims']} iCIMS portals" if counts["icims"] else "") + (f", {counts['rippling']} Rippling" if counts["rippling"] else "")
         + (f", {counts['gem']} Gem" if counts["gem"] else "") + "."
         + (f" {gone} weren't found at the last try (tried again daily)." if gone else ""),
         "",
@@ -2108,6 +2149,8 @@ def job_board_api_reader(url: str):
         return "oracle", fetch_oracle_hcm_jobs
     if jibe.is_api_url(url):
         return "jibe", fetch_jibe_jobs
+    if icims.is_api_url(url):
+        return "icims", fetch_icims_jobs
     if rippling.is_api_url(url):
         return "rippling", fetch_rippling_jobs
     if gem.is_api_url(url):
@@ -3519,6 +3562,8 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
     _RIPPLING_DATING.clear()
     _RIPPLING_UNDATED.clear()
     _RIPPLING_DATING_FAILED.clear()
+    for table in (icims.MOVED, icims.SEEN, icims.WANTED):
+        table.clear()
     state = load_state()
     loaded_state = copy.deepcopy(state)
     keywords = config.get("keyword_filters", [])
@@ -3579,6 +3624,14 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         catching_up = {b["url"] for b in to_fetch if b["_catch_up_since"]}
         # (a new Rippling board's jobs the email would keep get their dates: fetch_rippling_jobs)
         _RIPPLING_DATING_SPENT[0], _RIPPLING_DATING_OFF[0] = 0.0, False
+        # (an iCIMS portal's postings it has recorded, and which its filters would keep: a new one lacking a place
+        # or date gets them from its own page, boards/icims.py)
+        for b in to_fetch:
+            if _board_platform(b["url"]) == "icims":
+                host = urlparse(b["url"]).netloc.lower()
+                icims.SEEN[host] = {r["url"] for r in state.get(b["url"]) or [] if isinstance(r, dict) and isinstance(r.get("url"), str)}
+                icims.WANTED[host] = (lambda job, b=b: _title_wanted(b, job, role_patterns)
+                                      and bool(split_new_jobs([job], b.get("keyword_filters", keywords), role_patterns)[0]))
         _RIPPLING_DATING.update({b["url"]: (lambda job, b=b: _title_wanted(b, job, role_patterns)
                                             and not (b.get("us_only", us_only) and is_outside_us(job))
                                             and bool(split_new_jobs([job], b.get("keyword_filters", keywords), role_patterns)[0]))
@@ -3593,6 +3646,10 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
             jibe.learn(board_meta["known"], fetched)  # (a Jibe site read for the first time: its client and portals)
         except Exception:
             log.exception("  Could not note what this run's reads say about the iCIMS (Jibe) sites")
+        try:
+            _note_moved_portals(board_meta["known"], datetime.now().date().isoformat())
+        except Exception:
+            log.exception("  Could not note the iCIMS portals that moved")
     # Everything on Workday last: once Workday's browser is started it stays open to the end of the run,
     # and no "browser" entry (fetch_browser) can be read while it is open (boards/browser.py).
     targets = _workday_last(targets + board_targets)
@@ -4171,7 +4228,7 @@ def _posting_ids(url: str) -> set[tuple]:
     host = urlparse(str(url or "").strip().lower()).netloc
     ats = host.endswith(".ashbyhq.com") or host.endswith(".lever.co") or host == rippling.HOST
     return {key for key in job_keys(url)
-            if key[0] in ("gh", "workable", "sr", "oracle", "jibe", "gem") or (key[0] == "uuid" and ats)}
+            if key[0] in ("gh", "workable", "sr", "oracle", "jibe", "icims", "gem") or (key[0] == "uuid" and ats)}
 
 
 def _mark_reported(state: dict, url: str, jobs: list[dict], shown_as: str):

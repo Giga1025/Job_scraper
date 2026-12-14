@@ -2925,6 +2925,109 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertIn("1 Gem.", jm.boards_page_path().read_text())
 
 
+ACME_PORTAL = "careers-acme.icims.com"
+ACME_PORTAL_API = jm.icims.api_url(ACME_PORTAL)
+
+
+def portal_card(number, title, days_ago=None, place="US-MA-Pittsfield"):
+    """A job card on Acme's iCIMS portal (days_ago: its posting date, if the card shows one; place None: none)."""
+    date = (datetime.now(timezone.utc) - timedelta(days=days_ago)).strftime("%m/%d/%Y %I:%M %p") if days_ago is not None else None
+    return ((f'<li class="iCIMS_JobCardItem"><div class="row">' + (f'<span title="{date}">x</span>' if date else "")
+             + f'<a class="iCIMS_Anchor" href="https://{ACME_PORTAL}/jobs/{number}/x/job?in_iframe=1"><h3>{title}</h3></a><dl>')
+            + (f'<div class="iCIMS_JobHeaderTag"><dt>Job Location</dt><dd><span>{place}</span></dd></div>' if place else "")
+            + '</dl></div></li>')
+
+
+def portal_page(*cards):
+    return f'<html><body><ul class="iCIMS_JobsTable">{"".join(cards)}</ul></body></html>'
+
+
+class IcimsPortalTests(MonitorTestCase):
+    """iCIMS classic portals (boards/icims.py), found through the lists like other boards."""
+
+    def setUp(self):
+        super().setUp()
+        jm.jibe.learn({})
+        self.addCleanup(jm.jibe.learn, {})
+
+    def run_lists(self, *rows):
+        self.pages[SIMPLIFY_URL] = json.dumps(list(rows))
+        feed = target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"],
+                      max_age_days=7)
+        boards = {"name": "Company job boards", "mode": "boards", "every_hours": 1, "catch_up_days": 3,
+                  "platforms": ["icims", "jibe"], "tech_titles": ["software", "ml", "engineer"]}
+        jm.jibe.learn({})
+        reported = self.run_monitor([feed, boards], email=WORKING_EMAIL, role_filter=REPO_ROLE_FILTER, us_only=True)[1]
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        meta["checked_at"] = (datetime.now() - timedelta(hours=2)).isoformat(timespec="seconds")
+        jm.save_state({}, boards=meta)
+        return reported
+
+    def test_a_portal_the_lists_link_is_read_and_its_new_us_roles_emailed(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job?mobile=true&needsRedirect=false")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.assertEqual(self.run_lists(row), {})
+        self.assertEqual(self.run_lists(row), {})  # (the list links Acme's portal: its first check records it)
+        known = self.saved_state()[jm.BOARDS_KEY]["known"]
+        self.assertEqual([(i["name"], i["url"]) for i in known.values()], [("Acme", ACME_PORTAL_API)])
+        self.pages[ACME_PORTAL_API] = portal_page(
+            portal_card(1003, "Software Engineer, New Grad"), portal_card(1004, "ML Engineer", place="CA-ON-Toronto"),
+            portal_card(1005, "Backend Software Engineer", days_ago=30),  # (its card dates it a month back: not new)
+            portal_card(1006, "Data Engineer", days_ago=1), portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.assertEqual(self.run_lists(row), {"Acme": ["Software Engineer, New Grad", "Data Engineer"]})
+        page = jm.boards_page_path().read_text()
+        self.assertIn(f"| Acme | [iCIMS](https://{ACME_PORTAL}/jobs/search?ss=1) |", page)
+        self.assertIn("1 iCIMS portals", page)
+        # The list's link and the portal's are one posting.
+        self.assertEqual(jm._posting_ids(row["url"]), {("icims", ACME_PORTAL, "1001")})
+
+    def test_a_new_postings_place_comes_from_its_page_when_its_card_has_none(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I", place=None))
+        self.run_lists(row)
+        self.run_lists(row)
+        page = lambda country: ('<script type="application/ld+json">{"@type": "JobPosting", "datePosted": "%s", '
+                                '"jobLocation": {"address": {"addressCountry": "%s", "addressLocality": "X"}}}</script>'
+                                % (datetime.now(timezone.utc).isoformat(), country))
+        self.pages[f"https://{ACME_PORTAL}/jobs/1002/x/job?in_iframe=1"] = page("IN")
+        self.pages[f"https://{ACME_PORTAL}/jobs/1003/x/job?in_iframe=1"] = page("US")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1002, "Software Engineer", place=None),
+                                                  portal_card(1003, "Backend Software Engineer", place=None),
+                                                  portal_card(1001, "Software Engineer I", place=None))
+        self.assertEqual(self.run_lists(row), {"Acme": ["Backend Software Engineer"]})  # (1002 is in India)
+
+    def test_a_portal_whose_jibe_site_is_read_or_that_moved_is_not_read(self):
+        meta = {"known": {}, "list_etags": {}}
+        jm.grow_board_registry(meta["known"], [(f"https://{ACME_PORTAL}/jobs/5/job", "Acme"),
+                                               ("https://careers-beta.icims.com/jobs/6/job", "Beta")], "a list", "2026-12-14")
+        plan = lambda: sorted(b["name"] for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False))
+        self.assertEqual(plan(), ["Acme", "Beta"])
+        # Acme's Jibe site applies on its portal: the same postings, read there.
+        jm.grow_board_registry(meta["known"], [("https://careers.acme.com/jobs/7?icims=1", "Acme")], "a list", "2026-12-14")
+        meta["known"][jm._registry_key(jm.jibe.api_url("careers.acme.com"))].update(client="acme", portals=[ACME_PORTAL])
+        jm.jibe.learn(meta["known"])
+        self.assertEqual(plan(), ["Acme", "Beta"])  # (the Jibe site's Acme, and Beta's portal)
+        self.assertEqual([jm._board_platform(b["url"]) for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False)],
+                         ["jibe", "icims"])
+        # Beta's portal sends visitors to its Jibe site: that site joins, and the portal isn't read again.
+        jm.icims.MOVED.clear()
+        jm.icims.MOVED["careers-beta.icims.com"] = "https://careers.beta.com/careers-home/jobs"
+        self.addCleanup(jm.icims.MOVED.clear)
+        jm._note_moved_portals(meta["known"], "2026-12-14")
+        beta = meta["known"][jm._registry_key(jm.icims.api_url("careers-beta.icims.com"))]
+        self.assertEqual(beta["moved_to"], "https://careers.beta.com/careers-home/jobs")
+        self.assertIn(jm._registry_key(jm.jibe.api_url("careers.beta.com")), meta["known"])
+        self.assertEqual([jm._board_platform(b["url"]) for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False)],
+                         ["jibe", "jibe"])
+        # One that moved to a site that isn't a Jibe site (Atlassian's own) is only noted.
+        jm.icims.MOVED.clear()
+        jm.grow_board_registry(meta["known"], [("https://campus-americas.icims.com/jobs/8/job", "Atlassian")], "a list", "2026-12-14")
+        jm.icims.MOVED["campus-americas.icims.com"] = "https://www.atlassian.com/company/careers/all-jobs"
+        before = len(meta["known"])
+        jm._note_moved_portals(meta["known"], "2026-12-14")
+        self.assertEqual(len(meta["known"]), before)
+
+
 class ListRowAgeTests(MonitorTestCase):
     """A list's rows first seen are emailed only if the list dates them recently, and only if their company's board
     (checked since before today) didn't already have them without emailing them; the others are listed as left out."""
