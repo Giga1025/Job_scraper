@@ -228,8 +228,9 @@ Three more platforms are read the same way (Nov 2026):
   no longer lists is forgotten after 60 days, as on Greenhouse; a page that can't be read (twice)
   fails that portal's read for the run. `boards/icims.py`. A new posting whose card has no place
   or date (Schwab, SAS, Rambus) gets them from its own page, if its title is one the boards would
-  email (a page's placeholder date, two years back, isn't taken). The portals have readers of
-  their own, so reading them happens alongside the other boards rather than after them. A
+  email (a page's placeholder date, two years back, isn't taken). The portals have 16 readers of
+  their own, so reading them all (about 2,800 pages, about 2 minutes) happens alongside the other
+  boards rather than after them. A
   portal whose company's Jibe site is read (about 36, like AMD's and Garmin's) isn't read again:
   same postings, same numbers; a company's other portals (Lutron's student portal) are read,
   and a posting on two of them, or on one and the Jibe site, is emailed once. One that now

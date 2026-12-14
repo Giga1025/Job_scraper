@@ -32,7 +32,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qs, urlparse
 
-from bs4 import BeautifulSoup
+import lxml.html
 
 MAX_PAGES = 150
 NEW_WITHIN_DAYS = 7
@@ -124,40 +124,65 @@ def _split_places(text: str) -> list[str]:
     return [p.strip() for p in re.split(r"\s*[|;]\s*|\n", text) if p.strip()]
 
 
+def _has_class(name: str) -> str:
+    return f"contains(concat(' ', normalize-space(@class), ' '), ' {name} ')"
+
+
+def _text(element, separator: str) -> str:
+    """An element's text, each piece stripped and the non-empty ones joined (as BeautifulSoup's get_text)."""
+    return separator.join(t.strip() for t in element.xpath(".//text()") if t.strip())
+
+
+def _first(element, path: str):
+    found = element.xpath(path)
+    return found[0] if found else None
+
+
+def _tree(html: str):
+    if not (html or "").strip():
+        return None
+    try:
+        return lxml.html.document_fromstring(html)
+    except ValueError:  # (a page that declares its encoding)
+        return lxml.html.document_fromstring(html.encode("utf-8"))
+
+
 def jobs_from(html: str, host: str) -> list[dict]:
     """The postings on one search page: title, link (without the frame's in_iframe), places, their
-    countries, and the card's posting date where the portal shows one."""
-    soup = BeautifulSoup(html or "", "lxml")
+    countries, and the card's posting date where the portal shows one. (Read with lxml itself: a
+    portal can be 150 pages, every hour.)"""
+    tree = _tree(html)
+    if tree is None:
+        return []
     jobs = []
-    for card in soup.select("li.iCIMS_JobCardItem, div.iCIMS_JobsTable div.row"):
-        anchor = card.select_one("a.iCIMS_Anchor[href*='/jobs/'], a[href*='/jobs/']")
-        href = anchor.get("href", "") if anchor else ""
+    for card in tree.xpath(f"//li[{_has_class('iCIMS_JobCardItem')}] | //div[{_has_class('iCIMS_JobsTable')}]//div[{_has_class('row')}]"):
+        anchor = _first(card, ".//a[contains(@href, '/jobs/')]")
+        href = anchor.get("href", "") if anchor is not None else ""
         if not job_key(href) or _host(_parse(href)) != host:
             continue
-        title_tag = anchor.select_one("h3, h2") or anchor
-        title = title_tag.get_text(" ", strip=True)
+        title_tag = _first(anchor, ".//*[self::h3 or self::h2]")
+        title = _text(anchor if title_tag is None else title_tag, " ")
         if not title:
             continue
         parsed = _parse(href)
         query = {k: v for k, v in parse_qs(parsed.query).items() if k.lower() not in ("in_iframe", "mobile", "needsredirect")}
         url = f"https://{host}{parsed.path}" + ("?" + "&".join(f"{k}={v[0]}" for k, v in query.items()) if query else "")
         places = []
-        for tag in card.select("div.iCIMS_JobHeaderTag, dl > div"):
-            name, value = tag.select_one("dt"), tag.select_one("dd")
-            label = name.get_text(" ", strip=True) if name else ""
-            if value and "location" in label.lower() and not _NOT_A_PLACE.search(label):
-                places += _split_places(value.get_text("\n", strip=True))
-        for side in card.select("div.header"):  # (the place in the card's header: "Job Locations US-MA-Boston | US-IL-Chicago")
-            name = side.select_one("span.field-label")
-            label = name.get_text(" ", strip=True) if name else ""
+        for tag in card.xpath(f".//div[{_has_class('iCIMS_JobHeaderTag')}] | .//dl/div"):
+            name, value = _first(tag, ".//dt"), _first(tag, ".//dd")
+            label = _text(name, " ") if name is not None else ""
+            if value is not None and "location" in label.lower() and not _NOT_A_PLACE.search(label):
+                places += _split_places(_text(value, "\n"))
+        for side in card.xpath(f".//div[{_has_class('header')}]"):  # (the place in the card's header: "Job Locations US-MA-Boston | US-IL-Chicago")
+            name = _first(side, f".//span[{_has_class('field-label')}]")
+            label = _text(name, " ") if name is not None else ""
             if "location" in label.lower() and not _NOT_A_PLACE.search(label):
-                places += [p for span in side.find_all("span", recursive=False) if "field-label" not in (span.get("class") or [])
-                           for p in _split_places(span.get_text("\n", strip=True))]
+                places += [p for span in side.xpath(f"./span[not({_has_class('field-label')})]") for p in _split_places(_text(span, "\n"))]
         job = {"title": title[:200], "url": url, "location": "; ".join(dict.fromkeys(places))[:300],
                "countries": _countries(places)}
-        for span in card.select("span[title]"):
+        for span in card.xpath(".//span[@title]"):
             try:
-                when = datetime.strptime(span["title"].strip(), "%m/%d/%Y %I:%M %p")
+                when = datetime.strptime(span.get("title").strip(), "%m/%d/%Y %I:%M %p")
             except ValueError:
                 continue
             job["posted"] = when.replace(tzinfo=timezone.utc).isoformat()

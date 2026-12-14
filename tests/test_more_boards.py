@@ -408,6 +408,9 @@ class IcimsTests(unittest.TestCase):
             ("Test Engineer", "https://careers-acme.icims.com/jobs/90057/test-engineer/job", "VA-Arlington", [], None),
             ("Cloud Engineer", "https://careers-acme.icims.com/jobs/90058/x/job", "US-MA-Boston; CA-ON-Toronto", ["US", "CA"], None)])
         self.assertEqual(icims.jobs_from("", self.HOST), [])
+        # (a page that declares its encoding, which lxml won't take as text)
+        declared = '<?xml version="1.0" encoding="utf-8"?>' + icims_page(icims_card(90059, "Software Engineer"))
+        self.assertEqual([j["title"] for j in icims.jobs_from(declared, self.HOST)], ["Software Engineer"])
 
     def test_a_portal_is_read_page_by_page(self):
         pages = {0: icims_page(*[icims_card(100 + n, f"Engineer {n}") for n in range(20)], next_page=1),

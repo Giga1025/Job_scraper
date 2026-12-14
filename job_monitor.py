@@ -1529,7 +1529,7 @@ BOARD_MISSING_RETRY_HOURS = 24  # a board that answers 404 is tried again a day 
 # check (most answered "not modified"), two at a time, paced, sent under the monitor's own
 # name, and nothing more this run once it answers "too many requests" or refuses.
 SMARTRECRUITERS_WORKERS = 2
-ICIMS_WORKERS = 8            # iCIMS portals (each on its own host, read page by page) get readers of their own, alongside the rest
+ICIMS_WORKERS = 16           # iCIMS portals (each on its own host, read page by page: up to 150 pages) get readers of their own, alongside the rest
 SMARTRECRUITERS_DELAY_SECONDS = 1.0
 SMARTRECRUITERS_MAX_PAGES = 3          # more than one page only while a full page is all from the last few days
 SMARTRECRUITERS_RECENT_DAYS = 3
@@ -3677,6 +3677,8 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         # (a Jibe site's ETag only once it's known to list newest first: boards/jibe.py, etag_ok)
         unverified = {i["url"] for i in board_meta["known"].values() if isinstance(i, dict)
                       and _board_platform(i.get("url", "")) == "jibe" and not jibe.etag_ok(i)}
+        # (the iCIMS portals with the most postings recorded first: a big one, read page by page, mustn't be left to the end)
+        to_fetch.sort(key=lambda b: -len(state.get(b["url"]) or []) if _board_platform(b["url"]) == "icims" else 0)
         fetched.update(fetch_boards(to_fetch, {u: e for u, e in board_meta["etags"].items()
                                                if u in state and u not in catching_up and u not in unverified}))
         _RIPPLING_DATING.clear()
