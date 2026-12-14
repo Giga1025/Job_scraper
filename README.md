@@ -222,15 +222,19 @@ Three more platforms are read the same way (Nov 2026):
 - **iCIMS classic portals** (`<name>.icims.com`: about 390 in the lists, like General Dynamics
   Mission Systems, Charles Schwab, SAS, Rambus and Susquehanna; Dec 2026). A portal has no JSON
   API, so its search page is read, card by card (title, link, place like "US-MA-Pittsfield",
-  and on some portals the posting date), whole: every page, up to 10 (most have 1-8), because a
-  job's number is given when it's created, not posted, so a new posting can sit below older
-  ones; `boards/icims.py`. A new posting whose card has no place or date (Schwab, SAS, Rambus)
-  gets them from its own page, if its title is one the boards would email. The portals have
-  readers of their own, so reading them (about 3.5 minutes) happens alongside the other boards
-  rather than after them. A portal whose company's Jibe site is read (about 36, like AMD's and
-  Garmin's) isn't read again: same postings, same numbers. One that now sends visitors to a
-  Jibe site (Bank OZK, VTG) has that site added instead; one that sends them elsewhere
-  (Atlassian's, to atlassian.com) is only noted.
+  and on some portals the posting date), whole: every page, up to 150 (most have 1-8; only two
+  have more than 150), because a job's number is given when it's created, not posted, so a new
+  posting can sit below older ones, and some portals list A-Z (Susquehanna). A posting a portal
+  no longer lists is forgotten after 60 days, as on Greenhouse; a page that can't be read (twice)
+  fails that portal's read for the run. `boards/icims.py`. A new posting whose card has no place
+  or date (Schwab, SAS, Rambus) gets them from its own page, if its title is one the boards would
+  email (a page's placeholder date, two years back, isn't taken). The portals have readers of
+  their own, so reading them happens alongside the other boards rather than after them. A
+  portal whose company's Jibe site is read (about 36, like AMD's and Garmin's) isn't read again:
+  same postings, same numbers; a company's other portals (Lutron's student portal) are read,
+  and a posting on two of them, or on one and the Jibe site, is emailed once. One that now
+  sends visitors to a Jibe site (Bank OZK, VTG) has that site added instead; one that sends
+  them elsewhere (Atlassian's, to atlassian.com) is only noted.
 - **Rippling** (`ats.rippling.com/<board>/jobs`: about 180 boards in the lists, like Boom
   Supersonic and Foundation Robotics), read whole each hour; `boards/rippling.py`. Rippling's
   list gives no posting dates, so at a board's first check the jobs the email would keep (a few

@@ -2929,17 +2929,18 @@ ACME_PORTAL = "careers-acme.icims.com"
 ACME_PORTAL_API = jm.icims.api_url(ACME_PORTAL)
 
 
-def portal_card(number, title, days_ago=None, place="US-MA-Pittsfield"):
+def portal_card(number, title, days_ago=None, place="US-MA-Pittsfield", host=ACME_PORTAL):
     """A job card on Acme's iCIMS portal (days_ago: its posting date, if the card shows one; place None: none)."""
     date = (datetime.now(timezone.utc) - timedelta(days=days_ago)).strftime("%m/%d/%Y %I:%M %p") if days_ago is not None else None
     return ((f'<li class="iCIMS_JobCardItem"><div class="row">' + (f'<span title="{date}">x</span>' if date else "")
-             + f'<a class="iCIMS_Anchor" href="https://{ACME_PORTAL}/jobs/{number}/x/job?in_iframe=1"><h3>{title}</h3></a><dl>')
+             + f'<a class="iCIMS_Anchor" href="https://{host}/jobs/{number}/x/job?in_iframe=1"><h3>{title}</h3></a><dl>')
             + (f'<div class="iCIMS_JobHeaderTag"><dt>Job Location</dt><dd><span>{place}</span></dd></div>' if place else "")
             + '</dl></div></li>')
 
 
-def portal_page(*cards):
-    return f'<html><body><ul class="iCIMS_JobsTable">{"".join(cards)}</ul></body></html>'
+def portal_page(*cards, next_page=None):
+    more = f'<a href="https://{ACME_PORTAL}/jobs/search?pr={next_page}&amp;in_iframe=1">next</a>' if next_page else ""
+    return f'<html><body><ul class="iCIMS_JobsTable">{"".join(cards)}</ul>{more}</body></html>'
 
 
 class IcimsPortalTests(MonitorTestCase):
@@ -2979,7 +2980,66 @@ class IcimsPortalTests(MonitorTestCase):
         self.assertIn(f"| Acme | [iCIMS](https://{ACME_PORTAL}/jobs/search?ss=1) |", page)
         self.assertIn("1 iCIMS portals", page)
         # The list's link and the portal's are one posting.
-        self.assertEqual(jm._posting_ids(row["url"]), {("icims", ACME_PORTAL, "1001")})
+        self.assertEqual(jm._posting_ids(row["url"]), {("icims", "acme", "1001")})
+
+    def test_a_posting_on_two_of_a_customers_portals_is_emailed_once(self):
+        campus = "campus-acme.icims.com"
+        rows = [simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job"),
+                simplify_row("Acme Campus", "Software Engineer II", url=f"https://{campus}/jobs/1000/job")]
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer II"))
+        self.pages[jm.icims.api_url(campus)] = portal_page(portal_card(1000, "Software Engineer II", host=campus))
+        self.run_lists(*rows)
+        self.run_lists(*rows)
+        self.assertEqual(len(self.saved_state()[jm.BOARDS_KEY]["known"]), 2)
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1003, "Software Engineer, New Grad"), portal_card(1001, "Software Engineer I"),
+                                                  portal_card(1000, "Software Engineer II"))
+        self.pages[jm.icims.api_url(campus)] = portal_page(portal_card(1003, "Software Engineer, New Grad", host=campus),
+                                                           portal_card(1000, "Software Engineer II", host=campus))
+        reported = self.run_lists(*rows)
+        self.assertEqual(sorted(t for titles in reported.values() for t in titles), ["Software Engineer, New Grad"])
+
+    def test_a_posting_a_portal_no_longer_lists_is_forgotten_unless_its_read_stopped_short(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.run_lists(row)
+        self.run_lists(row)
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"))  # (1000 closed)
+        self.run_lists(row)
+        gone = lambda: {r["url"].split("/")[4]: jm.GONE_KEY in r for r in self.saved_state()[ACME_PORTAL_API]}
+        self.assertEqual(gone(), {"1001": False, "1000": True})  # (forgotten once missing for FORGET_GONE_DAYS)
+        # A read that stopped at MAX_PAGES: what it didn't reach isn't gone.
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1002, "Office Manager"), next_page=1)
+        with mock.patch.object(jm.icims, "MAX_PAGES", 1):
+            self.run_lists(row)
+        self.assertEqual(gone(), {"1002": False, "1001": False, "1000": True})
+
+    def test_after_an_outage_what_went_up_since_the_portals_last_good_read_is_new(self):
+        meta = {"known": {}, "list_etags": {}}
+        jm.grow_board_registry(meta["known"], [(f"https://{ACME_PORTAL}/jobs/5/job", "Acme")], "a list", "2026-12-14")
+        rules = lambda: {k: v for k, v in jm.plan_boards({"platforms": ["icims"]}, [], {}, meta, False)[0].items()
+                         if k in ("_new_within_days", "_retention", "_forget_gone_days")}
+        self.assertEqual(rules(), {"_new_within_days": 7.0, "_retention": jm.icims.RETENTION, "_forget_gone_days": jm.FORGET_GONE_DAYS})
+        info = next(iter(meta["known"].values()))
+        jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("failed", None, None)})
+        self.assertNotIn("read_at", info)
+        jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("ok", [], None)})
+        self.assertIn("read_at", info)
+        self.assertEqual(rules()["_new_within_days"], 7.0)
+        info["read_at"] = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat(timespec="seconds")
+        self.assertAlmostEqual(rules()["_new_within_days"], 11.0, places=2)
+
+    def test_a_portal_no_longer_read_doesnt_hide_the_lists_rows_for_what_it_recorded(self):
+        first = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"),
+                                                  portal_card(1002, "Backend Software Engineer", days_ago=30))
+        self.run_lists(first)
+        self.run_lists(first)  # (its first check records 1002 without emailing it)
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        for info in meta["known"].values():
+            info["moved_to"] = "https://www.acme.com/careers"  # (now sends visitors elsewhere: not read)
+        jm.save_state({}, boards=meta)
+        late = simplify_row("Acme", "Backend Software Engineer", url=f"https://{ACME_PORTAL}/jobs/1002/job")
+        self.assertEqual(self.run_lists(first, late), {"Acme (via SimplifyJobs New Grad)": ["Backend Software Engineer"]})
 
     def test_a_new_postings_place_comes_from_its_page_when_its_card_has_none(self):
         row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
@@ -3009,6 +3069,10 @@ class IcimsPortalTests(MonitorTestCase):
         self.assertEqual(plan(), ["Acme", "Beta"])  # (the Jibe site's Acme, and Beta's portal)
         self.assertEqual([jm._board_platform(b["url"]) for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False)],
                          ["jibe", "icims"])
+        # Acme's other portal is read (it can list what the Jibe site's newest don't), its postings known by the client.
+        self.assertFalse(jm._portal_skipped({"url": jm.icims.api_url("campus-acme.icims.com")}))
+        self.assertEqual(jm.jibe.job_key("https://campus-acme.icims.com/jobs/7/x/job"), ("jibe", "acme", "7"))
+        self.assertEqual(jm.jibe.job_key("https://campus-beta.icims.com/jobs/7/x/job"), None)
         # Beta's portal sends visitors to its Jibe site: that site joins, and the portal isn't read again.
         jm.icims.MOVED.clear()
         jm.icims.MOVED["careers-beta.icims.com"] = "https://careers.beta.com/careers-home/jobs"

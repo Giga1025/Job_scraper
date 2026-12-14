@@ -1785,20 +1785,30 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
     others = [b for b in boards if _board_platform(b["url"]) not in paced]
     results: dict[str, tuple] = {}
 
-    def paced_reader(platform, share, delay):
-        for i, board in enumerate(share):
+    lock = threading.Lock()
+
+    def paced_reader(platform, queue, delay):
+        """Reads the platform's boards in turn with its other readers, each taking the next one waiting (an iCIMS
+        portal can be 150 pages), and waiting delay seconds between its own."""
+        first = True
+        while True:
+            with lock:
+                if not queue:
+                    return
+                board = queue.pop(0)
             if platform in throttled:
                 results[board["url"]] = ("failed", None, None)
                 continue
-            if i:
+            if not first:
                 time.sleep(delay)
+            first = False
             results[board["url"]] = one(board)
 
     with ThreadPoolExecutor(max_workers=BOARD_WORKERS + sum(w for w, _ in paced.values())) as pool:
-        readers = [pool.submit(paced_reader, platform, share[i::workers], delay)
+        readers = [pool.submit(paced_reader, platform, queue, delay)
                    for platform, (workers, delay) in paced.items()
-                   for share in [[b for b in boards if _board_platform(b["url"]) == platform]]
-                   for i in range(workers)]
+                   for queue in [[b for b in boards if _board_platform(b["url"]) == platform]]
+                   for _ in range(workers)]
         for board, result in zip(others, pool.map(one, others)):
             results[board["url"]] = result
         for done in readers:
@@ -1893,8 +1903,7 @@ def plan_boards(entry: dict, targets: list[dict], state: dict, meta: dict, due: 
     skip |= _greenhouse_boards_yours_cover(targets, state, meta)
     skip |= _jibe_sites_yours_cover(targets, known)
     # (an iCIMS portal whose company's Jibe site is read, under the same job numbers, or that now sends visitors elsewhere)
-    skip |= {key for key, info in known.items() if isinstance(info, dict) and _board_platform(info.get("url", "")) == "icims"
-             and (info.get("moved_to") or urlparse(info["url"]).netloc.lower() in jibe._CLIENTS)}
+    skip |= {key for key, info in known.items() if _portal_skipped(info)}
     twins = jibe.same_client(known, skip, set(meta.get("missing") or {}))  # (one company's two Jibe addresses: read once)
     skip |= twins
     skip_companies = {_entry_key(n) for n in entry.get("skip_companies") or []} - {""}
@@ -1935,18 +1944,47 @@ def plan_boards(entry: dict, targets: list[dict], state: dict, meta: dict, due: 
         client = info.get("client")
         return {"_new_within_days": days, "_retention": jibe.RETENTION, "_retention_reported": jibe.REPORTED_RETENTION,
                 "_twins": sorted(known[k]["url"] for k in twins if client and known[k].get("client") == client)}
+
+    def icims_rules(info):
+        """A portal is read whole (up to icims.MAX_PAGES pages): a posting seen for the first time is new if it went up
+        in the last week, or since the day before the portal's last good read (after an outage); one it no longer lists
+        is forgotten after FORGET_GONE_DAYS (unless the read stopped at MAX_PAGES: run() drops the rule then)."""
+        days = float(icims.NEW_WITHIN_DAYS)
+        try:
+            read_at = datetime.fromisoformat(str(info.get("read_at")))
+            days = max(days, (datetime.now(timezone.utc) - read_at).total_seconds() / 86400 + 1)
+        except (TypeError, ValueError):
+            pass
+        return {"_new_within_days": days, "_retention": icims.RETENTION, "_forget_gone_days": FORGET_GONE_DAYS}
     return [{"name": info["name"], "url": info["url"], "mode": "api", "_board": True, "_board_key": key,
              "_tech_titles": tech, "_skip_titles": skip_titles, "_level_titles": level, "_compact": True, "_quiet": True,
              "_catch_up_since": catch_up(info), "_recent_since": since,
              **(workday_rules if _board_platform(info["url"]) == "workday" else {}),
              **(jibe_rules(info) if _board_platform(info["url"]) == "jibe" else {}),
-             **({"_new_within_days": icims.NEW_WITHIN_DAYS} if _board_platform(info["url"]) == "icims" else {}),
+             **(icims_rules(info) if _board_platform(info["url"]) == "icims" else {}),
              **({"_forget_gone_days": FORGET_GONE_DAYS} if _board_platform(info["url"]) in FORGET_GONE_PLATFORMS else {})}
             for key, info in sorted(known.items(), key=lambda kv: (str(kv[1].get("name")).lower(), kv[0]))
             if key not in skip and _board_platform(info["url"]) in platforms
             and _entry_key(info.get("name")) not in skip_companies
             and not (_board_platform(info["url"]) == "workday" and _entry_key(info.get("name")) in yours)
             and not (_board_platform(info["url"]) == "oracle" and _entry_key(info.get("name")) in yours_unmatched)]
+
+
+def _portal_skipped(info) -> bool:
+    """An iCIMS portal not read: its company's Jibe site is (the same postings under the same numbers), or
+    it now sends visitors elsewhere (_note_moved_portals)."""
+    return isinstance(info, dict) and _board_platform(str(info.get("url") or "")) == "icims" \
+        and bool(info.get("moved_to") or urlparse(info["url"]).netloc.lower() in jibe._CLIENTS)
+
+
+def _note_portal_reads(known: dict, fetched: dict):
+    """When each iCIMS portal read this run was last read whole ("read_at": after an outage, what went up since
+    the day before is new, plan_boards)."""
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for info in known.values():
+        if isinstance(info, dict) and _board_platform(str(info.get("url") or "")) == "icims" \
+                and (fetched.get(info["url"]) or ("",))[0] == "ok" and urlparse(info["url"]).netloc.lower() not in icims.MOVED:
+            info["read_at"] = now
 
 
 def _note_moved_portals(known: dict, today: str):
@@ -3562,7 +3600,7 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
     _RIPPLING_DATING.clear()
     _RIPPLING_UNDATED.clear()
     _RIPPLING_DATING_FAILED.clear()
-    for table in (icims.MOVED, icims.SEEN, icims.WANTED):
+    for table in (icims.MOVED, icims.CAPPED, icims.SEEN, icims.WANTED):
         table.clear()
     state = load_state()
     loaded_state = copy.deepcopy(state)
@@ -3648,8 +3686,12 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
             log.exception("  Could not note what this run's reads say about the iCIMS (Jibe) sites")
         try:
             _note_moved_portals(board_meta["known"], datetime.now().date().isoformat())
+            _note_portal_reads(board_meta["known"], fetched)
         except Exception:
             log.exception("  Could not note the iCIMS portals that moved")
+        for b in to_fetch:  # (a portal read only up to icims.MAX_PAGES: what it didn't reach isn't gone)
+            if _board_platform(b["url"]) == "icims" and urlparse(b["url"]).netloc.lower() in icims.CAPPED:
+                b.pop("_forget_gone_days", None)
     # Everything on Workday last: once Workday's browser is started it stays open to the end of the run,
     # and no "browser" entry (fetch_browser) can be read while it is open (boards/browser.py).
     targets = _workday_last(targets + board_targets)
@@ -3657,6 +3699,8 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
     # (a company's other Jibe site, skipped for the one read: what it recorded without showing you doesn't hide a
     # posting either, and what it queued is still this config's)
     seen_board_urls = board_urls | {u for b in board_targets for u in b.get("_twins") or ()}
+    if board_entries:  # (and the same for an iCIMS portal not read now: its company's Jibe site is, or it moved)
+        seen_board_urls |= {i["url"] for i in board_meta["known"].values() if _portal_skipped(i)}
     siblings = _sibling_urls(targets)
     # The postings waiting to be emailed are shared with any other config using the same
     # state.json; each config takes only those found by its own targets: the same link, or
