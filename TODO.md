@@ -21,11 +21,8 @@ Jobright aren't needed.
       when Workday refuses plain requests from GitHub's machines (since Nov 16), a few minutes per
       run, in turns (the rest of each run: about 240 sites, each about every 3 hours); your NVIDIA, Salesforce, Circle and Intel
       entries too.
-- [ ] **Workday, after the first days**: check in the run logs and `boards.md` that sites are read
-      on GitHub (not skipped as bot checks), how often each comes round, and how much `state.json`
-      grows (see "State size" below); adjust
-      `workday_minutes_per_run` to match (whatever it says, no Workday site is started after a
-      run's 24th minute, so runs end before the next one is due; the workflow's limit is 40).
+- [x] **Workday, after the first days** (checked Dec 2026): sites are read on GitHub through the
+      browser, about 430-480 a run of about 1,810 (each about every 2 hours), with few skipped.
 
 ## More companies
 - [ ] **Boards gone (404)**: 56 Greenhouse, Ashby and Lever boards no longer exist (Nov 19: 20, 19
@@ -76,16 +73,13 @@ Jobright aren't needed.
       A posting that was emailed to you is never forgotten (about 1%), so a reopened one isn't
       emailed twice. The file is also written without indentation (22.6 MB -> 18.5 MB, same
       content), and each run logs its size ("Saved state.json: ... MB") so growth can be watched.
-- [ ] **Check the size after late January 2027**: nothing is forgotten before about Jan 19 (the
-      postings already closed all got the first day's date), so until then the boards still grow
-      about 0.13 MB a day; then they should level off at about 13-16 MB. If the whole file still
-      heads for 50 MB, in this order:
-      1. Workday sites: each keeps up to 100 postings not emailed plus 100 emailed, about 140
-         bytes each (long links): 49 MB if all ~1,770 sites filled both (about 25 MB likelier).
-         Store a short key (tenant + job number) instead of the whole link, or keep fewer.
-      2. Save the state compressed (state.json.gz: 18 MB -> about 3 MB). The workflow's save step
-         and the loader both change, with a fallback to read the old file once.
-      3. Split the state into several files (one per platform), each well under the limits.
+- [x] **Saved compressed** (Dec 2026): it reached 47 MB (Workday and Oracle records, about +1 MB
+      a day); the workflow now keeps `state.json.gz` on the branch (41 MB -> about 6 MB, growing
+      about 0.15 MB a day), loading an old plain `state.json` once.
+- [ ] **Check the size after late January 2027** (closed board postings are forgotten from about
+      Jan 19). If `state.json.gz` ever heads for 50 MB: store Workday postings by a short key
+      (tenant + job number) instead of the whole link, or keep fewer per site; or split the state
+      into one file per platform.
 - [ ] SmartRecruiters boards still keep up to 1,000 postings each (0.8 MB today): only their
       newest pages are read, so a posting missing there may still be open and isn't forgotten.
 
@@ -102,5 +96,8 @@ Jobright aren't needed.
       days); a warning that's often wrong gets ignored.
 
 ## Housekeeping
-- [ ] Delete the stale `state.json` on `main` (the state lives on the `monitor-state` branch).
-- [ ] Delete the old log of workflow run 37739926237.
+- [x] Deleted the stale `state.json` on `main` and the old log of workflow run 37739926237 (Dec 2026).
+- [x] Your entries (Dec 2026): xAI's Greenhouse board is gone; its roles are on SpaceX's board now
+      (already checked hourly among the company boards), so the xAI entry is removed. The Uber
+      University entry is removed: the all-US Uber entry lists the same roles, and Uber's Oracle
+      site is read among the boards too.

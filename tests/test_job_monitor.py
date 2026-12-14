@@ -868,13 +868,12 @@ class SameCompanyTests(MonitorTestCase):
         self.assertEqual(jm.job_keys("https://careers.example/jobs/" + u1), {("uuid", u1)})
         self.assertEqual(jm._posting_ids("https://careers.example/jobs/" + u1), set())
 
-    def test_the_shipped_config_groups_only_the_two_uber_entries(self):
+    def test_the_shipped_config_has_one_entry_per_company(self):
+        # (Uber's University entry was removed in Dec 2026: its all-US entry lists the same roles)
         config = jm.load_config(REPO_DIR / "config_all.json")
         targets = [t for t in config["targets"] if not t.get("_section")]
-        siblings = jm._sibling_urls(targets)
-        uber = {t["url"] for t in targets if t.get("name") == "Uber"}
-        self.assertEqual(len(uber), 2)
-        self.assertEqual(siblings, {url: uber - {url} for url in uber})
+        self.assertEqual(jm._sibling_urls(targets), {})
+        self.assertEqual(len({t["url"] for t in targets if t.get("name") == "Uber"}), 1)
 
 
 class DetectionTests(MonitorTestCase):
@@ -3517,6 +3516,8 @@ class DailyCheckTests(MonitorTestCase):
         body = html_of(daily[0])
         self.assertIn("All sources look normal", body)
         self.assertIn("Your own entries: 1 checked each run, all working.", body)
+        self.assertIn("New matching roles found since the first run noted", body)
+        self.assertIn("Emailed in the last 24 hours: 1 role in 1 email(s), each with the roles found since the one before.", body)
         record = next(iter(self.saved_state()[jm.SOURCES_KEY].values()))
         self.assertTrue(record["summary_at"])
         self.assertEqual([e["roles"] for e in record["emails"]], [1])

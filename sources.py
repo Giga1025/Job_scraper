@@ -253,8 +253,11 @@ def summary(record: dict, now: datetime, facts: dict, found_alarms: list[dict], 
                      f"in the last 24 hours.")
     lines.append(f"Your own entries: {facts.get('entries', 0)} checked each run"
                  + (f", {len(problems)} not working (below)." if problems else ", all working."))
-    lines.append(f"New matching roles found {span}: {found}; emailed: {sent} in {len(emails)} email(s)"
-                 + (f"; waiting for the next email: {facts['pending']}" if facts.get("pending") else "") + ".")
+    lines.append(f"New matching roles found {span}: {found}.")
+    # (an email carries the roles waiting since the last one, so some it sent were found the day before)
+    lines.append(f"Emailed in the last 24 hours: {sent} role{'s' if sent != 1 else ''} in {len(emails)} email(s), "
+                 f"each with the roles found since the one before"
+                 + (f"; {facts['pending']} found since the last email wait for the next" if facts.get("pending") else "") + ".")
     if found_alarms:
         status = f"{len(found_alarms)} source(s) may have stopped working"
     elif problems:
