@@ -55,7 +55,15 @@ jobs:
           set -e
           if [ "$found" -eq 0 ]; then
             git fetch --depth=1 origin "$STATE_BRANCH"
-            git show FETCH_HEAD:state.json > state.json.new
+            # Kept gzipped (state.json.gz: about a seventh of the size, far from GitHub's 100 MB file
+            # limit); a snapshot from before then has a plain state.json.
+            if git cat-file -e FETCH_HEAD:state.json.gz 2> /dev/null; then
+              git show FETCH_HEAD:state.json.gz > state.json.gz.new
+              gunzip -c state.json.gz.new > state.json.new
+              rm -f state.json.gz.new
+            else
+              git show FETCH_HEAD:state.json > state.json.new
+            fi
             mv state.json.new state.json
             git show FETCH_HEAD:left_out.md > left_out.md 2> /dev/null || rm -f left_out.md
             git show FETCH_HEAD:boards.md > boards.md 2> /dev/null || rm -f boards.md
@@ -112,10 +120,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Build a one-commit snapshot (state.json, left_out.md, boards.md and a short README)
           # and replace the state branch with it, so its history never grows.
-          readme="Written by the Job monitor workflow on every run; don't edit by hand. state.json holds the postings already seen; left_out.md lists the postings your filters left out in the last 7 days; boards.md lists the company job boards checked every hour."
+          readme="Written by the Job monitor workflow on every run; don't edit by hand. state.json.gz holds the postings already seen (gzipped: gunzip it to read it); left_out.md lists the postings your filters left out in the last 7 days; boards.md lists the company job boards checked every hour."
+          # (gzipped: -n leaves out the name and time, so the same state gives the same file and an
+          # unchanged state is "Nothing new to save")
+          gzip -6 -n -c state.json > state.json.gz
           tree=$(
             {
-              printf '100644 blob %s\tstate.json\n' "$(git hash-object -w state.json)"
+              printf '100644 blob %s\tstate.json.gz\n' "$(git hash-object -w state.json.gz)"
               if [ -f left_out.md ]; then
                 printf '100644 blob %s\tleft_out.md\n' "$(git hash-object -w left_out.md)"
               fi

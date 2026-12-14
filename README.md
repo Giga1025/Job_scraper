@@ -161,8 +161,16 @@ company ("Clay (via SimplifyJobs New Grad)"). `config_all.json` uses three:
 | [speedyapply 2027 SWE](https://github.com/speedyapply/2027-SWE-College-Jobs) and [AI](https://github.com/speedyapply/2027-AI-College-Jobs) | `speedyapply` | the tables in `NEW_GRAD_USA.md` |
 
 They live in `targets/new_grad_lists.json`. Each feed remembers every posting it has listed in the last `max_age_days` (90 for Simplify,
-120 for speedyapply) and emails a link it hasn't seen before, whatever its posting date:
-Simplify often adds a posting days or weeks after it went up. Closed postings are remembered
+120 for speedyapply), and emails a link it hasn't seen before only if the list dates it within
+`new_within_days` (7): the lists add many roles late, some a month or more after they went up
+(in Nov 2026 about 17 a day across the three lists were over a week old). A row the list dates
+further back is listed in the email's left-out section and `left_out.md` as "old (posted
+...)", not emailed. So is a row its company's job board already had when the board was first
+checked, a week or more ago, without emailing it ("seen on its company board"): the role is at
+least that old, whatever the list's date says. Only a title the board would have emailed counts
+(one its own title filter skips says nothing about the role's age), and only the same posting
+(not another city's posting of one Workday requisition). A row listed as left out this way
+doesn't hide another list's posting with the same title. Closed postings are remembered
 too but never emailed, so one that is re-opened doesn't come back as new. A posting that was already found,
 by a company's own entry or another feed, isn't emailed again, even under a different link:
 the job number in the link (Greenhouse, Ashby, Lever, Workday) is compared, and feeds are also
@@ -637,7 +645,9 @@ repository, such as on a schedule or when you push. This repository has two **wo
 
 Each run starts on a fresh, empty computer, so the job monitor workflow installs Python,
 the packages and a browser, runs `job_monitor.py`, and then **saves `state.json` (and
-`left_out.md`) to the `monitor-state` branch**. That file is how the next run knows which
+`left_out.md`) to the `monitor-state` branch**, gzipped there as `state.json.gz` (about a seventh
+of the size: 41 MB became 6 MB in Dec 2026, far from GitHub's 100 MB limit for a file; to read it,
+download and gunzip it). That file is how the next run knows which
 postings you've already seen and which are waiting to be emailed. The branch always holds a
 single commit, which each run replaces, so it doesn't fill the history, and `main` only
 changes when you change it. To read the full left-out list, open `left_out.md` on that branch
@@ -837,7 +847,7 @@ run that uses the `monitor-state` branch; after that it isn't used or updated.
 | `config_all.json` | Shipped settings; used by default (see step 2) |
 | `targets/*.json` | The companies and lists `config_all.json` checks (big tech, new-grad lists, startups) |
 | `config.json` | Your own settings; use it with `--config config.json` if `config_all.json` exists |
-| `state.json` | Postings already seen, and those waiting to be emailed (auto-managed, don't edit; on GitHub it lives on the `monitor-state` branch) |
+| `state.json` | Postings already seen, and those waiting to be emailed (auto-managed, don't edit; on GitHub it lives on the `monitor-state` branch, gzipped as `state.json.gz`) |
 | `left_out.md` | Every posting the filters left out in the last 7 days (auto-managed; on the `monitor-state` branch) |
 | `boards.md` | Every startup and mid-size company job board checked (auto-managed; on the `monitor-state` branch) |
 | `.github/workflows/` | The GitHub Actions workflows (job monitor and tests) |
