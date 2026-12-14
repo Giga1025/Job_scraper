@@ -4290,6 +4290,28 @@ class HealthTests(MonitorTestCase):
         self.run_both(target(name="OpenSea", url=board, mode="api"))
         self.assertEqual(self.health()[board]["kind"], "failed")
 
+    def test_a_removed_entry_whose_link_is_read_as_a_company_board_is_not_reported(self):
+        # (xAI's entry, removed while the lists still link its Greenhouse board: the board is read in its place, quietly)
+        entry = target(name="Acme on Greenhouse", url=GH_ACME, mode="api")
+        real_get = self.fake_get
+        self.patch(jm.requests, "get", lambda url, *a, **k: FakeResponse("", status_code=404) if url.startswith(GH_ACME)
+                   else real_get(url, *a, **k))
+        self.pages[SIMPLIFY_URL] = json.dumps([simplify_row("Acme", "Software Engineer", url=gh_link(1), days_ago=1)])
+        feed = target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"],
+                      max_age_days=90)
+        boards = {"name": "Company job boards", "mode": "boards", "every_hours": 1, "catch_up_days": 3,
+                  "platforms": ["greenhouse"], "tech_titles": ["software"]}
+        self.run_both(entry, feed, boards)
+        self.run_both(entry, feed, boards)  # (the list's link puts Acme's board in the registry; your entry reads it)
+        self.age(GH_ACME, 7)
+        self.new_acme_posting("ML Engineer")  # (an email, which lists what isn't working)
+        self.run_both(entry, feed, boards)
+        self.assertEqual([p["name"] for p in self.problems], ["Acme on Greenhouse"])
+        self.new_acme_posting("Software Engineer")
+        self.run_both(feed, boards)  # (the entry removed: the board is read as a company board)
+        self.assertEqual(self.problems, [])
+        self.assertNotIn(GH_ACME, self.health())
+
     def test_reasons_in_plain_words(self):
         cases = {"429 Client Error: Too Many Requests for url": "429", "403 Client Error: Forbidden": "403",
                  "Failed to read x: 404 Client Error: Not Found for u": "404", "Read timed out. (read timeout=30)": "in time",
