@@ -112,11 +112,32 @@ def job_key(link) -> tuple | None:
     return ("icims", customer(host), match.group(1)) if match else None
 
 
-def _countries(places: list[str]) -> list[str]:
-    """The countries of a card's places ("US-MA-Pittsfield", "CA-ON-Toronto", "US--Telework"): none
-    if a place isn't a two-letter country, a region and a city (a portal showing "VA-Arlington" puts
-    the state first), so the US filter reads the places' text."""
-    codes = [p.split("-", 1)[0].strip().upper() if re.match(r"^[A-Za-z]{2}-[^-]*-", p.strip()) else None for p in places]
+_US_STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND "
+                 "OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR GU VI".split())
+_FULL_PLACE = re.compile(r"^[A-Za-z]{2}-[^-]*-")  # (country, region, city: "US-MA-Pittsfield", "US--Telework")
+_SHORT_PLACE = re.compile(r"^([A-Za-z]{2})-([^-]*)$")  # (country, then a city, "Remote" or nothing: "IN-Pune", "US-")
+
+
+def _states_first(places: list[str]) -> bool:
+    """Whether a page's places put the US state first ("VA-Arlington", "FL-Titusville"): none is
+    country-region-city or in the US ("US-..."), and some start with a state."""
+    return not any(_FULL_PLACE.match(p.strip()) or p.strip().upper().startswith("US-") for p in places) and any(
+        (m := _SHORT_PLACE.match(p.strip())) and m.group(1).upper() in _US_STATES for p in places)
+
+
+def _countries(places: list[str], states_first: bool = False) -> list[str]:
+    """The countries of a card's places ("US-MA-Pittsfield", "CA-ON-Toronto", "US--Telework", "IN-Pune",
+    "US-"): none if a place doesn't start with a two-letter country, or the page puts states first
+    (states_first) and the place starts with one, so the US filter reads the places' text."""
+    codes = []
+    for place in (p.strip() for p in places):
+        short = _SHORT_PLACE.match(place)
+        if _FULL_PLACE.match(place):
+            codes.append(place[:2].upper())
+        elif short and not (states_first and short.group(1).upper() in _US_STATES):
+            codes.append(short.group(1).upper())
+        else:
+            codes.append(None)
     return [] if None in codes or not codes else list(dict.fromkeys(codes))
 
 
@@ -178,8 +199,7 @@ def jobs_from(html: str, host: str) -> list[dict]:
             label = _text(name, " ") if name is not None else ""
             if "location" in label.lower() and not _NOT_A_PLACE.search(label):
                 places += [p for span in side.xpath(f"./span[not({_has_class('field-label')})]") for p in _split_places(_text(span, "\n"))]
-        job = {"title": title[:200], "url": url, "location": "; ".join(dict.fromkeys(places))[:300],
-               "countries": _countries(places)}
+        job = {"title": title[:200], "url": url, "location": "; ".join(dict.fromkeys(places))[:300], "places": places}
         for span in card.xpath(".//span[@title]"):
             try:
                 when = datetime.strptime(span.get("title").strip(), "%m/%d/%Y %I:%M %p")
@@ -188,6 +208,9 @@ def jobs_from(html: str, host: str) -> list[dict]:
             job["posted"] = when.replace(tzinfo=timezone.utc).isoformat()
             break
         jobs.append(job)
+    states_first = _states_first([p for job in jobs for p in job["places"]])
+    for job in jobs:
+        job["countries"] = _countries(job.pop("places"), states_first)
     return jobs
 
 
@@ -280,7 +303,7 @@ def read_portal(host: str, get_page) -> list[dict] | None:
     lacking = sorted((job for job in jobs if job["url"] not in recorded and (not job["countries"] or not job.get("posted"))
                       and wanted and wanted(job)), key=lambda job: -int(job_key(job["url"])[2]))
     for job in lacking[:DETAILS_PER_READ]:
-        found = details(get_page(job["url"] + ("&" if "?" in job["url"] else "?") + "in_iframe=1") or "")
+        found = details(_get(get_page, job["url"] + ("&" if "?" in job["url"] else "?") + "in_iframe=1") or "")
         if found.get("countries") and not job["countries"]:
             job["countries"] = found["countries"]
         if found.get("location") and not job["location"]:

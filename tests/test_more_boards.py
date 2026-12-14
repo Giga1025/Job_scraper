@@ -391,7 +391,8 @@ class IcimsTests(unittest.TestCase):
                           icims_card(90055, "Platform Engineer", place="Remote"),
                           icims_card(90056, "Systems Engineer", place="US-VA-Herndon | Remote"),  # (one place without a country)
                           icims_card(1, "Elsewhere", host="careers-other.icims.com"),
-                          icims_card(90057, "Test Engineer", place="VA-Arlington"),  # (the state first: no country)
+                          icims_card(90057, "Test Engineer", place="IN-Pune"),  # (a country and a city)
+                          icims_card(90060, "QA Engineer", place="CA-"),  # (a country and nothing)
                           # (the place in the card's header; a field named for a place that isn't one)
                           '<li class="iCIMS_JobCardItem"><div class="row"><div class="col-xs-6 header left"><span class="sr-only field-label">'
                           'Job Locations</span><span>US-MA-Boston | CA-ON-Toronto</span></div><div class="col-xs-12 title">'
@@ -405,9 +406,17 @@ class IcimsTests(unittest.TestCase):
             ("Data Engineer", "https://careers-acme.icims.com/jobs/90054/data-engineer/job", "", [], None),
             ("Platform Engineer", "https://careers-acme.icims.com/jobs/90055/platform-engineer/job", "Remote", [], None),
             ("Systems Engineer", "https://careers-acme.icims.com/jobs/90056/systems-engineer/job", "US-VA-Herndon; Remote", [], None),
-            ("Test Engineer", "https://careers-acme.icims.com/jobs/90057/test-engineer/job", "VA-Arlington", [], None),
+            ("Test Engineer", "https://careers-acme.icims.com/jobs/90057/test-engineer/job", "IN-Pune", ["IN"], None),
+            ("QA Engineer", "https://careers-acme.icims.com/jobs/90060/qa-engineer/job", "CA-", ["CA"], None),
             ("Cloud Engineer", "https://careers-acme.icims.com/jobs/90058/x/job", "US-MA-Boston; CA-ON-Toronto", ["US", "CA"], None)])
         self.assertEqual(icims.jobs_from("", self.HOST), [])
+        # A portal that puts the state first ("VA-Arlington", "FL-Titusville"; no country-region-city anywhere on the page):
+        # those aren't countries, though "IN-Pune" elsewhere is one.
+        states = icims_page(icims_card(1, "Test Engineer", place="VA-Arlington"), icims_card(2, "Data Engineer", place="FL-Titusville"),
+                            icims_card(3, "ML Engineer", place="Remote"))
+        self.assertEqual([j["countries"] for j in icims.jobs_from(states, self.HOST)], [[], [], []])
+        india = icims_page(icims_card(1, "Test Engineer", place="IN-Pune"), icims_card(2, "Data Engineer", place="US-Remote"))
+        self.assertEqual([j["countries"] for j in icims.jobs_from(india, self.HOST)], [["IN"], ["US"]])
         # (a page that declares its encoding, which lxml won't take as text)
         declared = '<?xml version="1.0" encoding="utf-8"?>' + icims_page(icims_card(90059, "Software Engineer"))
         self.assertEqual([j["title"] for j in icims.jobs_from(declared, self.HOST)], ["Software Engineer"])
@@ -482,6 +491,16 @@ class IcimsTests(unittest.TestCase):
                           "https://careers-acme.icims.com/jobs/1/software-engineer/job?in_iframe=1"])
         self.assertEqual(jobs["ML Engineer"]["countries"], ["US"])  # (its card's place stays)
         self.assertEqual(jobs["Data Engineer"]["countries"], [])
+        # A posting's page that doesn't answer is asked for once more.
+        failed = set()
+
+        def flaky(url):
+            if "search" not in url and url not in failed:
+                failed.add(url)
+                return None
+            return get(url)
+        jobs = {j["title"]: j for j in icims.read_portal(self.HOST, flaky)}
+        self.assertEqual(jobs["Software Engineer"]["countries"], ["IN"])
         self.assertEqual(icims.details("<html></html>"), {})
         # A page without a real date gives iCIMS's placeholder, now minus two years, and one without a real country
         # "UNAVAILABLE": neither is taken (the posting isn't old, nor outside the US).
