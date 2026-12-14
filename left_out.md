@@ -1,0 +1,1056 @@
+# Left out by your filters
+
+Postings from the last 7 days that your role filter left out, newest first, so a role with an unusual title isn't missed. Written by the job monitor; to change what is left out, edit `role_filter` in config_all.json.
+
+## 2026-12-14
+
+- [Administrative Business Partner, Richmond Metro Data Centers](https://www.google.com/about/careers/applications/jobs/results/83585072908640966-administrative-business-partner-richmond-metro-data-centers?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Partner)*
+- [Procurement Executive, 3P QC Procurement](https://www.amazon.jobs/careers/jobs/10627764) · Amazon · *not engineering (Procurement)*
+- [Sales Operations Manager, Business Operations II, JP B2C Variable](https://www.amazon.jobs/careers/jobs/10627760) · Amazon · *senior (Manager)*
+- [Transportation Specialist - Transportation, NOC Outbound](https://www.amazon.jobs/careers/jobs/10627759) · Amazon · *not engineering (Specialist)*
+- [ACES Specialist](https://www.amazon.jobs/careers/jobs/10627625) · Amazon · *not engineering (Specialist)*
+- [Kierownik Obszaru / Kierownik Logistyki / Kierownik Magazynu - Area Manager](https://www.amazon.jobs/careers/jobs/10627757) · Amazon · *senior (Manager)*
+- [Sr. Program Manager - APAC Community Operations, Community Operations](https://www.amazon.jobs/careers/jobs/10627660) · Amazon · *senior (Sr)*
+- [Wealth Management - Hyderabad - US Deposits (Backoffice Fulfillment) - Specialist hiring Hyderabad · India · Call Center Representative](https://higher.gs.com/roles/145256) · Goldman Sachs · *not engineering (Wealth)*
+- [Legal, Global Banking & Markets Regulatory, Executive Director, Singapore Singapore · Singapore · Vice President](https://higher.gs.com/roles/187471) · Goldman Sachs · *senior (Director)*
+- [Relationship Banker - Elizabeth North Broad - Elizabeth, NJ (Bilingual Spanish/English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814244) · JPMorgan Chase · Elizabeth, NJ, United States · *not engineering (Banker)*
+- [Affordable Housing Finance Product Manager - Executive Director](https://morganstanley.eightfold.ai/careers/job/549799090315) · Morgan Stanley · *senior (Manager)*
+- [Fiduciary Consulting Group - Institutional Retirement Consultant - Executive Director](https://morganstanley.eightfold.ai/careers/job/549800809086) · Morgan Stanley · *senior (Director)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549801187216) · Morgan Stanley · *not engineering (Client Service)*
+- [Product Manager and Project Lead – Analytics and Data, Executive Director](https://morganstanley.eightfold.ai/careers/job/549799536455) · Morgan Stanley · *senior (Manager)*
+- [Corporate Deposits Service Lead \| Product Servicing - Executive Director](https://morganstanley.eightfold.ai/careers/job/549800977765) · Morgan Stanley · *senior (Lead)*
+- [Product Manager – Workplace Platforms - Assistant Vice President](https://morganstanley.eightfold.ai/careers/job/549800636612) · Morgan Stanley · *senior (Manager)*
+- [Executive Director - Market Risk Manager, Head of XVA Coverage, US (Risk Management)](https://morganstanley.eightfold.ai/careers/job/549796897503) · Morgan Stanley · *senior (Director)*
+- [Digital Lending Platforms Product Manager - Assistant Vice President](https://morganstanley.eightfold.ai/careers/job/549798884812) · Morgan Stanley · *senior (Manager)*
+- [Executive Director, Real Estate - Asset Manager, Industrials](https://morganstanley.eightfold.ai/careers/job/549799157590) · Morgan Stanley · *senior (Director)*
+- [Product Manager - Assistant Vice President](https://morganstanley.eightfold.ai/careers/job/549800828151) · Morgan Stanley · *senior (Manager)*
+- [Insurance & Annuities Strategy / Product Manager, Assistant Vice President/Vice President](https://morganstanley.eightfold.ai/careers/job/549800454240) · Morgan Stanley · *senior (Manager)*
+- [Vice President, Digital Lending Platforms Product Manager](https://morganstanley.eightfold.ai/careers/job/549801762760) · Morgan Stanley · *senior (Vice President)*
+- [Internal Audit Data Analyst](https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010) · Snowflake · *not engineering (Audit)*
+- [RVP, Commercial Expansion Sales - East](https://jobs.ashbyhq.com/snowflake/28cd9b32-6996-44d0-93fa-89c5d63356f4) · Snowflake · *not tech (Sales)*
+- [Compute Hardware Applications Engineer](https://careers.qualcomm.com/careers/job/446721489861) · Qualcomm · *not software (Hardware)*
+- [New Seller Recruiting , Account Manager, Life & Leisure](https://www.amazon.jobs/careers/jobs/10627659) · Amazon · *senior (Manager)*
+- [Sr. ESM (M-GFS), SI - GFS](https://www.amazon.jobs/careers/jobs/10627655) · Amazon · *senior (Sr)*
+- [Marketing Manager- Events, Amazon Ads Marketing Team](https://www.amazon.jobs/careers/jobs/10625469) · Amazon · *senior (Manager)*
+- [Network Infrastructure Deployment Manager, Infra Networking](https://www.amazon.jobs/careers/jobs/10627653) · Amazon · *senior (Manager)*
+- [Data & Reporting Analyst, Relay Operations Center Tech & Ops integration](https://www.amazon.jobs/careers/jobs/10622447) · Amazon · *not engineering (Operations)*
+- [Manager I, Support Engineering, CORS - Rapid Solutions](https://www.amazon.jobs/careers/jobs/10627651) · Amazon · *senior (Manager)*
+- [\*\*Manager I, MLD, Ops, GO-AI](https://www.amazon.jobs/careers/jobs/10627650) · Amazon · *senior (Manager)*
+- [Risk Manager, RISC (Program)](https://www.amazon.jobs/careers/jobs/10627649) · Amazon · *senior (Manager)*
+- [Marketing Manager, Amazon Business Australia](https://www.amazon.jobs/careers/jobs/10627645) · Amazon · *senior (Manager)*
+- [Sr Software Engineer - Android](https://paypal.eightfold.ai/careers/job/274923558971) · PayPal · *senior (Sr)*
+- [Internal Auditor, Goldman Sachs Korea Co. Ltd, Vice President, Seoul Seoul · Korea, Republic of · Vice President](https://higher.gs.com/roles/158823) · Goldman Sachs · *senior (Vice President)*
+- [Sr. Manager, Consumer FP&A](https://paypal.eightfold.ai/careers/job/274923923358) · PayPal · *senior (Sr)*
+- [Staff Experience Designer](https://paypal.eightfold.ai/careers/job/274923558916) · PayPal · *senior (Staff)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549801808280) · Morgan Stanley · *not engineering (Client Service)*
+- [Global Financial Crimes Anti-Corruption Group Officer](https://morganstanley.eightfold.ai/careers/job/549801763390) · Morgan Stanley · *not engineering (Financial)*
+- [Private Markets Hedging Senior Analyst / Associate](https://morganstanley.eightfold.ai/careers/job/549801810736) · Morgan Stanley · *senior (Senior)*
+- [Principal Software Engineer, Developer Productivity - AI Experiences, Microsoft Edge](https://apply.careers.microsoft.com/careers/job/1970393557076109) · Microsoft — US Entry Level · *senior (Principal)*
+- [Principal Software Engineer (AI / Agentic Developer Productivity)](https://apply.careers.microsoft.com/careers/job/1970393556939860) · Microsoft — US Entry Level · *senior (Principal)*
+- [Principal Software Engineer, Developer Acceleration - AI Experiences, Microsoft Edge](https://apply.careers.microsoft.com/careers/job/1970393557076104) · Microsoft — US Entry Level · *senior (Principal)*
+- [Sr. Software Engineer - CTJ - POLY](https://apply.careers.microsoft.com/careers/job/1970393557070491) · Microsoft — US Entry Level · *senior (Sr)*
+- [Senior Software Engineer - Responsible AI - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393556860172) · Microsoft — US Entry Level · *senior (Senior)*
+- [Manager, Customer Systems Product Management, Apple Store Online](https://jobs.apple.com/en-us/details/200697529-0157/manager-customer-systems-product-management-apple-store-online?team=CORSV) · Apple · *senior (Manager)*
+- [Manager III, Data Engineering - AMZ10325267](https://www.amazon.jobs/en/jobs/10619535/manager-iii-data-engineering-amz10325267) · Amazon · *senior (Manager)*
+- [Senior Program Manager, RSR Desing Engineering](https://www.amazon.jobs/en/jobs/10619466/senior-program-manager-rsr-desing-engineering) · Amazon · *senior (Senior)*
+- [Product Designer, Human Interface Los Angeles, CA ⋅ Seattle, WA ⋅ Burlingame, CA ⋅ New York, NY Design & User Experience Design](https://www.metacareers.com/profile/job_details/1566155018177167) · Meta · *not engineering (Designer)*
+- [Software Engineering Manager Menlo Park, CA Software Engineering Engineering](https://www.metacareers.com/profile/job_details/28247714948264084) · Meta · *senior (Manager)*
+- [Senior Specialist, Enterprise Servicing - PayPal Ads](https://paypal.eightfold.ai/careers/job/274923559061) · PayPal · *senior (Senior)*
+- [Sr Machine Learning Engineer](https://paypal.eightfold.ai/careers/job/274923558963) · PayPal · *senior (Sr)*
+- [Sr. Director, Sourcing and Third-Party Risk Management](https://paypal.eightfold.ai/careers/job/274923664968) · PayPal · *senior (Sr)*
+- [Staff Data Scientist - Marketing Data Science](https://paypal.eightfold.ai/careers/job/274923645257) · PayPal · *senior (Staff)*
+- [Lead Product Manager, Loyalty in New Markets](https://paypal.eightfold.ai/careers/job/274923559035) · PayPal · *senior (Lead)*
+- [Product Manager, Sales Technology](https://paypal.eightfold.ai/careers/job/274923555271) · PayPal · *senior (Manager)*
+- [Trade & Working Capital - Global Trade Sales Originator - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765273) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Vice President)*
+- [Lead Software Engineer (Java and Python) - Enterprise Technology Data Protection & Recovery](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766047) · JPMorgan Chase · OH, United States · *senior (Lead)*
+- [Lead Software Engineer (Java/Spring and Python) - Data Protection & Recovery](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766056) · JPMorgan Chase · OH, United States · *senior (Lead)*
+- [Part Time (30 Hours) Associate Banker, Main St Salinas Branch, Salinas, CA, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810189) · JPMorgan Chase · Salinas, CA, United States · *not engineering (Associate Banker)*
+- [Agentic AI - Technical Lead - VP](https://morganstanley.eightfold.ai/careers/job/549801342230) · Morgan Stanley · *senior (Lead)*
+- [Marketing & Communications Risk](https://morganstanley.eightfold.ai/careers/job/549801532721) · Morgan Stanley · *not engineering (Marketing)*
+- [Private Wealth Management International Client Service Associate - Bilingual: Spanish/English](https://morganstanley.eightfold.ai/careers/job/549801216186) · Morgan Stanley · *not engineering (Wealth)*
+- [Director, Strategic Software Sourcing](https://morganstanley.eightfold.ai/careers/job/549800795189) · Morgan Stanley · *senior (Director)*
+- [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/149bb5c8-3281-4a6e-9924-2218038c9070) · Snowflake · *senior (Senior)*
+- [Solution Engineer](https://jobs.ashbyhq.com/snowflake/e5e35ae2-ecbb-4e6d-bc62-2731381abaaf) · Snowflake · *not tech (Solution Engineer)*
+- [Principal Product Marketing Manager - AI](https://jobs.ashbyhq.com/snowflake/0d7f4c12-fc1b-481d-b61b-4984ece8606d) · Snowflake · *senior (Principal)*
+- [Senior Territory Account Executive (San Fran)](https://boards.greenhouse.io/cloudflare/jobs/8417466?gh_jid=8417466) · Cloudflare · Hybrid · *senior (Senior)*
+- [Consulting IBM Delivery Consultant Entry Level Austin, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138636&source=WEB_Search_NA) · IBM · *not engineering (Consulting)*
+- [Project Management Delivery Project Manager Entry Level Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146916&source=WEB_Search_NA) · IBM · *senior (Manager)*
+- [Infrastructure & Technology Technical Support - Hardware and Software Products ELH Tucson - 2027 Entry Level TUCSON, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=147863&source=WEB_Search_NA) · IBM · *not tech (Technical Support)*
+- [Enterprise Operations Risk Management & Controls Professional 2027 – Americas Entry Level Armonk, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131535&source=WEB_Search_NA) · IBM · *not engineering (Operations)*
+- [Manager, Apple Store Online Operations Optimization](https://jobs.apple.com/en-us/details/200697557-0836/manager-apple-store-online-operations-optimization?team=SLDEV) · Apple · *senior (Manager)*
+- [US-Business Expert](https://jobs.apple.com/en-us/details/200697549-2501/us-business-expert?team=APPST) · Apple · *not engineering (Expert)*
+- [Global Supply Manager (GSM) - Mechanical Enclosures](https://jobs.apple.com/en-us/details/200697511-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG) · Apple · *senior (Manager)*
+- [Research Scientist Intern, Feed Recommendations (PhD) Bellevue, WA ⋅ Menlo Park, CA AI Infrastructure AI Research Artificial Intelligence Infrastructure Internship - PhD Research Software Engineering](https://www.metacareers.com/profile/job_details/29044546168568671) · Meta · *internship (Intern)*
+- [Director, Network Engineering Menlo Park, CA Infrastructure Network Engineering](https://www.metacareers.com/profile/job_details/1481793627449467) · Meta · *senior (Director)*
+- [Design Producer, Wearables Devices Burlingame, CA ⋅ New York, NY ⋅ San Francisco, CA Design & User Experience Design Program Management](https://www.metacareers.com/profile/job_details/1809148017043209) · Meta · *not engineering (Design)*
+- [Supply Chain Operations Program Manager Sunnyvale, CA AR/VR Program Management](https://www.metacareers.com/profile/job_details/937115378819485) · Meta · *senior (Manager)*
+- [Product Experiences Lead Burlingame, CA ⋅ New York, NY Facebook Reality Labs Program Management](https://www.metacareers.com/profile/job_details/1450420857223610) · Meta · *senior (Lead)*
+- [Sr Machine Learning Engineer](https://paypal.eightfold.ai/careers/job/274923558972) · PayPal · *senior (Sr)*
+- [Sr Machine Learning Engineer](https://paypal.eightfold.ai/careers/job/274923558965) · PayPal · *senior (Sr)*
+- [Senior Software Engineer - Python](https://paypal.eightfold.ai/careers/job/274922434543) · PayPal · *senior (Senior)*
+- [Sr Cybersecurity Engineer - Data Protection](https://paypal.eightfold.ai/careers/job/274923645147) · PayPal · *senior (Sr)*
+- [Lead Product Manager, Loyalty in Payments](https://paypal.eightfold.ai/careers/job/274923559042) · PayPal · *senior (Lead)*
+- [Senior Product Manager](https://paypal.eightfold.ai/careers/job/274923558991) · PayPal · *senior (Senior)*
+- [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923558973) · PayPal · *senior (Sr)*
+- [Senior Lead Infrastructure Engineer - Enterprise Technology Data Protection & Recovery](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772820) · JPMorgan Chase · OH, United States · *senior (Senior)*
+- [Associate Banker, 40 Hours, Greenville, OH - Greenville Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809482) · JPMorgan Chase · Greenville, OH, United States · *not engineering (Associate Banker)*
+- [Growth - Lifecycle Marketing Manager](https://jobs.ashbyhq.com/openai/4b5199c5-2f07-47bd-aed9-0962c10bf379) · OpenAI · San Francisco · *senior (Manager)*
+- [Senior Business Planner](https://apply.careers.microsoft.com/careers/job/1970393557047412) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Business Planner - XBOX Accessories](https://apply.careers.microsoft.com/careers/job/1970393557075097) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Business Planner, Copilot Studios](https://apply.careers.microsoft.com/careers/job/1970393557052923) · Microsoft — US Entry Level · *senior (Senior)*
+- [Business Planner - Strategic Partner Engagement](https://apply.careers.microsoft.com/careers/job/1970393557047403) · Microsoft — US Entry Level · *not tech (Partner)*
+- [Senior Business Planner](https://apply.careers.microsoft.com/careers/job/1970393557076161) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Social Strategy Lead](https://apply.careers.microsoft.com/careers/job/1970393557006771) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Corporate Strategy & Development Manager](https://apply.careers.microsoft.com/careers/job/1970393557053428) · Microsoft — US Entry Level · *senior (Senior)*
+- [Principal Strategy and Planning Leader](https://apply.careers.microsoft.com/careers/job/1970393557016409) · Microsoft — US Entry Level · *senior (Principal)*
+- [Director of Product Strategy, Commerce](https://apply.careers.microsoft.com/careers/job/1970393557040463) · Microsoft — US Entry Level · *senior (Director)*
+- [iPhone Product Design Engineering Program Manager (PD EPM)](https://jobs.apple.com/en-us/details/200658402-0836/iphone-product-design-engineering-program-manager-pd-epm?team=HRDWR) · Apple · *senior (Manager)*
+- [Project Manager, AppleCare Technologies](https://jobs.apple.com/en-us/details/200697551-0157/project-manager-applecare-technologies?team=CUST) · Apple · *senior (Manager)*
+- [Project Manager, AppleCare Technologies](https://jobs.apple.com/en-us/details/200697551-3956/project-manager-applecare-technologies?team=CUST) · Apple · *senior (Manager)*
+- [Sr. Software Development Engineer, Leo Production Engineering Platforms](https://www.amazon.jobs/en/jobs/10619586/sr-software-development-engineer-leo-production-engineering-platforms) · Amazon · *senior (Sr)*
+- [Area Schedule Lead, Mega Campus Rayville, LA ⋅ Bowling Green, OH ⋅ Remote, US Data Center Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/1307734557921429) · Meta · *senior (Lead)*
+- [Commercial Sourcing Manager, CPU Menlo Park, CA ⋅ Fremont, CA Data Center Data Center Operations](https://www.metacareers.com/profile/job_details/1137236809036629) · Meta · *senior (Manager)*
+- [Head of Compliance & Assurance Menlo Park, CA Security Program Management](https://www.metacareers.com/profile/job_details/1728142584963155) · Meta · *senior (Head of)*
+- [Platform Partner Marketing Manager](https://stripe.com/jobs/search?gh_jid=8404125) · Stripe · US-Remote or San Francisco · *senior (Manager)*
+- [Sr Manager of Software Engineering - Java / AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802184) · JPMorgan Chase · Houston, TX, United States · *senior (Sr)*
+- [Data Scientist Lead-Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806845) · JPMorgan Chase · New York, NY, United States · *senior (Lead)*
+- [Private Wealth Management Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549801439069) · Morgan Stanley · *not engineering (Wealth)*
+- [Enterprise Sales Engineer - NorthCentral](https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272) · Datadog · Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote · *not tech (Sales)*
+- [Graphics System/Silicon Validation Engineer](https://careers.qualcomm.com/careers/job/446721331002) · Qualcomm · *not software (Silicon)*
+- [Senior Corporate Counsel](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Corporate-Counsel_JR369572) · Salesforce · California - San Francisco · *senior (Senior)*
+- [Senior Technical Architect - Voice - Contact Center](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619) · Salesforce · 5 Locations · *senior (Senior)*
+- [Applied AI Architect - Consumer Business Services](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157) · Salesforce · 14 Locations · *not tech (Applied AI Architect)*
+- [Critical Environment (CE) Energy Marshall](https://apply.careers.microsoft.com/careers/job/1970393557115449) · Microsoft — US Entry Level · *not tech (Critical Environment)*
+- [Customer Advisor](https://apply.careers.microsoft.com/careers/job/1970393557132449) · Microsoft — US Entry Level · *not engineering (Advisor)*
+- [Technical Program Manager II](https://apply.careers.microsoft.com/careers/job/1970393557114695) · Microsoft — US Entry Level · *senior (Manager)*
+- [Construction Project Manager](https://apply.careers.microsoft.com/careers/job/1970393557114699) · Microsoft — US Entry Level · *senior (Manager)*
+- [Technical Program Manager II, AI Hardware Serviceability & Operational Readiness](https://apply.careers.microsoft.com/careers/job/1970393557113825) · Microsoft — US Entry Level · *senior (Manager)*
+- [Account Strategist, Small Business Sales, Google Customer Solutions](https://www.google.com/about/careers/applications/jobs/results/113687399174677190-account-strategist-small-business-sales-google-customer-solutions?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Sales)*
+- [Data Center Technician I](https://www.google.com/about/careers/applications/jobs/results/106087574803489478-data-center-technician-i?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Data Center Facilities Technician](https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Data Center Facilities Technician II, Mechanical](https://www.google.com/about/careers/applications/jobs/results/128037331587211974-data-center-facilities-technician-ii-mechanical?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Data Center Technician II (3rd Shift)](https://www.google.com/about/careers/applications/jobs/results/111161700706591430-data-center-technician-ii-3rd-shift?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Compliance](https://www.google.com/about/careers/applications/jobs/results/105901087323497158-technical-program-manager-data-center-risk-and-compliance-csrm-strategic-policy-assurance-risk-and-compliance?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *senior (Manager)*
+- [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174-technical-program-manager-data-center-risk-and-compliance-csrm?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *senior (Manager)*
+- [Contracts and Automation Specialist, YouTube](https://www.google.com/about/careers/applications/jobs/results/92528002272764614-contracts-and-automation-specialist-youtube?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not engineering (Specialist)*
+- [Data Center Facilities Technician, Mechanical](https://www.google.com/about/careers/applications/jobs/results/73062248414618310-data-center-facilities-technician-mechanical?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Data Center Facilities Technician, Sever Floor](https://www.google.com/about/careers/applications/jobs/results/133740584299832006-data-center-facilities-technician-sever-floor?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Administrative Business Partner II, Data Center Operations](https://www.google.com/about/careers/applications/jobs/results/117920810999390918-administrative-business-partner-ii-data-center-operations?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Partner)*
+- [Data Center Technician III](https://www.google.com/about/careers/applications/jobs/results/82483619955647174-data-center-technician-iii?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Data Center Technician](https://www.google.com/about/careers/applications/jobs/results/105807010359845574-data-center-technician?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Data Center Technician III](https://www.google.com/about/careers/applications/jobs/results/81151011862782662-data-center-technician-iii?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Data Center Technician](https://www.google.com/about/careers/applications/jobs/results/75028931119325894-data-center-technician?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Administrative Business Partner, YouTube Engineering](https://www.google.com/about/careers/applications/jobs/results/97914990773576390-administrative-business-partner-youtube-engineering?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Partner)*
+- [Data Center Technician](https://www.google.com/about/careers/applications/jobs/results/127769617685717702-data-center-technician?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Data Center Technician](https://www.google.com/about/careers/applications/jobs/results/118123327297331910-data-center-technician?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Hardware Engineering Program Manager (HW EPM)](https://jobs.apple.com/en-us/details/200699387-0836/hardware-engineering-program-manager-hw-epm?team=HRDWR) · Apple · *senior (Manager)*
+- [US-Lead](https://jobs.apple.com/en-us/details/200679009-2412/us-lead?team=APPST) · Apple · *senior (Lead)*
+- [Senior iOS Engineer, Retail Demo Apps](https://jobs.apple.com/en-us/details/200699432-3956/senior-ios-engineer-retail-demo-apps?team=SFTWR) · Apple · *senior (Senior)*
+- [Senior OS Engineer, Media Playback - Media, Graphics & Compute Technologies](https://jobs.apple.com/en-us/details/200699415-3543/senior-os-engineer-media-playback-media-graphics-compute-technologies?team=SFTWR) · Apple · *senior (Senior)*
+- [Project Manager - Digital Commerce (Apple Store Online)](https://jobs.apple.com/en-us/details/200699402-0157/project-manager-digital-commerce-apple-store-online?team=SLDEV) · Apple · *senior (Manager)*
+- [Senior Manager, Global Customer Lifecycle Marketing](https://jobs.apple.com/en-us/details/200699400-0836/senior-manager-global-customer-lifecycle-marketing?team=SLDEV) · Apple · *senior (Senior)*
+- [Wireless SOC Design Verification Engineer](https://jobs.apple.com/en-us/details/200699199-1697/wireless-soc-design-verification-engineer?team=HRDWR) · Apple · *not software (Design Verification)*
+- [Wireless SOC Design Verification Engineer](https://jobs.apple.com/en-us/details/200699199-3543/wireless-soc-design-verification-engineer?team=HRDWR) · Apple · *not software (Design Verification)*
+- [Wireless SOC Design Verification Engineer](https://jobs.apple.com/en-us/details/200699199-3956/wireless-soc-design-verification-engineer?team=HRDWR) · Apple · *not software (Design Verification)*
+- [Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10627619) · Amazon · *senior (Staff)*
+- [Overnight Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10627616) · Amazon · *senior (Staff)*
+- [Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10627617) · Amazon · *senior (Staff)*
+- [Team Lead, Sort Center](https://www.amazon.jobs/careers/jobs/10627614) · Amazon · *senior (Lead)*
+- [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/careers/jobs/10627610) · Amazon · *internship (Intern)*
+- [Senior Program Manager, Japan AVS, Japan AVS](https://www.amazon.jobs/careers/jobs/10625549) · Amazon · *senior (Senior)*
+- [Product Manager Sunnyvale, CA ⋅ Bellevue, WA ⋅ Menlo Park, CA ⋅ Seattle, WA ⋅ Burlingame, CA ⋅ +6 more Product Management Product Strategy](https://www.metacareers.com/profile/job_details/1238249364564427) · Meta · *senior (Manager)*
+- [Applied AI Architect, Meta Enterprise Platform Austin, TX ⋅ Menlo Park, CA ⋅ Seattle, WA ⋅ New York, NY ⋅ San Francisco, CA Sales & Marketing Software Engineering Sales Solutions Engineering](https://www.metacareers.com/profile/job_details/1121828427300243) · Meta · *not tech (Applied AI Architect)*
+- [Account Executive, Model AI API Austin, TX ⋅ Menlo Park, CA ⋅ Seattle, WA ⋅ New York, NY ⋅ San Francisco, CA ⋅ +1 more Sales & Marketing Sales](https://www.metacareers.com/profile/job_details/1703377331496469) · Meta · *not tech (Account Executive)*
+- [Security Strategist Menlo Park, CA ⋅ New York, NY ⋅ Remote, US Security Engineering](https://www.metacareers.com/profile/job_details/1878896683114165) · Meta · *not engineering (Strategist)*
+- [Data Analyst, Global Partnerships & Content Menlo Park, CA Data & Analytics Analytics](https://www.metacareers.com/profile/job_details/1873100127055315) · Meta · *not engineering (Partnerships)*
+- [Software Engineer 5 - Ads Signals & Targeting](https://explore.jobs.netflix.net/careers/jobs/790319856035) · Netflix · *senior (Engineer 5)*
+- [Industrial Security Specialist](https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9) · Palantir · Washington, D.C. · *not engineering (Specialist)*
+- [Support Specialist](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) · Palantir · Washington, D.C. · *not engineering (Support)*
+- [Workplace Operations Lead](https://jobs.lever.co/palantir/808cd495-76c2-4c64-b4e1-53d3681a6dfd) · Palantir · New York, NY · *senior (Lead)*
+- [Account Executive, Enterprise (Grower)](https://stripe.com/jobs/search?gh_jid=8431967) · Stripe · US-San Francisco · *not tech (Account Executive)*
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=8110261) · Stripe · San Francisco, Seattle, Remote · *not tech (Account Executive)*
+- [Account Executive, Enterprise - Hunter](https://stripe.com/jobs/search?gh_jid=7930343) · Stripe · US-SF, US-Seattle, US-West-Remote · *not tech (Account Executive)*
+- [Account Executive, Enterprise Marketplaces (Grower)](https://stripe.com/jobs/search?gh_jid=8431965) · Stripe · Remote · *not tech (Account Executive)*
+- [Account Executive, Product - Issuing & Treasury (Hunter)](https://stripe.com/jobs/search?gh_jid=8413289) · Stripe · San Francisco, NYC · *not tech (Account Executive)*
+- [Account Executive, Product (Payouts Velocity Lifecycle)](https://stripe.com/jobs/search?gh_jid=8467498) · Stripe · New York, South San Francisco · *not tech (Account Executive)*
+- [Account Executive, SMB Hunter](https://stripe.com/jobs/search?gh_jid=8330808) · Stripe · Sydney Or Mebourne · *not tech (Account Executive)*
+- [AI Solutions Program Manager, Finance](https://stripe.com/jobs/search?gh_jid=8404118) · Stripe · SF, SEA, NYC, CHI · *senior (Manager)*
+- [Deal Pricing Lead](https://stripe.com/jobs/search?gh_jid=8397983) · Stripe · SF, NYC, Seattle, Chicago, Remote · *senior (Lead)*
+- [Frontend Engineer, Payments & Risk](https://stripe.com/jobs/search?gh_jid=8289422) · Stripe · N/A · *frontend (Frontend)*
+- [Growth Marketing Manager, Lifecycle](https://stripe.com/jobs/search?gh_jid=8257502) · Stripe · Remote, US · *senior (Manager)*
+- [GTM Program Manager, Pricing & Product Changes](https://stripe.com/jobs/search?gh_jid=8397979) · Stripe · Remote US · *senior (Manager)*
+- [GTM Territory Operations, Senior Lead](https://stripe.com/jobs/search?gh_jid=8475690) · Stripe · Chicago, Remote · *senior (Senior)*
+- [Head of Startup Sales (Grower) - AMER](https://stripe.com/jobs/search?gh_jid=8110416) · Stripe · San Francisco · *senior (Head of)*
+- [Integrated Campaigns Manager, OpenRouter](https://stripe.com/jobs/search?gh_jid=8445140) · Stripe · US Remote · *senior (Manager)*
+- [Manager, Recruiting and Interviewing Operations](https://stripe.com/jobs/search?gh_jid=8438345) · Stripe · US-REM, CHI, ATL · *senior (Manager)*
+- [Paid Media Lead, OpenRouter](https://stripe.com/jobs/search?gh_jid=8440115) · Stripe · US - Remote · *senior (Lead)*
+- [People Process Optimization Specialist](https://stripe.com/jobs/search?gh_jid=8386608) · Stripe · US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto · *not engineering (People)*
+- [People Systems Recruiting Administrator](https://stripe.com/jobs/search?gh_jid=8469541) · Stripe · US - Remote · *not tech (Recruiting)*
+- [Product Designer, Design AI](https://stripe.com/jobs/search?gh_jid=8464591) · Stripe · US / Canada · *not engineering (Designer)*
+- [Product Designer, Revenue](https://stripe.com/jobs/search?gh_jid=8448104) · Stripe · US / Canada · *not engineering (Designer)*
+- [Product Lead, Authorization Boost](https://stripe.com/jobs/search?gh_jid=8447249) · Stripe · New York, Seattle, San Francisco, US - Remote · *senior (Lead)*
+- [Recruiting Biz Ops - Business Analyst](https://stripe.com/jobs/search?gh_jid=8404120) · Stripe · US-Remote, Chicago, Atlanta · *not tech (Recruiting)*
+- [Sales Manager, Account Executives - Startups (Grower)](https://stripe.com/jobs/search?gh_jid=7368924) · Stripe · Chicago · *senior (Manager)*
+- [Sales Manager, AI Startups - Grower](https://stripe.com/jobs/search?gh_jid=8458010) · Stripe · San Francisco · *senior (Manager)*
+- [Social Media Lead](https://stripe.com/jobs/search?gh_jid=8240576) · Stripe · SF · *senior (Lead)*
+- [SOX IT Controls Lead](https://stripe.com/jobs/search?gh_jid=8467493) · Stripe · SEA, SF · *senior (Lead)*
+- [Specialist Solutions Architect, Billing](https://stripe.com/jobs/search?gh_jid=8146604) · Stripe · AMER · *not tech (Solutions Architect)*
+- [Specialist Solutions Architect, Crypto & Stablecoin](https://stripe.com/jobs/search?gh_jid=8144172) · Stripe · US-NY · *not tech (Solutions Architect)*
+- [Staff Data Scientist, MaaS Risk](https://stripe.com/jobs/search?gh_jid=8443759) · Stripe · N/A · *senior (Staff)*
+- [Staff Engineer, ML Platform](https://stripe.com/jobs/search?gh_jid=7939868) · Stripe · San Francisco, Seattle, New York City · *senior (Staff)*
+- [Staff Software Engineer, Core Infrastructure](https://stripe.com/jobs/search?gh_jid=8477185) · Stripe · Seattle, San Francisco, New York · *senior (Staff)*
+- [Staff Software Engineer, Terminal Developer Productivity](https://stripe.com/jobs/search?gh_jid=8474306) · Stripe · San Francisco, Seattle · *senior (Staff)*
+- [Strategic Account Executive, AI Startups - Grower](https://stripe.com/jobs/search?gh_jid=8383698) · Stripe · San Francisco · *not tech (Account Executive)*
+- [Technical Program Manager, Internal Systems](https://stripe.com/jobs/search?gh_jid=8223113) · Stripe · New York, New York, Chicago, Atlanta, San Fransisco, US Remote · *senior (Manager)*
+- [Technical Program Manager, Security](https://stripe.com/jobs/search?gh_jid=8431441) · Stripe · NYC-Privy · *senior (Manager)*
+- [Technical Recruiter (Fixed Term Contract)](https://stripe.com/jobs/search?gh_jid=8163183) · Stripe · TOR · *not tech (Recruiter)*
+- [Treasury Specialist, Digital Assets](https://stripe.com/jobs/search?gh_jid=8467481) · Stripe · NYC · *not engineering (Treasury)*
+- [Staff Machine Learning Modeler, Afterpay Credit (ANZ) Melbourne, Australia](https://block.xyz/careers/jobs/5480446008) · Square / Block · *senior (Staff)*
+- [Settlements Execution Lead Remote New York, NY, US](https://block.xyz/careers/jobs/5498495008) · Square / Block · *senior (Lead)*
+- [Corporate Accounting Remote Bay Area, CA, US](https://block.xyz/careers/jobs/5493173008) · Square / Block · *not engineering (Accounting)*
+- [Senior Treasury Analyst Remote New York, NY, US](https://block.xyz/careers/jobs/5496168008) · Square / Block · *senior (Senior)*
+- [Engagement Marketing Lead, Core Program Remote Bay Area, CA, US](https://block.xyz/careers/jobs/5503686008) · Square / Block · *senior (Lead)*
+- [Engagement Marketing Lead, Square Banking Bay Area, CA, US](https://block.xyz/careers/jobs/5498563008) · Square / Block · *senior (Lead)*
+- [Global B2B Website Strategist Remote Bay Area, CA, US](https://block.xyz/careers/jobs/5386633008) · Square / Block · *not engineering (Strategist)*
+- [Director, Government Affairs Washington, DC, US](https://block.xyz/careers/jobs/5498000008) · Square / Block · *senior (Director)*
+- [Senior Risk Operations Specialist Tokyo, Japan](https://block.xyz/careers/jobs/5491246008) · Square / Block · *senior (Senior)*
+- [Sr Manager, GTM](https://paypal.eightfold.ai/careers/job/274923957906) · PayPal · *senior (Sr)*
+- [Director, Product Operations](https://paypal.eightfold.ai/careers/job/274923955375) · PayPal · *senior (Director)*
+- [Manager, Business Operations](https://paypal.eightfold.ai/careers/job/274923954200) · PayPal · *senior (Manager)*
+- [Director, Compliance](https://paypal.eightfold.ai/careers/job/274923932877) · PayPal · *senior (Director)*
+- [Manager, Compliance](https://paypal.eightfold.ai/careers/job/274923932873) · PayPal · *senior (Manager)*
+- [Sr Manager, Compliance](https://paypal.eightfold.ai/careers/job/274923932872) · PayPal · *senior (Sr)*
+- [Lead Product Manager](https://paypal.eightfold.ai/careers/job/274923859572) · PayPal · *senior (Lead)*
+- [Senior Product Manager](https://paypal.eightfold.ai/careers/job/274923859571) · PayPal · *senior (Senior)*
+- [Senior Manager, Incident Response & Coordination](https://paypal.eightfold.ai/careers/job/274923778012) · PayPal · *senior (Senior)*
+- [Staff Software Engineer](https://paypal.eightfold.ai/careers/job/274923559054) · PayPal · *senior (Staff)*
+- [Sr Backend Engineer, Fraud Protection](https://paypal.eightfold.ai/careers/job/274923558985) · PayPal · *senior (Sr)*
+- [Lead Product Manager, Customer Platform - Venmo](https://paypal.eightfold.ai/careers/job/274923558915) · PayPal · *senior (Lead)*
+- [Sr Software Engineer - Android](https://paypal.eightfold.ai/careers/job/274923558977) · PayPal · *senior (Sr)*
+- [Staff Experience Designer](https://paypal.eightfold.ai/careers/job/274923558970) · PayPal · *senior (Staff)*
+- [Sales Engineer Enterprise](https://plaid.com/careers/openings/customer-engineering-solutions/new-york-city-office/sales-engineer-enterprise/) · Plaid · *not tech (Sales)*
+- [Engineering Manager Experience](https://plaid.com/careers/openings/engineering/san-francisco-hq/engineering-manager-experience/) · Plaid · *senior (Manager)*
+- [Tech Lead Software Engineer Unified Link](https://plaid.com/careers/openings/engineering/san-francisco-hq/tech-lead-software-engineer-unified-link/) · Plaid · *senior (Lead)*
+- [Senior Site Reliability Engineer](https://plaid.com/careers/openings/engineering/senior-site-reliability-engineer/) · Plaid · *senior (Senior)*
+- [Staff Software Engineer Kya Agent Intelligence](https://plaid.com/careers/openings/engineering/staff-software-engineer-kya-agent-intelligence/) · Plaid · *senior (Staff)*
+- [Income Tax Manager](https://plaid.com/careers/openings/finance/remote-united-states/income-tax-manager/) · Plaid · *senior (Manager)*
+- [Legal Counsel Europe](https://plaid.com/careers/openings/legal/london-office/legal-counsel-europe/) · Plaid · *not engineering (Legal)*
+- [Account Executive Credit Smb Accounts](https://plaid.com/careers/openings/revenue-specialists/account-executive-credit-smb-accounts/) · Plaid · *not tech (Account Executive)*
+- [Account Executive Manager Credit](https://plaid.com/careers/openings/revenue-specialists/account-executive-manager-credit/) · Plaid · *senior (Manager)*
+- [Named Enterprise Account Executive Marketplaces](https://plaid.com/careers/openings/sales-account-management/named-enterprise-account-executive-marketplaces/) · Plaid · *not tech (Account Executive)*
+- [Territory Account Executive Fintech](https://plaid.com/careers/openings/sales-account-management/territory-account-executive-fintech/) · Plaid · *not tech (Territory)*
+- [Technical Recruiter Specialized Eng](https://plaid.com/careers/openings/talent/remote-united-states/technical-recruiter-specialized-eng/) · Plaid · *not tech (Recruiter)*
+- [Customer Experience Lead, Resolution Desk](https://boards.greenhouse.io/robinhood/jobs/8415814?t=gh_src=&gh_jid=8415814) · Robinhood · Denver, CO; Westlake, TX · *senior (Lead)*
+- [Customer Experience Manager, Brokerage Services](https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634) · Robinhood · Denver, CO · *senior (Manager)*
+- [Customer Experience Manager, Brokerage Services](https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046) · Robinhood · Westlake, TX · *senior (Manager)*
+- [Customer Experience Manager, Money](https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331) · Robinhood · Denver, CO; Westlake, TX · *senior (Manager)*
+- [Director of Creative, Performance Marketing](https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003) · Robinhood · Menlo Park, CA; New York, NY · *senior (Director)*
+- [Director of Engineering, Infrastructure](https://boards.greenhouse.io/robinhood/jobs/8474035?t=gh_src=&gh_jid=8474035) · Robinhood · Menlo Park, CA · *senior (Director)*
+- [Finance & Strategy Manager](https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776) · Robinhood · Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC · *senior (Manager)*
+- [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) · Robinhood · Menlo Park, CA · *internship (Intern)*
+- [Investor Relations, Senior Manager](https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883) · Robinhood · Menlo Park, CA · *senior (Senior)*
+- [Manager, Global Mobility & Immigration](https://boards.greenhouse.io/robinhood/jobs/8473628?t=gh_src=&gh_jid=8473628) · Robinhood · Chicago, IL; Menlo Park, CA; New York, NY · *senior (Manager)*
+- [Regulatory Management Senior Specialist](https://boards.greenhouse.io/robinhood/jobs/8435401?t=gh_src=&gh_jid=8435401) · Robinhood · New York, NY · *senior (Senior)*
+- [Senior Full Stack Engineer, Credit Cards](https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502) · Robinhood · Menlo Park, CA; New York, NY · *senior (Senior)*
+- [Senior Performance Marketing Manager, Paid Social](https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138) · Robinhood · Menlo Park, CA; New York, NY · *senior (Senior)*
+- [Senior Product Designer, Banking](https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531) · Robinhood · Menlo Park, CA; New York, NY · *senior (Senior)*
+- [Corporate Counsel, Capital Markets](https://sofi.com/careers/job/8224036003?gh_jid=8224036003) · SoFi · United States · *not engineering (Counsel)*
+- [Director of Sales, Home Equity](https://sofi.com/careers/job/8228619003?gh_jid=8228619003) · SoFi · Frisco, Texas, United States · *senior (Director)*
+- [Director, Product Design](https://sofi.com/careers/job/8184611003?gh_jid=8184611003) · SoFi · CA - San Francisco, WA - Seattle, NY - New York City · *senior (Director)*
+- [Executive Assistant, Global Operations](https://sofi.com/careers/job/8209769003?gh_jid=8209769003) · SoFi · FL - Jacksonville; UT - Cottonwood Heights · *not engineering (Executive Assistant)*
+- [Home Equity Loan Originator](https://sofi.com/careers/job/8228627003?gh_jid=8228627003) · SoFi · Frisco, Texas, United States · *not engineering (Loan)*
+- [Investor Relations Manager](https://sofi.com/careers/job/8232873003?gh_jid=8232873003) · SoFi · New York City - NY; San Francisco - CA · *senior (Manager)*
+- [Senior Analyst, Credit Bureau Data Furnishing](https://sofi.com/careers/job/8228786003?gh_jid=8228786003) · SoFi · Frisco, TX · *senior (Senior)*
+- [Senior People Business Partner](https://sofi.com/careers/job/8232878003?gh_jid=8232878003) · SoFi · NY - New York City; UT - Cottonwood Heights; CA - San Francisco; WA - Seattle; TX - Frisco · *senior (Senior)*
+- [Staff Data Scientist - Pricing](https://sofi.com/careers/job/8214631003?gh_jid=8214631003) · SoFi · United States · *senior (Staff)*
+- [Associate Manager, Broker-dealer Compliance](https://www.coinbase.com/careers/positions/8460670) · Coinbase · *senior (Manager)*
+- [Screening Manager](https://www.coinbase.com/careers/positions/8460723) · Coinbase · *senior (Manager)*
+- [Senior Technical Program Manager, CDP & Coinbase for Agents](https://www.coinbase.com/careers/positions/8480111) · Coinbase · *senior (Senior)*
+- [Senior Technical Program Manager, Onboarding, Growth & Yield](https://www.coinbase.com/careers/positions/8477646) · Coinbase · *senior (Senior)*
+- [Senior Data Scientist, Platform](https://www.coinbase.com/careers/positions/8338184) · Coinbase · *senior (Senior)*
+- [Staff Product Designer, Equities & Options](https://www.coinbase.com/careers/positions/8439583) · Coinbase · *senior (Staff)*
+- [Senior Software Engineer (Institutional, Financing)](https://www.coinbase.com/careers/positions/8414791) · Coinbase · *senior (Senior)*
+- [Staff Software Engineer, Cash & Stablecoin](https://www.coinbase.com/careers/positions/8433712) · Coinbase · *senior (Staff)*
+- [Staff Software Engineer, Data Platform](https://www.coinbase.com/careers/positions/8243697) · Coinbase · *senior (Staff)*
+- [Staff Blockchain Security Engineer](https://www.coinbase.com/careers/positions/8448640) · Coinbase · *senior (Staff)*
+- [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8431811) · Coinbase · *senior (Staff)*
+- [Analyst II, Treasury Operations](https://www.coinbase.com/careers/positions/8360494) · Coinbase · *not engineering (Treasury)*
+- [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722) · Coinbase · *not engineering (Specialist)*
+- [Counsel, Institutional](https://www.coinbase.com/careers/positions/8432022) · Coinbase · *not engineering (Counsel)*
+- [Senior Counsel, Privacy](https://www.coinbase.com/careers/positions/8448323) · Coinbase · *senior (Senior)*
+- [Senior Legal Operations Associate](https://www.coinbase.com/careers/positions/8432019) · Coinbase · *senior (Senior)*
+- [Senior Program Manager, Contracts & Analytics](https://www.coinbase.com/careers/positions/8432016) · Coinbase · *senior (Senior)*
+- [Sales Enablement Manager](https://www.coinbase.com/careers/positions/8470451) · Coinbase · *senior (Manager)*
+- [Head of First Line Risk](https://www.coinbase.com/careers/positions/8461003) · Coinbase · *senior (Head of)*
+- [Lead Analyst, Insider Threat](https://www.coinbase.com/careers/positions/8439393) · Coinbase · *senior (Lead)*
+- [Sr. Copywriter - Kraken Pro](https://jobs.ashbyhq.com/kraken.com/e206a457-12d3-47a4-92e6-8d9a7d16e486) · Kraken · United States · *senior (Sr)*
+- [Affiliate Marketing Manager - Consumer (US)](https://jobs.ashbyhq.com/kraken.com/f5ca9d7c-d029-405a-bf0b-92a87d437c43) · Kraken · United States · *senior (Manager)*
+- [Office Manager - San Francisco](https://jobs.ashbyhq.com/kraken.com/5d21c255-0f9a-43b3-b980-e93fa0812fd5) · Kraken · United States · *senior (Manager)*
+- [Senior Director, Brand](https://jobs.ashbyhq.com/chainalysis-careers/e5c6d0b8-11b7-48e2-891b-99ead0566b52) · Chainalysis · Remote - USA · *senior (Senior)*
+- [Marketing Operations & Event Coordinator](https://jobs.ashbyhq.com/chainalysis-government-solutions/6d33a6ce-9763-4b84-8743-d5bc818dc4a3) · Chainalysis Government Solutions · United States · *not engineering (Marketing)*
+- [Director of Treasury Investments & Stablecoin](https://ripple.com/careers/all-jobs/job/8443661?gh_jid=8443661) · Ripple · New York, NY, United States · *senior (Director)*
+- [Manager, HR Business Partner, Engineering and Product](https://ripple.com/careers/all-jobs/job/8439763?gh_jid=8439763) · Ripple · San Francisco, CA, United States · *senior (Manager)*
+- [Senior Accountant](https://ripple.com/careers/all-jobs/job/8438041?gh_jid=8438041) · Ripple · Chicago, Illinois, United States · *senior (Senior)*
+- [Senior Manager, Software Engineering – Payments Orchestration](https://ripple.com/careers/all-jobs/job/7786549?gh_jid=7786549) · Ripple · San Francisco, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - Trust Platform](https://ripple.com/careers/all-jobs/job/8474326?gh_jid=8474326) · Ripple · San Francisco, CA, United States · *senior (Senior)*
+- [Engineering Manager, Rewards](https://job-boards.greenhouse.io/consensys/jobs/8440271) · Consensys (Greenhouse) · EMEA - Remote, UNITED STATES - Remote · *senior (Manager)*
+- [Talent Acquisition Coordinator](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Talent-Acquisition-Coordinator/14437) · Two Sigma · *not tech (Talent Acquisition)*
+- [Data Operations Lead](https://www.jumptrading.com/hr/job?gh_jid=8223525) · Jump Trading · Chicago · *senior (Lead)*
+- [HR Business Partner](https://www.jumptrading.com/hr/job?gh_jid=8414512) · Jump Trading · Chicago · *not tech (Partner)*
+- [Controllers, Ayco Corporate Controllers - Accounts Receivable Analyst, Albany Albany · United States · Senior Analyst](https://higher.gs.com/roles/190875) · Goldman Sachs · *not engineering (Accounts Receivable)*
+- [GBM Private, Transaction Banking, Sales Strategy & Enablement, Associate - Dallas Dallas · United States · Associate](https://higher.gs.com/roles/189926) · Goldman Sachs · *not tech (Sales)*
+- [GBM Private, Transaction Banking, Vendor Management, Associate - Dallas Dallas · United States · Associate](https://higher.gs.com/roles/190147) · Goldman Sachs · *not engineering (Vendor Management)*
+- [Transaction Banking, Global Payments Product Manager, Associate New York · United States · Associate](https://higher.gs.com/roles/169661) · Goldman Sachs · *senior (Manager)*
+- [Asset & Wealth Management Operations - Portfolio Control Custody Reconciliations - Associate - Dallas Dallas · United States · Associate](https://higher.gs.com/roles/190415) · Goldman Sachs · *not engineering (Wealth)*
+- [Asset & Wealth Management Operations - Vendor Management (TPRM) - Associate - Dallas Dallas · United States · Associate](https://higher.gs.com/roles/190793) · Goldman Sachs · *not engineering (Wealth)*
+- [Asset & Wealth Management Operations - Multi Asset Solutions, Client Service - Associate - Dallas Dallas · United States · Associate](https://higher.gs.com/roles/190958) · Goldman Sachs · *not engineering (Wealth)*
+- [Global Banking & Markets - New York - Vice President, Sales - 5382614 New York · United States · Vice President](https://higher.gs.com/roles/191133) · Goldman Sachs · *senior (Vice President)*
+- [Asset & Wealth Management, Portfolio Strategy, Associate - New York New York · United States · Associate](https://higher.gs.com/roles/190687) · Goldman Sachs · *not engineering (Wealth)*
+- [Transaction Banking, Head of Risk and Control Product, Vice President Dallas · United States · Vice President](https://higher.gs.com/roles/187608) · Goldman Sachs · *senior (Head of)*
+- [Asset & Wealth Management, Private Wealth Management, Financial Investment Professional, VP- Wealth Management Philadelphia · United States · Vice President](https://higher.gs.com/roles/189498) · Goldman Sachs · *senior (VP)*
+- [Asset & Wealth Management, Client Solutions Group (CSG), Model Portfolio Specialist, Vice President Chicago · United States · Vice President](https://higher.gs.com/roles/190779) · Goldman Sachs · *senior (Vice President)*
+- [Legal, Investment Banking Attorney, Vice President, New York City New York · United States · Vice President](https://higher.gs.com/roles/180779) · Goldman Sachs · *senior (Vice President)*
+- [Global Banking & Markets – New York - Vice President, Sales Strats - 10267660 New York · United States · Vice President](https://higher.gs.com/roles/190753) · Goldman Sachs · *senior (Vice President)*
+- [Security Operations Vice President- Regional Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813166) · JPMorgan Chase · Seattle, WA, United States · *senior (Vice President)*
+- [2027 Corporate Tax Internship - Emerging Talent Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812023) · JPMorgan Chase · Jersey City, NJ, United States; Columbus, OH, United States; Chicago, IL, United States · *internship (Internship)*
+- [Vice President - Security Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813340) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Security Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813713) · JPMorgan Chase · Seattle, WA, United States · *not engineering (Operations)*
+- [Compliance - United States - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809745) · JPMorgan Chase · Plano, TX, United States; New York, NY, United States; Columbus, OH, United States; Wilmington, DE, United States; Newark, DE, United States; Jersey City, NJ, United States; Chicago, IL, United States · *not engineering (Compliance)*
+- [Vice President, Product Manager - Chase Offers Ad Server](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210763193) · JPMorgan Chase · Wilmington, DE, United States; New York, NY, United States · *senior (Vice President)*
+- [Lead Software Engineer - Python/Django](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766236) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Business Analysis Manager (Third-Party Oversight)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210778986) · JPMorgan Chase · Wilmington, DE, United States · *senior (Manager)*
+- [Associate Banker, 30 Hours, Canton OH Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782852) · JPMorgan Chase · Canton, OH, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Central Park East Area - Multiple locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783884) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Virtual Banker III - Columbus, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783916) · JPMorgan Chase · Columbus, OH, United States · *not engineering (Banker)*
+- [Senior Lead Software Engineer - AI/ML Engineering, GPU ML Serving](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788451) · JPMorgan Chase · Seattle, WA, United States; Palo Alto, CA, United States · *senior (Senior)*
+- [Senior Associate, Product Analyst – Rewards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791857) · JPMorgan Chase · Wilmington, DE, United States; New York, NY, United States · *senior (Senior)*
+- [Trade Support Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793130) · JPMorgan Chase · New York, NY, United States · *not engineering (Support)*
+- [Senior Director of Software Engineering - API Marketplace](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793287) · JPMorgan Chase · Seattle, WA, United States · *senior (Senior)*
+- [Technology Investment Banking - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797953) · JPMorgan Chase · San Francisco, CA, United States; New York, NY, United States · *senior (Vice President)*
+- [Executive Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799541) · JPMorgan Chase · New York, NY, United States · *not engineering (Executive)*
+- [Transactions Specialist II - Deposit Review](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803589) · JPMorgan Chase · IN, United States · *not engineering (Specialist)*
+- [Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804146) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Transactions Specialist II - ATM Claims and Exceptions Team](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806857) · JPMorgan Chase · IN, United States · *not engineering (Specialist)*
+- [Business Analyst-Business Banking Marketing](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807310) · JPMorgan Chase · New York, NY, United States · *not engineering (Business Banking)*
+- [Branch Manager, Central PA Market](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807494) · JPMorgan Chase · Harrisburg, PA, United States · *senior (Manager)*
+- [Business Relationship Manager Senior Government- Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808924) · JPMorgan Chase · Baton Rouge, LA, United States; Atlanta, GA, United States; Charlotte, NC, United States; West Palm Beach, FL, United States · *senior (Manager)*
+- [Program Manager - Data and Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809063) · JPMorgan Chase · New York, NY, United States; Jersey City, NJ, United States · *senior (Manager)*
+- [Consumer Bank - Product Delivery Manager, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809128) · JPMorgan Chase · Wilmington, DE, United States · *senior (Manager)*
+- [Finance & Business Management - United States - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809512) · JPMorgan Chase · New York, NY, United States; Chicago, IL, United States; Jersey City, NJ, United States; Plano, TX, United States · *not engineering (Finance)*
+- [Wholesale Credit Risk Strategy Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809740) · JPMorgan Chase · Jersey City, NJ, United States; Plano, TX, United States · *not engineering (Credit Risk)*
+- [Retail: Customer Service Account Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810020) · JPMorgan Chase · Heathrow, FL, United States · *not engineering (Customer Service)*
+- [Securities Services - Client Service Manager - Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810046) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Manager)*
+- [Client & Employee Experience – Commercial Real Estate Sales Optimization - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810356) · JPMorgan Chase · New York, NY, United States; Plano, TX, United States; Chicago, IL, United States; Irvine, CA, United States · *senior (Vice President)*
+- [Associate Banker, 30 Hours, Little Rock, AR - University and Midtown Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811173) · JPMorgan Chase · Little Rock, AR, United States · *not engineering (Associate Banker)*
+- [Relationship Banker- East Valley- Gilbert, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811276) · JPMorgan Chase · Gilbert, AZ, United States · *not engineering (Banker)*
+- [Executive Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811412) · JPMorgan Chase · New York, NY, United States · *not engineering (Executive)*
+- [Branch Risk Strategy and Execution Manager - Consumer & Community Banking - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811795) · JPMorgan Chase · OH, United States · *senior (Manager)*
+- [Sr Lead Infrastructure Engineer – Wireless & Enterprise Connectivity](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812617) · JPMorgan Chase · Palo Alto, CA, United States; Plano, TX, United States · *senior (Sr)*
+- [Credit Support Specialist I (Stone Oak)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812673) · JPMorgan Chase · San Antonio, TX, United States · *not engineering (Support)*
+- [Senior Product Delivery Associate- Client Onboarding Service Product & Transformation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813259) · JPMorgan Chase · Tampa, FL, United States · *senior (Senior)*
+- [Credit Derivatives & Exotics Middle Office Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813263) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [J.P. Morgan Wealth Management - Executive Director, Advanced Planner (Wealth Strategist)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813371) · JPMorgan Chase · Washington, DC, United States · *senior (Director)*
+- [J.P. Morgan Wealth Management - Private Client Advisor - Tampa North/Zephyrhills](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813406) · JPMorgan Chase · Tampa, FL, United States; Zephyrhills, FL, United States · *not engineering (Wealth)*
+- [Branch Manager - MultiSite - Georgia Northwest - Hiram Pavilion, GA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813432) · JPMorgan Chase · Hiram, GA, United States · *senior (Manager)*
+- [Part Time (30 Hours) Associate Banker, Tarrytown Branch, Tarrytown, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813458) · JPMorgan Chase · Tarrytown, NY, United States · *not engineering (Associate Banker)*
+- [Stress Framework Implementation - Wholesale Credit Risk- Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813597) · JPMorgan Chase · Plano, TX, United States · *not engineering (Credit Risk)*
+- [Lead Software Engineer - Data, AI, ML](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813608) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Relationship Banker - Marin Napa Market- Corte Madera, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813840) · JPMorgan Chase · Corte Madera, CA, United States · *not engineering (Banker)*
+- [Director of Software Engineering, Data Publishing and Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813963) · JPMorgan Chase · Plano, TX, United States; Jersey City, NJ, United States · *senior (Director)*
+- [Lead Software Engineer - Java, Spring, Kafka](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813975) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Relationship Banker - Main and Taylor - Reynoldsburg, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814053) · JPMorgan Chase · Reynoldsburg, OH, United States · *not engineering (Banker)*
+- [Executive Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814207) · JPMorgan Chase · Jersey City, NJ, United States · *not engineering (Executive)*
+- [Social Media Community Manager - The Infatuation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814223) · JPMorgan Chase · New York, NY, United States · *senior (Manager)*
+- [Market Executive-Emerging Middle Market-Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814256) · JPMorgan Chase · Chicago, IL, United States · *senior (Director)*
+- [Banker Associate - Commercial Bank – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814322) · JPMorgan Chase · New York, NY, United States · *not engineering (Banker)*
+- [Valuation Controller, Vice President - Credit](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814483) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Part Time (20 Hours) Associate Banker, New York, NY - Third Ave and 106th St Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814506) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Part Time (20 Hours) Associate Banker, New York, NY - Third Ave and 106th St Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814509) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Transactions Specialist I - Insertion/Personalization](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814679) · JPMorgan Chase · Coppell, TX, United States · *not engineering (Specialist)*
+- [Executive Director - Strategy & Analytics - Card Fraud Prevention](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814718) · JPMorgan Chase · Mumbai, Maharashtra, India; Wilmington, DE, United States; Columbus, OH, United States · *senior (Director)*
+- [Finance & Business Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814800) · JPMorgan Chase · Columbus, OH, United States · *not engineering (Finance)*
+- [Retail Fraud Specialist I - EMM (Columbus)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814853) · JPMorgan Chase · Columbus, OH, United States · *not engineering (Specialist)*
+- [Branch Operations Lead - Penfield, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814973) · JPMorgan Chase · Fairport, NY, United States · *senior (Lead)*
+- [Part Time (30 Hours) Associate Banker, Chestnut Ridge, NY - Chestnut Ridge Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815014) · JPMorgan Chase · Chestnut Ridge, NY, United States · *not engineering (Associate Banker)*
+- [Sr Lead Software Engineer AWS Kubernetes](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815026) · JPMorgan Chase · Wilmington, DE, United States · *senior (Sr)*
+- [J.P. Morgan Wealth Management - Market Director of Wealth - Orlando North](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815031) · JPMorgan Chase · Orlando, FL, United States · *senior (Director)*
+- [Wealth Management - Trust & Estates - Mineral Asset Management Property Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815177) · JPMorgan Chase · San Antonio, TX, United States · *senior (Manager)*
+- [Part Time (20 Hours ) Associate Banker, New York, NY - East End Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815197) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Part Time (20 Hours ) Associate Banker, New York, NY - East End Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815207) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Branch Manager - Charlotte South Market - Charlotte, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815242) · JPMorgan Chase · Charlotte, NC, United States · *senior (Manager)*
+- [Wealth Management - Trust & Estates - Mineral Property Manager - Executive Director / Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815303) · JPMorgan Chase · Fort Worth, TX, United States · *senior (Manager)*
+- [Private Client Banker - Wadsworth and Belleview - Lakewood, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815302) · JPMorgan Chase · Lakewood, CO, United States · *not engineering (Banker)*
+- [Private Client Banker - Metro Southwest - Lakewood, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815308) · JPMorgan Chase · Lakewood, CO, United States · *not engineering (Banker)*
+- [Private Client Banker - Cool Springs Branch - Franklin, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815340) · JPMorgan Chase · Franklin, TN, United States · *not engineering (Banker)*
+- [Part Time ( 30 Hours ) Associate Banker, New York, NY - London Terrace Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815591) · JPMorgan Chase · New York, NY, United States · *not engineering (Associate Banker)*
+- [Private Client Banker - Northshore Market - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816017) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Banker)*
+- [Lead Software Engineer - Java/Python/Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210725190) · JPMorgan Chase · Houston, TX, United States · *senior (Lead)*
+- [Securities Services Attorney - Commercial Investment Bank Legal - Assistant Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760385) · JPMorgan Chase · New York, NY, United States; Chicago, IL, United States · *senior (Vice President)*
+- [Senior Home Lending Advisor - Walnut CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761327) · JPMorgan Chase · Walnut, CA, United States · *senior (Senior)*
+- [Product Delivery Manager - Identity Access Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210771508) · JPMorgan Chase · Plano, TX, United States; Jersey City, NJ, United States · *senior (Manager)*
+- [Associate I- Global Fund Services Operations Service Delivery](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772826) · JPMorgan Chase · Boston, MA, United States · *not engineering (Operations)*
+- [2027 Global Private Bank Advisor Program (Full-time Associate) - US Private Bank](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773454) · JPMorgan Chase · New York, NY, United States; San Diego, CA, United States; San Francisco, CA, United States; Los Angeles, CA, United States; Baltimore, MD, United States; Boston, MA, United States; Cincinnati, OH, United States; Cleveland, OH, United States; Columbus, OH, United States; Philadelphia, PA, United States; Pittsburgh, PA, United States; Summit, NJ, United States; Washington, DC, United States; Atlanta, GA, United States; Fort Lauderdale, FL, United States; Miami, FL, United States; Austin, TX, United States; Dallas, TX, United States; Fort Worth, TX, United States; Houston, TX, United States; New Orleans, LA, United States; San Antonio, TX, United States; Birmingham, AL, United States; Chicago, IL, United States; Winnetka, IL, United States; Indianapolis, IN, United States; Milwaukee, WI, United States; Minneapolis, MN, United States; St Louis, MO, United States; Denver, CO, United States; Birmingham, MI, United States; Oklahoma City, OK, United States · *not engineering (Private Bank)*
+- [Senior Lead Software Engineer - Java, Spring Boot, Python, PySpark, Databricks, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786997) · JPMorgan Chase · Plano, TX, United States · *senior (Senior)*
+- [J.P. Morgan Wealth Management - Private Client Investment Associate - Boulder, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788042) · JPMorgan Chase · Boulder, CO, United States · *not tech (Investment Associate)*
+- [Senior Associate Product Delivery – Real-Time Payments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796216) · JPMorgan Chase · Tampa, FL, United States · *senior (Senior)*
+- [AI/ML Data and Analytics - Strategic Product Manager, Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796321) · JPMorgan Chase · Plano, TX, United States; Jersey City, NJ, United States · *senior (Manager)*
+- [Lead Data Architect - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797123) · JPMorgan Chase · Jersey City, NJ, United States; Newark, DE, United States · *senior (Lead)*
+- [J.P. Morgan Wealth Management - Private Client Investment Associate - Chandler, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800294) · JPMorgan Chase · Chandler, AZ, United States · *not tech (Investment Associate)*
+- [Associate Banker, 20 Hours, Chicago, IL - Western and Madison Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801000) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Associate Banker)*
+- [Marketing Strategy Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801890) · JPMorgan Chase · Wilmington, DE, United States; New York, NY, United States · *senior (Senior)*
+- [Experience Design Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802272) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Onboarding Technical Specialist, AVP](https://morganstanley.eightfold.ai/careers/job/549801710179) · Morgan Stanley · *not engineering (Specialist)*
+- [Vice President, Global Campus Manager – Sales, Trading and Research, Institutional Securities Group](https://morganstanley.eightfold.ai/careers/job/549801859261) · Morgan Stanley · *senior (Vice President)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549801835071) · Morgan Stanley · *not engineering (Client Service)*
+- [VP, Governance & Oversight, MSAW](https://morganstanley.eightfold.ai/careers/job/549801709500) · Morgan Stanley · *senior (VP)*
+- [Benefits Manager - Benefits Administration & Operations](https://morganstanley.eightfold.ai/careers/job/549801463488) · Morgan Stanley · *senior (Manager)*
+- [Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549801244997) · Morgan Stanley · *not engineering (Client Service)*
+- [Executive Director, Senior Equity Risk Manager](https://morganstanley.eightfold.ai/careers/job/549800622592) · Morgan Stanley · *senior (Director)*
+- [Executive Director & Head, Portfolio Surveillance - Americas](https://morganstanley.eightfold.ai/careers/job/549800505343) · Morgan Stanley · *senior (Director)*
+- [Director, Software Engineer](https://morganstanley.eightfold.ai/careers/job/549800482616) · Morgan Stanley · *senior (Director)*
+- [Vice President Product Manager: Client Platform Multi-Factor Authentication](https://morganstanley.eightfold.ai/careers/job/549800301573) · Morgan Stanley · *senior (Vice President)*
+- [Wealth Management Associate](https://morganstanley.eightfold.ai/careers/job/549801832760) · Morgan Stanley · *not engineering (Wealth)*
+- [Associate - Letter of Credit Operations](https://morganstanley.eightfold.ai/careers/job/549801755618) · Morgan Stanley · *not engineering (Operations)*
+- [Product Manager - Unstructured Data Platform MCP - Enterprise Data](https://bloomberg.avature.net/careers/JobDetail/Product-Manager-Unstructured-Data-Platform-MCP-Enterprise-Data/46552) · Bloomberg · *senior (Manager)*
+- [Legal Data Analyst - Litigation & Government](https://bloomberg.avature.net/careers/JobDetail/Legal-Data-Analyst-Litigation-Government/46526) · Bloomberg · *not engineering (Legal)*
+- [Business Finance Support - Senior Finance Analyst - Contractor](https://bloomberg.avature.net/careers/JobDetail/Business-Finance-Support-Senior-Finance-Analyst-Contractor/46504) · Bloomberg · *senior (Senior)*
+- [HR Content Strategy Manager - HR Enterprise Enablement and Governance Team](https://bloomberg.avature.net/careers/JobDetail/HR-Content-Strategy-Manager-HR-Enterprise-Enablement-and-Governance-Team/46513) · Bloomberg · *senior (Manager)*
+- [Electronic Trading Support Specialist - EMSX Trade Desk](https://bloomberg.avature.net/careers/JobDetail/Electronic-Trading-Support-Specialist-EMSX-Trade-Desk/46512) · Bloomberg · *not engineering (Support)*
+- [UX Operations Specialist - UX Team](https://bloomberg.avature.net/careers/JobDetail/UX-Operations-Specialist-UX-Team/46491) · Bloomberg · *not engineering (Operations)*
+- [Contracts Coordinator - Bilingual (English/Spanish), Finance & Administration](https://bloomberg.avature.net/careers/JobDetail/Contracts-Coordinator-Bilingual-English-Spanish-Finance-Administration/46479) · Bloomberg · *not engineering (Coordinator)*
+- [Internal Communications Manager for Corporate Functions](https://bloomberg.avature.net/careers/JobDetail/Internal-Communications-Manager-for-Corporate-Functions/46439) · Bloomberg · *senior (Manager)*
+- [Senior Data Management Professional - Data Product Owner - Digital Assets & Marketing Innovation](https://bloomberg.avature.net/careers/JobDetail/Senior-Data-Management-Professional-Data-Product-Owner-Digital-Assets-Marketing-Innovation/46458) · Bloomberg · *senior (Senior)*
+- [Domestic Tax Analyst](https://bloomberg.avature.net/careers/JobDetail/Domestic-Tax-Analyst/46457) · Bloomberg · *not engineering (Tax)*
+- [Administrative Business Partner, People & Program Manager](https://job-boards.greenhouse.io/anthropic/jobs/5497773008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [Administrative Business Partner, Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5503243008) · Anthropic · San Francisco, CA · *not tech (Partner)*
+- [AI Outcomes Manager, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5498624008) · Anthropic · Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA \| Seattle, WA \| New York City, NY \| Washington, DC · *senior (Manager)*
+- [Applied AI Engineering Manager, Beneficial Deployments, Life Sciences (AI in Molecular Design)](https://job-boards.greenhouse.io/anthropic/jobs/5506988008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Area Lead, Data Center Security - (Texas East)](https://job-boards.greenhouse.io/anthropic/jobs/5499504008) · Anthropic · Dallas, TX · *senior (Lead)*
+- [Area Lead, Data Center Security (Texas West)](https://job-boards.greenhouse.io/anthropic/jobs/5499517008) · Anthropic · Lubbock, Texas · *senior (Lead)*
+- [Chip Design Verification Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5506994008) · Anthropic · San Francisco, CA · *not software (Design Verification)*
+- [Chip Physical Design Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5506813008) · Anthropic · San Francisco, CA · *not software (Physical Design)*
+- [Commercial Counsel, Procurement](https://job-boards.greenhouse.io/anthropic/jobs/5499848008) · Anthropic · San Francisco, CA \| New York City, NY · *not engineering (Counsel)*
+- [Community Marketing Manager](https://job-boards.greenhouse.io/anthropic/jobs/5503250008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Copywriter, Enterprise](https://job-boards.greenhouse.io/anthropic/jobs/5503183008) · Anthropic · San Francisco, CA · *not engineering (Copywriter)*
+- [Copywriter, Policy](https://job-boards.greenhouse.io/anthropic/jobs/5503180008) · Anthropic · San Francisco, CA · *not engineering (Copywriter)*
+- [Copywriter, Web](https://job-boards.greenhouse.io/anthropic/jobs/5503175008) · Anthropic · San Francisco, CA · *not engineering (Copywriter)*
+- [Corporate Philanthropy Lead, Public Benefit](https://job-boards.greenhouse.io/anthropic/jobs/5480623008) · Anthropic · San Francisco, CA · *senior (Lead)*
+- [Credit & AR Operations Lead](https://job-boards.greenhouse.io/anthropic/jobs/5508071008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *senior (Lead)*
+- [Director, Tax Policy and Special Projects](https://job-boards.greenhouse.io/anthropic/jobs/5501861008) · Anthropic · New York City, NY; San Francisco, CA; Washington, DC · *senior (Director)*
+- [Director, Technical Accounting - Investments](https://job-boards.greenhouse.io/anthropic/jobs/5504226008) · Anthropic · San Francisco, CA; Seattle, WA · *senior (Director)*
+- [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) · Anthropic · New York City, NY; San Francisco, CA; Washington, DC · *not engineering (Operations)*
+- [EHS Lead: LifeScience R&D Labs](https://job-boards.greenhouse.io/anthropic/jobs/5508906008) · Anthropic · San Francisco, CA · *senior (Lead)*
+- [Engineering Manager, Commerce Platform](https://job-boards.greenhouse.io/anthropic/jobs/5504497008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *senior (Manager)*
+- [Engineering Manager, Multi-Agent Systems](https://job-boards.greenhouse.io/anthropic/jobs/5505956008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [Enterprise Communications Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5482209008) · Anthropic · San Francisco, CA · *not engineering (Communications)*
+- [Executive Services Program Manager](https://job-boards.greenhouse.io/anthropic/jobs/5385626008) · Anthropic · Boston, MA; Remote-Friendly (Travel-Required) \| San Francisco, CA \| Seattle, WA \| New York City, NY; Washington, DC · *senior (Manager)*
+- [Finance & Strategy, GTM AMER Sales](https://job-boards.greenhouse.io/anthropic/jobs/5505693008) · Anthropic · San Francisco, CA · *not tech (Sales)*
+- [Frontend Chip Design Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) · Anthropic · San Francisco, CA · *frontend (Frontend)*
+- [Global Entity Expansion Lead](https://job-boards.greenhouse.io/anthropic/jobs/5498373008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Lead)*
+- [Global Partner Community & Engagement Lead](https://job-boards.greenhouse.io/anthropic/jobs/5500928008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *senior (Lead)*
+- [Grants Manager, Corporate Philanthropy](https://job-boards.greenhouse.io/anthropic/jobs/5507497008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) · Anthropic · San Francisco, CA \| New York City, NY; Seattle, WA · *not engineering (GTM)*
+- [Hardware Systems Engineer, Signal Integrity](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) · Anthropic · San Francisco, CA · *not software (Hardware)*
+- [Hardware Systems Engineer, Thermal](https://job-boards.greenhouse.io/anthropic/jobs/5505796008) · Anthropic · San Francisco, CA · *not software (Hardware)*
+- [Head of GSOC](https://job-boards.greenhouse.io/anthropic/jobs/5504706008) · Anthropic · New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC · *senior (Head of)*
+- [Head of Training and Curriculum](https://job-boards.greenhouse.io/anthropic/jobs/5505078008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Head of)*
+- [Internal Mobility Partner](https://job-boards.greenhouse.io/anthropic/jobs/5498426008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Partner)*
+- [International Policy Lead, Technical Government Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5507996008) · Anthropic · San Francisco, CA · *senior (Lead)*
+- [IP Counsel, Copyright](https://job-boards.greenhouse.io/anthropic/jobs/5498882008) · Anthropic · San Francisco, CA \| New York City, NY · *not engineering (Counsel)*
+- [Legal Operations Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5501622008) · Anthropic · San Francisco, CA · *not engineering (Legal)*
+- [Manager, Account Executive - Startups](https://job-boards.greenhouse.io/anthropic/jobs/5502443008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Manager, Account Executive - Strategic AI Native Businesses](https://job-boards.greenhouse.io/anthropic/jobs/5492007008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration](https://job-boards.greenhouse.io/anthropic/jobs/5502282008) · Anthropic · San Francisco, CA; Seattle, WA · *senior (Manager)*
+- [Manager, Strategic Account Executive, Energy & Resources](https://job-boards.greenhouse.io/anthropic/jobs/5501829008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Manager, Strategic Account Executive, Industrials](https://job-boards.greenhouse.io/anthropic/jobs/5501804008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Manager, Strategic Account Executive, Manufacturing](https://job-boards.greenhouse.io/anthropic/jobs/5501828008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Manager, Strategic Account Executive, Semiconductors & High Tech](https://job-boards.greenhouse.io/anthropic/jobs/5501827008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Mechanical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5447795008) · Anthropic · Austin, TX · *not software (Mechanical)*
+- [Partner Enablement Manager GSI](https://job-boards.greenhouse.io/anthropic/jobs/5504262008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Partner Sales Manager, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/5494235008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Policy Communications Manager, DC](https://job-boards.greenhouse.io/anthropic/jobs/5499471008) · Anthropic · Washington, DC · *senior (Manager)*
+- [Policy Design Lead, Health](https://job-boards.greenhouse.io/anthropic/jobs/5506847008) · Anthropic · New York City, NY; San Francisco, CA; Washington, DC · *senior (Lead)*
+- [Policy Development, Competition](https://job-boards.greenhouse.io/anthropic/jobs/5508116008) · Anthropic · New York City, NY; San Francisco, CA; Washington, DC · *not engineering (Policy)*
+- [Procurement Operations Business Partner, Compute Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5503155008) · Anthropic · San Francisco, CA; Seattle, WA · *not tech (Partner)*
+- [Product Designer](https://job-boards.greenhouse.io/anthropic/jobs/5152817008) · Anthropic · San Francisco, CA \| New York City, NY \| Seattle, WA · *not engineering (Designer)*
+- [Product Manager, Compute](https://job-boards.greenhouse.io/anthropic/jobs/5504455008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Product Manager, Platform Intelligence](https://job-boards.greenhouse.io/anthropic/jobs/5504571008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Product Marketing Manager, Integrations and Partners for Claude Apps](https://job-boards.greenhouse.io/anthropic/jobs/5502425008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Product Policy Manager, Technical Policy](https://job-boards.greenhouse.io/anthropic/jobs/5499871008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *senior (Manager)*
+- [Program Manager, Corporate Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5508322008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [Public Sector Partner Program Lead](https://job-boards.greenhouse.io/anthropic/jobs/5487213008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *senior (Lead)*
+- [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Analyst, Child Safety Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Analyst, Elections](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *not engineering (Enforcement)*
+- [Safeguards Enforcement Lead, Integrity & Authenticity](https://job-boards.greenhouse.io/anthropic/jobs/5503211008) · Anthropic · Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC · *senior (Lead)*
+- [Sales & Use Tax Lead, Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5503134008) · Anthropic · Remote-Friendly (Travel Required), United States; San Francisco, CA · *senior (Lead)*
+- [Staff+ Software Engineer, Multi-Agent Systems](https://job-boards.greenhouse.io/anthropic/jobs/5505465008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *senior (Staff)*
+- [Staff+ Software Engineer, Safeguards Model Releases](https://job-boards.greenhouse.io/anthropic/jobs/5505736008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *senior (Staff)*
+- [Strategic Account Executive, Energy & Resources](https://job-boards.greenhouse.io/anthropic/jobs/5499957008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Account Executive)*
+- [Strategic Account Executive, Gaming](https://job-boards.greenhouse.io/anthropic/jobs/5498570008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Account Executive)*
+- [Strategic Account Executive, Industrials](https://job-boards.greenhouse.io/anthropic/jobs/5499958008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Account Executive)*
+- [Strategic Account Executive, Manufacturing](https://job-boards.greenhouse.io/anthropic/jobs/5499956008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Account Executive)*
+- [Strategic Account Executive, Semiconductors & High Tech](https://job-boards.greenhouse.io/anthropic/jobs/5499955008) · Anthropic · San Francisco, CA \| New York City, NY · *not tech (Account Executive)*
+- [Strategy & Operations, Public Benefit](https://job-boards.greenhouse.io/anthropic/jobs/5501692008) · Anthropic · San Francisco, CA · *not engineering (Operations)*
+- [Technical Solutions Specialist, Data Operations](https://job-boards.greenhouse.io/anthropic/jobs/5504612008) · Anthropic · New York City, NY; San Francisco, CA · *not engineering (Specialist)*
+- [Treasury, Commodities Risk Management](https://job-boards.greenhouse.io/anthropic/jobs/5506332008) · Anthropic · New York City, NY; San Francisco, CA; Seattle, WA · *not engineering (Treasury)*
+- [Vendor Operations Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5505998008) · Anthropic · San Francisco, CA \| New York City, NY · *not engineering (Operations)*
+- [Web Designer](https://job-boards.greenhouse.io/anthropic/jobs/5503196008) · Anthropic · San Francisco, CA \| New York City, NY · *not engineering (Designer)*
+- [Web Designer, Editorial](https://job-boards.greenhouse.io/anthropic/jobs/5503193008) · Anthropic · San Francisco, CA \| New York City, NY · *not engineering (Designer)*
+- [Workforce Transformation Program Manager](https://job-boards.greenhouse.io/anthropic/jobs/5497737008) · Anthropic · San Francisco, CA · *senior (Manager)*
+- [RTL Design Engineer – Interconnect & Network Datapath](https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599) · OpenAI · San Francisco · *not software (RTL)*
+- [Engineering Manager, Model Experimentation Platform](https://jobs.ashbyhq.com/openai/37ee9010-079f-4932-9fc9-45cd9372b6dd) · OpenAI · San Francisco · *senior (Manager)*
+- [Engineering Manager, Infrastructure - Core Experimentation](https://jobs.ashbyhq.com/openai/ffabb49d-c6cd-42c0-829f-d058ff314d47) · OpenAI · Seattle · *senior (Manager)*
+- [Site Selection Lead](https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55) · OpenAI · San Francisco; Seattle · *senior (Lead)*
+- [GTM Strategy & Operations – Specialist Ops Manager](https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0) · OpenAI · San Francisco; New York City · *senior (Manager)*
+- [Manager, Technical Revenue Enablement(B2B Enterprise)](https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a) · OpenAI · San Francisco · *senior (Manager)*
+- [Investor Relations](https://jobs.ashbyhq.com/openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4) · OpenAI · San Francisco; New York City · *not engineering (Investor Relations)*
+- [GTM Strategy & Operations, Technical Success](https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2) · OpenAI · San Francisco · *not engineering (GTM)*
+- [GTM Strategy & Operations, Commercial](https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9) · OpenAI · San Francisco; New York City · *not engineering (GTM)*
+- [Compensation Strategy Lead, Total Rewards](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) · OpenAI · San Francisco · *senior (Lead)*
+- [Community Engagement Program Manager, Data Centers](https://jobs.ashbyhq.com/openai/a7c93962-2e9c-44ec-98b0-600a9ecff0da) · OpenAI · US - Remote · *senior (Manager)*
+- [Event Design Lead](https://jobs.ashbyhq.com/openai/77671f04-f14c-44e1-a3a6-e5ab6de27ee5) · OpenAI · New York City · *senior (Lead)*
+- [Program Manager, Technology Capital Builds](https://jobs.ashbyhq.com/openai/fbf1b934-dd62-4fbc-b36e-aadf697572b8) · OpenAI · San Francisco · *senior (Manager)*
+- [Creative Prototyper, Business Marketing](https://jobs.ashbyhq.com/openai/2f98ffeb-de34-48c5-845b-dacd69827da6) · OpenAI · San Francisco · *not engineering (Marketing)*
+- [Technical Curriculum Developer](https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19) · OpenAI · San Francisco · *not tech (Curriculum)*
+- [Engineering Manager, AI for Law](https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5) · OpenAI · San Francisco · *senior (Manager)*
+- [Product Manager, ChatGPT Sites](https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c) · OpenAI · San Francisco · *senior (Manager)*
+- [Recruiting Coordinator](https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505) · OpenAI · San Francisco; Seattle · *not tech (Recruiting)*
+- [Technical Sourcer, Applied Engineering Leadership](https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74) · OpenAI · San Francisco; New York City; Seattle · *not tech (Sourcer)*
+- [Value Engineering Lead, West](https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad) · OpenAI · San Francisco · *senior (Lead)*
+- [Engineering Manager, People Innovation Labs](https://jobs.ashbyhq.com/openai/1ebb467e-f9f9-40fd-8093-ae6572cbfb5f) · OpenAI · New York City · *senior (Manager)*
+- [Executive Sourcer](https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0) · OpenAI · San Francisco; New York City; Seattle; Washington, DC · *not tech (Sourcer)*
+- [M&A Recruiter, People](https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730) · OpenAI · San Francisco · *not tech (Recruiter)*
+- [Value Engineering Lead, East](https://jobs.ashbyhq.com/openai/2c5a7784-5f89-44f8-bea1-8db56f585fad) · OpenAI · New York City · *senior (Lead)*
+- [Recruiting Coordinator Lead](https://jobs.ashbyhq.com/openai/1f68b933-1b7f-46dd-9c55-6fe09f47fab7) · OpenAI · San Francisco; Seattle · *senior (Lead)*
+- [Public Sector Partnerships Program Manager](https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4) · OpenAI · Washington, DC · *senior (Manager)*
+- [Sales Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15) · OpenAI · US - Remote · *not tech (Sales)*
+- [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) · OpenAI · San Francisco · *not tech (Recruiting)*
+- [Executive Engagement Manager, Office of the CRO](https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c) · OpenAI · San Francisco · *senior (Manager)*
+- [Electrical Engineer, Power & Charging Systems](https://jobs.ashbyhq.com/openai/5a16b8f1-53a4-462b-af46-49872bf2549e) · OpenAI · San Francisco · *not software (Electrical)*
+- [Support Delivery Lead](https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d) · OpenAI · San Francisco · *senior (Lead)*
+- [Manufacturing Optical Engineer](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) · OpenAI · San Francisco · *not software (Optical)*
+- [Research Recruiter](https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324) · OpenAI · San Francisco · *not tech (Recruiter)*
+- [B2B Partnerships, Partner Growth](https://jobs.ashbyhq.com/openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a) · OpenAI · San Francisco; New York City · *not tech (Partner)*
+- [Investor Relations, Retail](https://jobs.ashbyhq.com/openai/da6cbe58-b388-4ea4-98e7-649b757fb5cd) · OpenAI · San Francisco; New York City · *not engineering (Investor Relations)*
+- [Lead, Cash Planning & Strategic Operations](https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40) · OpenAI · San Francisco · *senior (Lead)*
+- [Strategic Finance Lead, GTM](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) · OpenAI · San Francisco; Seattle · *senior (Lead)*
+- [Partner Director, Capgemini AMER](https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4) · OpenAI · San Francisco; New York City · *senior (Director)*
+- [Marketing Coordinator, TBPN](https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea) · OpenAI · San Francisco · *not engineering (Marketing)*
+- [Research Lead, Jailbreak Robustness](https://jobs.ashbyhq.com/openai/dab4b0b9-4405-462a-950e-d125746198d6) · OpenAI · San Francisco · *senior (Lead)*
+- [Product Manager \| ChatGPT Mobile & Ecosystem](https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564) · OpenAI · Seattle · *senior (Manager)*
+- [Manager, Strategic Enablement Leads](https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0) · OpenAI · San Francisco; New York City · *senior (Manager)*
+- [Workplace Business Partner](https://jobs.ashbyhq.com/openai/bf2f44ea-3ec6-4b16-9801-4d1dff922703) · OpenAI · San Francisco · *not tech (Partner)*
+- [Technical Program Manager, Cyber Preparedness](https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7) · OpenAI · San Francisco · *senior (Manager)*
+- [Manager, Government Enablement](https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73) · OpenAI · Washington, DC · *senior (Manager)*
+- [Strategic Enablement Lead](https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1) · OpenAI · San Francisco; New York City · *senior (Lead)*
+- [Account Director, Large Enterprise (AMER - Central)](https://jobs.ashbyhq.com/openai/f6a06a20-116e-436c-b2e1-f479bad729c6) · OpenAI · US - Remote · *senior (Director)*
+- [Principal Software Engineer, Model Serving Platform (Performance)](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) · OpenAI · San Francisco · *senior (Principal)*
+- [Account Director, Large Enterprise (AMER - West)](https://jobs.ashbyhq.com/openai/38518a76-0273-42be-bc70-70e991fde976) · OpenAI · San Francisco; Seattle; US - Remote · *senior (Director)*
+- [Talent Operations Automation Lead](https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559) · OpenAI · San Francisco · *senior (Lead)*
+- [Strategic Finance, B2B Partnerships & Marketplace](https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285) · OpenAI · San Francisco · *not engineering (Finance)*
+- [AWS Account Director](https://databricks.com/company/careers/open-positions/job?gh_jid=8965328002) · Databricks · United States · *senior (Director)*
+- [Deployment Strategist - AMER Industries](https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002) · Databricks · United States · *not engineering (Strategist)*
+- [Director, Field Engineering – CustomerLake (AMER)](https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002) · Databricks · United States · *senior (Director)*
+- [Director, Sales Development](https://databricks.com/company/careers/open-positions/job?gh_jid=8942061002) · Databricks · Chicago, Illinois · *senior (Director)*
+- [Geo Core Account Executive- Gaming](https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002) · Databricks · United States · *not tech (Account Executive)*
+- [Lakebase Associate Director, Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8979905002) · Databricks · Remote - Washington D.C. · *senior (Director)*
+- [Lakebase Sales Specialist - Digital Natives](https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002) · Databricks · California; San Francisco, California · *not tech (Sales)*
+- [Manager, Delivery Solutions Architect - Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002) · Databricks · Illinois; Massachusetts; New York; Texas · *senior (Manager)*
+- [Named Hunter Account Executive](https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002) · Databricks · California; Denver, Colorado; San Francisco, California; Seattle, Washington; West Coast - United States · *not tech (Account Executive)*
+- [Senior Engineering Manager - Managed Tables](https://databricks.com/company/careers/open-positions/job?gh_jid=8978977002) · Databricks · Sunnyvale, California · *senior (Senior)*
+- [Senior Forward Deployed Engineer (Retail)](https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002) · Databricks · Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin · *senior (Senior)*
+- [Senior Manager, Revenue Accounting](https://databricks.com/company/careers/open-positions/job?gh_jid=8970663002) · Databricks · West Coast - United States · *senior (Senior)*
+- [Solutions Architect - Agencies](https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002) · Databricks · New York City, New York · *not tech (Solutions Architect)*
+- [Solutions Architect - Digital Native](https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002) · Databricks · Northeast - United States · *not tech (Solutions Architect)*
+- [Solutions Architect - Public Sector (SLED)](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) · Databricks · Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C. · *not tech (Solutions Architect)*
+- [Specialist Solutions Architect - Data Engineering (Digital Native Business)](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) · Databricks · United States · *not tech (Solutions Architect)*
+- [Sr. AI Operations Specialist — Sales Operations](https://databricks.com/company/careers/open-positions/job?gh_jid=8821953002) · Databricks · New York; San Francisco, California; USCA · *senior (Sr)*
+- [Sr. Director of Accenture Business Group - Americas](https://databricks.com/company/careers/open-positions/job?gh_jid=8979992002) · Databricks · United States · *senior (Sr)*
+- [Sr. Director of Corporate Communications](https://databricks.com/company/careers/open-positions/job?gh_jid=8632280002) · Databricks · San Francisco, California · *senior (Sr)*
+- [Sr. Executive Assistant](https://databricks.com/company/careers/open-positions/job?gh_jid=8973446002) · Databricks · San Francisco, California · *senior (Sr)*
+- [Sr. Executive Events Manager, CxO Programs](https://databricks.com/company/careers/open-positions/job?gh_jid=8972937002) · Databricks · United States · *senior (Sr)*
+- [Sr. Executive Events Manager, Product Advisory Boards](https://databricks.com/company/careers/open-positions/job?gh_jid=8973052002) · Databricks · United States · *senior (Sr)*
+- [Sr. Field Marketing Manager, Lakebase](https://databricks.com/company/careers/open-positions/job?gh_jid=8972939002) · Databricks · New York City, New York; San Francisco, California; Seattle, Washington; United States · *senior (Sr)*
+- [Sr. Solutions Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002) · Databricks · United States · *senior (Sr)*
+- [Strategic Enterprise Account Executive](https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002) · Databricks · Remote - Ohio · *not tech (Account Executive)*
+- [Strategic Enterprise Account Executive, TSA](https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002) · Databricks · Remote - Washington D.C. · *not tech (Account Executive)*
+- [Account Executive, Federal Civilian](https://job-boards.greenhouse.io/scaleai/jobs/4761519005) · Scale AI · Washington, DC · *not tech (Account Executive)*
+- [Growth Strategy & Operations Manager](https://job-boards.greenhouse.io/scaleai/jobs/4761957005) · Scale AI · San Francisco, CA; New York, NY · *senior (Manager)*
+- [Product Operations Lead](https://job-boards.greenhouse.io/scaleai/jobs/4759780005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Program Manager, Ethics & Compliance](https://job-boards.greenhouse.io/scaleai/jobs/4761121005) · Scale AI · San Francisco, CA · *senior (Manager)*
+- [Senior Solution Engineer, Manufacturing and Hi -tech](https://jobs.ashbyhq.com/snowflake/b3d23599-8cd2-48b4-8607-ada1648010fb) · Snowflake · *senior (Senior)*
+- [EMEA Food & Beverage Program Manager](https://jobs.ashbyhq.com/snowflake/a4f42e1c-ea21-4e3e-9df5-45dd8aa1da0c) · Snowflake · *senior (Manager)*
+- [Account Engineer](https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2) · Snowflake · *not tech (Account Engineer)*
+- [Commercial Account Executive, Acquisition](https://jobs.ashbyhq.com/snowflake/5e3f75ea-03e8-49ed-b14d-b157972194da) · Snowflake · *not tech (Account Executive)*
+- [Commercial Account Executive](https://jobs.ashbyhq.com/snowflake/099d4d54-8964-4180-9c8f-24563d0a77cf) · Snowflake · *not tech (Account Executive)*
+- [Enterprise Account Executive - South Africa](https://jobs.ashbyhq.com/snowflake/b02e03bb-57c0-4ab3-ba3d-e9962a51b19c) · Snowflake · *not tech (Account Executive)*
+- [Senior Field Marketing Manager](https://jobs.ashbyhq.com/snowflake/27a4746a-1e8c-40ff-92de-c63b1d8bd202) · Snowflake · *senior (Senior)*
+- [Staff Security Engineer](https://jobs.ashbyhq.com/snowflake/d37ea59f-e077-427a-9839-44cee182f1f7) · Snowflake · *senior (Staff)*
+- [Senior Software Engineer, Cortex Tools](https://jobs.ashbyhq.com/snowflake/96d20061-a887-44a4-87e7-1a033e68f2ff) · Snowflake · *senior (Senior)*
+- [Certification Program Lead](https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250) · Datadog · New York, New York, USA · *senior (Lead)*
+- [Certification Program Lead](https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469) · Datadog · California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote · *senior (Lead)*
+- [Director, Enterprise Sales](https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876) · Datadog · Texas, USA, Remote · *senior (Director)*
+- [Director, Enterprise Security Sales](https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299) · Datadog · Chicago, Illinois, USA · *senior (Director)*
+- [Director, Product Design - Cloud Security](https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296) · Datadog · New York, New York, USA · *senior (Director)*
+- [Manager I, Engineering - Portal](https://careers.datadoghq.com/detail/8473350/?gh_jid=8473350) · Datadog · New York, New York, USA · *senior (Manager)*
+- [Principal Partner Manager - Channels (AMER GSI)](https://careers.datadoghq.com/detail/8438577/?gh_jid=8438577) · Datadog · California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote · *senior (Principal)*
+- [Program Manager - Technical Solutions Enablement](https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593) · Datadog · New York, New York, USA · *senior (Manager)*
+- [Regional Manager, Sales Engineering - Major Accounts (Central)](https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249) · Datadog · Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote · *senior (Manager)*
+- [Senior Partner Manager - Channels (PubSec Distribution)](https://careers.datadoghq.com/detail/8443291/?gh_jid=8443291) · Datadog · District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote · *senior (Senior)*
+- [Senior Partner Manager - Channels (PubSec Resellers)](https://careers.datadoghq.com/detail/8438308/?gh_jid=8438308) · Datadog · District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote · *senior (Senior)*
+- [Senior Product Solutions Architect, APM](https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524) · Datadog · Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA · *senior (Senior)*
+- [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242) · Datadog · Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote · *senior (Senior)*
+- [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709) · Datadog · California, USA, Remote · *senior (Senior)*
+- [Senior Sourcer](https://careers.datadoghq.com/detail/8414214/?gh_jid=8414214) · Datadog · Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA · *senior (Senior)*
+- [Staff Product Manager, Developer Products](https://careers.datadoghq.com/detail/8442831/?gh_jid=8442831) · Datadog · New York, New York, USA · *senior (Staff)*
+- [Strategic Account Executive](https://careers.datadoghq.com/detail/6873775/?gh_jid=6873775) · Datadog · Denver, Colorado, USA · *not tech (Account Executive)*
+- [Talent Engagement Marketing Manager](https://careers.datadoghq.com/detail/8434672/?gh_jid=8434672) · Datadog · New York, New York, USA · *senior (Manager)*
+- [Account Executive - Digital Natives and Startups, Belgium & Luxembourg](https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243) · Cloudflare · Hybrid · *not tech (Account Executive)*
+- [Account Executive - Startups, Nordics](https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889) · Cloudflare · Hybrid · *not tech (Account Executive)*
+- [Account Executive - Startups, Sweden](https://boards.greenhouse.io/cloudflare/jobs/8418877?gh_jid=8418877) · Cloudflare · Hybrid · *not tech (Account Executive)*
+- [Business Development Representative - Hebrew Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462204?gh_jid=8462204) · Cloudflare · Hybrid · *not tech (Business Development)*
+- [Business Development Representative - Polish Speaking](https://boards.greenhouse.io/cloudflare/jobs/8456718?gh_jid=8456718) · Cloudflare · Hybrid · *not tech (Business Development)*
+- [Business Development Representative - Romanian Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462429?gh_jid=8462429) · Cloudflare · Hybrid · *not tech (Business Development)*
+- [Business Development Representative - Swedish Speaking](https://boards.greenhouse.io/cloudflare/jobs/8467602?gh_jid=8467602) · Cloudflare · Hybrid · *not tech (Business Development)*
+- [Business Development Representative - Ukrainian Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205) · Cloudflare · Hybrid · *not tech (Business Development)*
+- [Director, Growth Sales (AI & Digital Natives)](https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213) · Cloudflare · Hybrid · *senior (Director)*
+- [Enterprise Account Executive, Indonesia (Telco)](https://boards.greenhouse.io/cloudflare/jobs/8484221?gh_jid=8484221) · Cloudflare · Hybrid · *not tech (Account Executive)*
+- [Manager, Customer Engineer, Japan](https://boards.greenhouse.io/cloudflare/jobs/8413081?gh_jid=8413081) · Cloudflare · Hybrid · *senior (Manager)*
+- [Named Account Executive, Indonesia (Telco)](https://boards.greenhouse.io/cloudflare/jobs/8484222?gh_jid=8484222) · Cloudflare · Hybrid · *not tech (Account Executive)*
+- [People Operations Specialist](https://boards.greenhouse.io/cloudflare/jobs/8462535?gh_jid=8462535) · Cloudflare · In-Office · *not engineering (People)*
+- [Presales Customer Engineer (based in Brisbane)](https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471) · Cloudflare · Distributed · *not tech (Presales)*
+- [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) · Cloudflare · Distributed · *not tech (Presales)*
+- [Principal Sales Compensation & Strategy Manager](https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146) · Cloudflare · Remote · *senior (Principal)*
+- [Procurement Sourcing Specialist](https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642) · Cloudflare · In-Office · *not engineering (Procurement)*
+- [Revenue Operations Support Manager](https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140) · Cloudflare · Hybrid · *senior (Manager)*
+- [Senior Account Executive, Strategic Digital Natives](https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)](https://boards.greenhouse.io/cloudflare/jobs/8466331?gh_jid=8466331) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)](https://boards.greenhouse.io/cloudflare/jobs/8466366?gh_jid=8466366) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Account Executive, Strategic Pursuits, Digital Platform APJC](https://boards.greenhouse.io/cloudflare/jobs/8466374?gh_jid=8466374) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Account Executive, Strategic Pursuits, Telco ANZ (Based in Sydney/Melbourne)](https://boards.greenhouse.io/cloudflare/jobs/8432232?gh_jid=8432232) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Central & Eastern Europe - Lithuanian speaking](https://boards.greenhouse.io/cloudflare/jobs/8416989?gh_jid=8416989) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Denver/Las Vegas/Utah](https://boards.greenhouse.io/cloudflare/jobs/8446858?gh_jid=8446858) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer, Digital Native Enterprise](https://boards.greenhouse.io/cloudflare/jobs/8430515?gh_jid=8430515) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Digital Natives](https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer, Enterprise - North Central](https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer, Enterprise - NYC Metro](https://boards.greenhouse.io/cloudflare/jobs/8447364?gh_jid=8447364) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Enterprise - Philadelphia](https://boards.greenhouse.io/cloudflare/jobs/8447642?gh_jid=8447642) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Enterprise - Pittsburgh](https://boards.greenhouse.io/cloudflare/jobs/8447399?gh_jid=8447399) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, iGaming](https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Majors](https://boards.greenhouse.io/cloudflare/jobs/8465758?gh_jid=8465758) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer - Named, France](https://boards.greenhouse.io/cloudflare/jobs/8411035?gh_jid=8411035) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer (Pre-sales), Shanghai](https://boards.greenhouse.io/cloudflare/jobs/8413959?gh_jid=8413959) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer (Pre-sales), South China](https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Customer Engineer, Singapore](https://boards.greenhouse.io/cloudflare/jobs/8440308?gh_jid=8440308) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne)](https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Digital Marketing Manager](https://boards.greenhouse.io/cloudflare/jobs/8444236?gh_jid=8444236) · Cloudflare · Distributed; Hybrid · *senior (Senior)*
+- [Senior Engineering Manager, Tagging & Web Performance Measurement](https://boards.greenhouse.io/cloudflare/jobs/8457695?gh_jid=8457695) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Enterprise Account Executive - Brazil](https://boards.greenhouse.io/cloudflare/jobs/8442777?gh_jid=8442777) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Growth Marketing Manager](https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Manager, Solutions Architecture](https://boards.greenhouse.io/cloudflare/jobs/8448412?gh_jid=8448412) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Manager UK Public Policy](https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Named Account Executive, Melbourne](https://boards.greenhouse.io/cloudflare/jobs/8436667?gh_jid=8436667) · Cloudflare · Distributed · *senior (Senior)*
+- [Senior Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8446083?gh_jid=8446083) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Product Manager, Wallets](https://boards.greenhouse.io/cloudflare/jobs/8164269?gh_jid=8164269) · Cloudflare · In-Office · *senior (Senior)*
+- [Senior Revenue Operations Support Manager (Singapore/Sydney)](https://boards.greenhouse.io/cloudflare/jobs/8440324?gh_jid=8440324) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Software Engineer, CockroachDB](https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866) · Cloudflare · In-Office · *senior (Senior)*
+- [Senior Systems Engineer, AI Search](https://boards.greenhouse.io/cloudflare/jobs/8476086?gh_jid=8476086) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Systems Engineer, Zaraz and Tagging](https://boards.greenhouse.io/cloudflare/jobs/8456958?gh_jid=8456958) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Territory Account Executive - Beijing](https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884) · Cloudflare · Hybrid · *senior (Senior)*
+- [Senior Territory Account Executive, Ukraine](https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730) · Cloudflare · Hybrid · *senior (Senior)*
+- [Technical Program Manager, Data Center Spares and RMA](https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330) · Cloudflare · Hybrid · *senior (Manager)*
+- [Trust & Safety Legal Response Specialist](https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305) · Cloudflare · Hybrid · *not engineering (Legal)*
+- [Software Engineering Confluent - Technical Support Specialist Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148794&source=WEB_Search_NA) · Confluent · *not tech (Technical Support)*
+- [Software Engineering Senior Software Engineer - Confluent, Product Security Access Management Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=147416&source=WEB_Search_NA) · Confluent · *senior (Senior)*
+- [Software Engineering Confluent - Senior Systems Engineer Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146326&source=WEB_Search_NA) · Confluent · *senior (Senior)*
+- [Sales IBM Red Hat Sales Development Representative Entry Level Austin, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148462&source=WEB_Search_NA) · IBM · *not tech (Sales)*
+- [Hardware Support Engineer - Qualcomm Government Technologies](https://careers.qualcomm.com/careers/job/446718461089) · Qualcomm · *not software (Hardware)*
+- [PCB Layout Specialist, Staff](https://careers.qualcomm.com/careers/job/446722545648) · Qualcomm · *senior (Staff)*
+- [Staff Software Engineer, Applied AI (Uber Mobility)](https://jobs.uber.com/en/jobs/305984/) · Uber · *senior (Staff)*
+- [Director, HR Business Partner (Tech)](https://jobs.uber.com/en/jobs/301921/) · Uber · *senior (Director)*
+- [Lead Account Executive, Global Delivery Partnerships](https://jobs.uber.com/en/jobs/302123/) · Uber · *senior (Lead)*
+- [Director, Corporate Development](https://jobs.uber.com/en/jobs/306248/) · Uber · *senior (Director)*
+- [Sr Staff Engineer - Production Engineering](https://jobs.uber.com/en/jobs/306128/) · Uber · *senior (Sr)*
+- [Sr Strategic Finance Associate, Deal Desk](https://jobs.uber.com/en/jobs/305725/) · Uber · *senior (Sr)*
+- [Director, US&C Restaurants - Operations, Growth and Profitability](https://jobs.uber.com/en/jobs/305153/) · Uber · *senior (Director)*
+- [Executive Assistant Business Partner I](https://jobs.uber.com/en/jobs/305977/) · Uber · *not tech (Partner)*
+- [Sr Software Engineer - Streaming Network](https://jobs.uber.com/en/jobs/305856/) · Uber · *senior (Sr)*
+- [Staff Software Engineer - Merchant Leads Engagement](https://jobs.uber.com/en/jobs/305926/) · Uber · *senior (Staff)*
+- [Senior Program Specialist - Executive Escalations Support](https://jobs.uber.com/en/jobs/305450/) · Uber · *senior (Senior)*
+- [Sr Strategic Account Executive, Uber Health](https://jobs.uber.com/en/jobs/304592/) · Uber · *senior (Sr)*
+- [Sr Software Engineer - Engineer](https://jobs.uber.com/en/jobs/305444/) · Uber · *senior (Sr)*
+- [Staff Machine Learning Engineer- Delivery Search](https://jobs.uber.com/en/jobs/305662/) · Uber · *senior (Staff)*
+- [Sr Quality Engineer](https://jobs.uber.com/en/jobs/306132/) · Uber · *senior (Sr)*
+- [Account Manager II, Eats Enterprise](https://jobs.uber.com/en/jobs/306010/) · Uber · *senior (Manager)*
+- [Sr Security Engineer - Engineer](https://jobs.uber.com/en/jobs/305047/) · Uber · *senior (Sr)*
+- [Client Partner, Uber Advertising (Restaurants, Mid Market) East](https://jobs.uber.com/en/jobs/305737/) · Uber · *not tech (Partner)*
+- [Sr Software Engineer - Presto Team](https://jobs.uber.com/en/jobs/304964/) · Uber · *senior (Sr)*
+- [Global Sr Account Executive](https://jobs.uber.com/en/jobs/304372/) · Uber · *senior (Sr)*
+- [Staff Software Engineer - Data Platform](https://jobs.uber.com/en/jobs/305876/) · Uber · *senior (Staff)*
+- [Senior Program Manager, People Operations](https://jobs.uber.com/en/jobs/305352/) · Uber · *senior (Senior)*
+- [Account Manager, Customer Success - Uber Direct](https://jobs.uber.com/en/jobs/305781/) · Uber · *senior (Manager)*
+- [Client Partner, Retail Business Development](https://jobs.uber.com/en/jobs/302674/) · Uber · *not tech (Partner)*
+- [Sr Software Engineer, iOS- UberEat Mobile Platform](https://jobs.uber.com/en/jobs/304440/) · Uber · *senior (Sr)*
+- [Manager, Workplace](https://jobs.uber.com/en/jobs/305764/) · Uber · *senior (Manager)*
+- [Associate Customer Success Manager, Enterprise](https://jobs.uber.com/en/jobs/305979/) · Uber · *senior (Manager)*
+- [Sr Account Executive, Mid Market, Transit (Sales Plan)](https://jobs.uber.com/en/jobs/304689/) · Uber · *senior (Sr)*
+- [Enterprise Account Executive, Uber Health](https://jobs.uber.com/en/jobs/304641/) · Uber · *not tech (Account Executive)*
+- [Sr Software Engineer -Geocore](https://jobs.uber.com/en/jobs/303599/) · Uber · *senior (Sr)*
+- [Staff Scientist, Marketplace](https://jobs.uber.com/en/jobs/306015/) · Uber · *senior (Staff)*
+- [Manager, Intercompany & Consolidations – Projects & Systems](https://jobs.uber.com/en/jobs/304941/) · Uber · *senior (Manager)*
+- [Sr Security Engineer - AV Labs](https://jobs.uber.com/en/jobs/305144/) · Uber · *senior (Sr)*
+- [Sr Software Engineer - Computer Vision](https://jobs.uber.com/en/jobs/305659/) · Uber · *senior (Sr)*
+- [Brand Social Manager I](https://jobs.uber.com/en/jobs/305046/) · Uber · *senior (Manager)*
+- [Sr Applications Developer - Oracle Recruiting](https://jobs.uber.com/en/jobs/160163/) · Uber · *senior (Sr)*
+- [People Partner Lead, Corporate Functions & Platform](https://jobs.uber.com/en/jobs/304965/) · Uber · *senior (Lead)*
+- [Account Manager, Eats Franchise Enterprise](https://jobs.uber.com/en/jobs/305014/) · Uber · *senior (Manager)*
+- [Lead Product Manager - Agent Platform and Infrastructure](https://jobs.uber.com/en/jobs/305473/) · Uber · *senior (Lead)*
+- [Staff Software Engineer - Engineer](https://jobs.uber.com/en/jobs/305035/) · Uber · *senior (Staff)*
+- [Business Affairs Lead - Marketing & Creative](https://jobs.uber.com/en/jobs/304939/) · Uber · *senior (Lead)*
+- [Sr Software Engineer](https://jobs.uber.com/en/jobs/305036/) · Uber · *senior (Sr)*
+- [Sr. Enterprise Account Manager, Eats](https://jobs.uber.com/en/jobs/305627/) · Uber · *senior (Sr)*
+- [Senior SMB Account Executive (Automotive Vertical), Uber for Business](https://jobs.uber.com/en/jobs/305045/) · Uber · *senior (Senior)*
+- [Learning Operations & Administration Program Manager](https://jobs.uber.com/en/jobs/305409/) · Uber · *senior (Manager)*
+- [People Program Lead, US&C & Global](https://jobs.uber.com/en/jobs/305225/) · Uber · *senior (Lead)*
+- [People Partner III](https://jobs.uber.com/en/jobs/305163/) · Uber · *not tech (Partner)*
+- [Sr Manager, Engineering (Backend and ML/AI)](https://jobs.uber.com/en/jobs/305657/) · Uber · *senior (Sr)*
+- [Staff Technical Program Manager](https://jobs.uber.com/en/jobs/305794/) · Uber · *senior (Staff)*
+- [Sr Software Engineer - Engineer](https://jobs.uber.com/en/jobs/302684/) · Uber · *senior (Sr)*
+- [Manager, US International Tax](https://jobs.uber.com/en/jobs/302579/) · Uber · *senior (Manager)*
+- [Manager II, Engineering - Engineer](https://jobs.uber.com/en/jobs/305843/) · Uber · *senior (Manager)*
+- [Program Lead, Delivery Product Insights & Rollouts Readiness](https://jobs.uber.com/en/jobs/302742/) · Uber · *senior (Lead)*
+- [Senior Sales Operations Associate](https://jobs.uber.com/en/jobs/303376/) · Uber · *senior (Senior)*
+- [Sr Staff Technical Program Manager - Program Management (Tech)](https://jobs.uber.com/en/jobs/302491/) · Uber · *senior (Sr)*
+- [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/8443069/product-manager-intern-2027-usa/?gh_jid=8443069) · Pinterest · *senior (Manager)*
+- [Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/8443043/software-engineer-intern-ai-enablement-usa/?gh_jid=8443043) · Pinterest · *internship (Intern)*
+- [Staff Product Marketing Manager - Services](https://jobs.intuit.com/job/mountain-view/staff-product-marketing-manager-services/27595/104503080016) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Principal Product Marketing Manager](https://jobs.intuit.com/job/mountain-view/principal-product-marketing-manager/27595/104503079952) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Principal)*
+- [Consumer Group, Principal Business Operations Manager](https://jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224) · Intuit (TurboTax / QuickBooks) · San Diego, California · *senior (Principal)*
+- [Principal Business Stategy & Operations Manager](https://jobs.intuit.com/job/mountain-view/principal-business-stategy-and-operations-manager/27595/104494492912) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Principal)*
+- [Principal Technical Program Manager](https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104486411776) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Principal, Intuit Ventures](https://jobs.intuit.com/job/mountain-view/principal-intuit-ventures/27595/104481381744) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Principal)*
+- [Principal, Campaign Operations & Execution Lead](https://jobs.intuit.com/job/mountain-view/principal-campaign-operations-and-execution-lead/27595/104481381728) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Principal)*
+- [Staff, Lifecycle Marketing Operations Manager](https://jobs.intuit.com/job/mountain-view/staff-lifecycle-marketing-operations-manager/27595/104481381680) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Principal Marketing Manager](https://jobs.intuit.com/job/mountain-view/principal-marketing-manager/27595/104481381664) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Staff AI Scientist](https://jobs.intuit.com/job/mountain-view/staff-ai-scientist/27595/104481381568) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Account Executive-Sequence](https://jobs.intuit.com/job/new-york/account-executive-sequence/27595/104475111840) · Intuit (TurboTax / QuickBooks) · New York, New York · *not tech (Account Executive)*
+- [Fintech Data Staff Software Engineer](https://jobs.intuit.com/job/mountain-view/fintech-data-staff-software-engineer/27595/104475111808) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Senior Machine Learning Engineer (Fintech Risk AI/ML)](https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer-fintech-risk-ai-ml/27595/104450694832) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Senior)*
+- [Senior AI Scientist, Lending AI](https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-lending-ai/27595/104450687840) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Senior)*
+- [Staff Credit Risk Analyst](https://jobs.intuit.com/job/mountain-view/staff-credit-risk-analyst/27595/104450684176) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Senior Staff Software Engineer, Full Stack (Frontend Focus) \| Fintech Invoicing & Payments](https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer-full-stack-frontend-focus-fintech-invoicing-and-payments/27595/104450684128) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Senior)*
+- [Account Management Associate](https://jobs.intuit.com/job/texas/account-management-associate/27595/104440834432) · Intuit (TurboTax / QuickBooks) · , Texas · *not tech (Account Management)*
+- [Senior Staff Technical Program Manager](https://jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904) · Intuit (TurboTax / QuickBooks) · San Diego, California · *senior (Senior)*
+- [Group Product Manager, Business Tax](https://jobs.intuit.com/job/san-diego/group-product-manager-business-tax/27595/104435993472) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Manager)*
+- [Principal, B2B GTM Automation](https://jobs.intuit.com/job/mountain-view/principal-b2b-gtm-automation/27595/104435986640) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Staff, B2B GTM Automation](https://jobs.intuit.com/job/mountain-view/staff-b2b-gtm-automation/27595/104435986624) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Staff Product Manager, AI Context](https://jobs.intuit.com/job/mountain-view/staff-product-manager-ai-context/27595/104416845776) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Principal Product Marketing Strategist, Quickbooks Support Site](https://jobs.intuit.com/job/san-diego/principal-product-marketing-strategist-quickbooks-support-site/27595/104404421744) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Principal Pricing Strategy & Operations](https://jobs.intuit.com/job/mountain-view/principal-pricing-strategy-and-operations/27595/104404421696) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Account Management Senior Associate](https://jobs.intuit.com/job/frisco/account-management-senior-associate/27595/104404415408) · Intuit (TurboTax / QuickBooks) · Frisco, Texas · *senior (Senior)*
+- [Principal Product Marketing Manager, QuickBooks Support Site](https://jobs.intuit.com/job/san-diego/principal-product-marketing-manager-quickbooks-support-site/27595/104396291856) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Staff Business Systems Analyst, Talent Solutions](https://jobs.intuit.com/job/mountain-view/staff-business-systems-analyst-talent-solutions/27595/104396291792) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Staff Banking and Payments Operations Manager](https://jobs.intuit.com/job/charlotte/staff-banking-and-payments-operations-manager/27595/104391565056) · Intuit (TurboTax / QuickBooks) · Charlotte, North Carolina · *senior (Staff)*
+- [Senior Product Designer - Consumer Group, Insurance](https://jobs.intuit.com/job/charlotte/senior-product-designer-consumer-group-insurance/27595/104391564912) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Senior)*
+- [Senior Design Researcher](https://jobs.intuit.com/job/san-francisco/senior-design-researcher/27595/104391564544) · Intuit (TurboTax / QuickBooks) · San Francisco, California · *senior (Senior)*
+- [Senior Fraud and Risk Analyst](https://jobs.intuit.com/job/mountain-view/senior-fraud-and-risk-analyst/27595/104373726976) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Senior)*
+- [Staff Software Engineer - Observability](https://jobs.intuit.com/job/san-diego/staff-software-engineer-observability/27595/104371108432) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Principal Data Scientist, AI Search (GEO)](https://jobs.intuit.com/job/san-diego/principal-data-scientist-ai-search-geo/27595/104363050448) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Principal)*
+- [Senior Staff Agentic AI Engineer](https://jobs.intuit.com/job/mountain-view/senior-staff-agentic-ai-engineer/27595/104363050432) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Senior)*
+- [Staff Product Marketing Manager](https://jobs.intuit.com/job/san-diego/staff-product-marketing-manager/27595/104363050400) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Staff Security Engineer - Product Security](https://jobs.intuit.com/job/mountain-view/staff-security-engineer-product-security/27595/104363044208) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Staff Fraud and Risk Analyst, Credit Karma & Tax (Trust & Safety)](https://jobs.intuit.com/job/atlanta/staff-fraud-and-risk-analyst-credit-karma-and-tax-trust-and-safety/27595/104363044128) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Travel & Expense Group Manager](https://jobs.intuit.com/job/san-diego/travel-and-expense-group-manager/27595/104363044064) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Manager)*
+- [Partner Development Manager – Workforce Solutions](https://jobs.intuit.com/job/mountain-view/partner-development-manager-workforce-solutions/27595/104354834688) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Manager)*
+- [Group Manager, SMB Brand Management](https://jobs.intuit.com/job/mountain-view/group-manager-smb-brand-management/27595/104354834608) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Manager)*
+- [Manager 3, AI Science, Virtual Expert Platform (VEP)](https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-virtual-expert-platform-vep/27595/104349906160) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Manager)*
+- [Staff Product Manager, Organic & AI Discovery](https://jobs.intuit.com/job/san-diego/staff-product-manager-organic-and-ai-discovery/27595/104349906144) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Principal Technical Program Manager](https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104349906128) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Principal)*
+- [Staff Software Engineer, Cloud Operations](https://jobs.intuit.com/job/oakland/staff-software-engineer-cloud-operations/27595/104324859680) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Staff Product Manager - QuickBooks Shared Experiences](https://jobs.intuit.com/job/mountain-view/staff-product-manager-quickbooks-shared-experiences/27595/104320412912) · Intuit (TurboTax / QuickBooks) · Mountain View, California · *senior (Staff)*
+- [Staff Software Engineer, Cloud Operations](https://jobs.intuit.com/job/oakland/staff-software-engineer-cloud-operations/27595/104320412864) · Intuit (TurboTax / QuickBooks) · Oakland, California · *senior (Staff)*
+- [Senior Product Marketing Manager](https://jobs.intuit.com/job/oakland/senior-product-marketing-manager/27595/104320412816) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Senior)*
+- [Staff Software Engineer](https://jobs.intuit.com/job/oakland/staff-software-engineer/27595/104312136912) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Staff)*
+- [Senior Manager, Mid-Market Business Development](https://jobs.intuit.com/job/atlanta/senior-manager-mid-market-business-development/27595/104312136896) · Intuit (TurboTax / QuickBooks) · Atlanta, Georgia · *senior (Senior)*
+- [Executive Assistant Business Partner 2 (EABP2) - People & Places](https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-2-eabp2-people-and-places/27595/104312136800) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *not tech (Partner)*
+- [Client Partner, Sales – Media & Video Solutions](https://careers.roblox.com/jobs/8383956?gh_jid=8383956) · Roblox · United States · *not tech (Partner)*
+- [Director, Strategy & Operations](https://careers.roblox.com/jobs/8457757?gh_jid=8457757) · Roblox · San Mateo, CA, United States · *senior (Director)*
+- [Executive Business Partner, Data, Science and Analytics](https://careers.roblox.com/jobs/8447875?gh_jid=8447875) · Roblox · San Mateo, CA, United States · *not tech (Partner)*
+- [Principal Backend Engineer, Real-Time Safety Systems](https://careers.roblox.com/jobs/8386818?gh_jid=8386818) · Roblox · San Mateo, CA, United States · *senior (Principal)*
+- [Principal Machine Learning Engineer, Reliability](https://careers.roblox.com/jobs/8448432?gh_jid=8448432) · Roblox · San Mateo, CA, United States · *senior (Principal)*
+- [Principal Technical Program Manager](https://careers.roblox.com/jobs/8440676?gh_jid=8440676) · Roblox · San Mateo, CA, United States · *senior (Principal)*
+- [Product Manager, Account Access & Controls](https://careers.roblox.com/jobs/8350310?gh_jid=8350310) · Roblox · San Mateo, CA, United States · *senior (Manager)*
+- [Senior Network Engineer, AI Infra](https://careers.roblox.com/jobs/8440674?gh_jid=8440674) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8440678?gh_jid=8440678) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) · Roblox · Ashburn, Virginia, United States · *senior (Senior)*
+- [Senior/Principal AI Platform Engineer, Foundation AI](https://careers.roblox.com/jobs/8407613?gh_jid=8407613) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Product Manager, Fraud](https://careers.roblox.com/jobs/8439436?gh_jid=8439436) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Security Software Engineer, Enterprise IAM](https://careers.roblox.com/jobs/8397870?gh_jid=8397870) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - Account Authentication](https://careers.roblox.com/jobs/8469702?gh_jid=8469702) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer, App Performance](https://careers.roblox.com/jobs/8259970?gh_jid=8259970) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer, App Performance](https://careers.roblox.com/jobs/8259968?gh_jid=8259968) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - Compute](https://careers.roblox.com/jobs/8447898?gh_jid=8447898) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - Compute Cells RKS](https://careers.roblox.com/jobs/8440682?gh_jid=8440682) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - IAM](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Software Engineer - Notifications](https://careers.roblox.com/jobs/8394812?gh_jid=8394812) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Technical Recruiter](https://careers.roblox.com/jobs/8397022?gh_jid=8397022) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Senior Workday Engineer](https://careers.roblox.com/jobs/8286836?gh_jid=8286836) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Applied Artificial Intelligence/Machine Learning Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440) · JP Morgan Chase (via SimplifyJobs New Grad) · Jersey City, NJ · *senior (Senior)*
+- [Technical Consultant Entry Level](https://groundswell.wd12.myworkdayjobs.com/groundswell/job/McLean-VA/Technical-Consultant--Campus-Recruiting---Entry-Level-_JR101106) · Groundswell (via SimplifyJobs New Grad) · McLean, VA · *not engineering (Consultant)*
+- [Digital Transformation Strategist](https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Digital-Transformation-Startegist_JR_31401) · KSB (via SimplifyJobs New Grad) · Grovetown, GA · *not engineering (Strategist)*
+- [Cogito Epic Apprentice](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75644) · Quest Diagnostics (via SimplifyJobs New Grad) · Schaumburg, IL · *internship (Apprentice)*
+- [GIS Technician](https://uscareers-nv5jobs.icims.com/jobs/26660/job?mobile=true&needsRedirect=false) · NV5 Global (via SimplifyJobs New Grad) · St. Petersburg, FL · *not tech (Technician)*
+- [Brand Insights Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000165308629) · NielsenIQ (via SimplifyJobs New Grad) · Georgia · *not engineering (Brand)*
+- [Graduate Assistant - Website Maintenance](https://tcuscareers-touro.icims.com/jobs/14188/job?mobile=true&needsRedirect=false) · Touro University (via SimplifyJobs New Grad) · NYC · *not tech (Maintenance)*
+- [Staff Engineer](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Staff-Engineer_JR35851) · University of Chicago (via SimplifyJobs New Grad) · Chicago, IL; Lemont, IL · *senior (Staff)*
+- [Early Career Analyst - Real Estate - Data Science](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2) · Invesco (via SimplifyJobs New Grad) · Dallas, TX · *not tech (Real Estate)*
+- [Field Data Specialist](https://idplans1.bamboohr.com/careers/324/) · ID Plans (via SimplifyJobs New Grad) · Arlington County, Arlington, VA · *not engineering (Specialist)*
+- [Mainframe Software Engineer Apprentice](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168) · U.S. Bank (via SimplifyJobs New Grad) · Hopkins, MN; St Paul, MN · *internship (Apprentice)*
+- [Data Analytics Coordinator](https://bloomadsglobalmedia.bamboohr.com/careers/142/) · Bloom Ads (via SimplifyJobs New Grad) · Woodland Hills, LA · *not engineering (Coordinator)*
+- [Financial Management Analyst](https://canalbarge.wd5.myworkdayjobs.com/cbc/job/New-Orleans-LA/Financial-Managment-Analyst_R835) · Canal Barge (via SimplifyJobs New Grad) · New Orleans, LA · *not engineering (Financial)*
+- [Robot Teleoperator](https://jobs.ashbyhq.com/fs-studio/1ab766bb-6454-411f-95fd-528d2850fcc9/application?embed=true) · FS Studio (via SimplifyJobs New Grad) · Redmond, WA · *not tech (Teleoperator)*
+- [GIS Technician](https://careers.sam.biz/jobs/8782?icims=1&lang=en-us) · SAM (via SimplifyJobs New Grad) · Merriam, KS; Maryville, MO · *not tech (Technician)*
+- [AI Builder New Grad - Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) · Salesforce (via SimplifyJobs New Grad) · SF; Chicago, IL; NYC · *not engineering (Talent)*
+- [Front-End Developer](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) · Intelliguard (via SimplifyJobs New Grad) · Columbus, OH · *frontend (Front-End)*
+- [Manufacturing Data Technician](https://koch.avature.net/en_US/careers/JobDetail/197883) · Koch Industries (via SimplifyJobs New Grad) · Camarillo, CA; Thousand Oaks, CA · *not tech (Technician)*
+- [Productivity Coordinator](https://supplychain-na-urbn.icims.com/jobs/51565/job?mobile=true&needsRedirect=false) · Urban Outfitters (via SimplifyJobs New Grad) · Reno, NV · *not engineering (Coordinator)*
+- [Technical Specialist](https://cni.wd503.myworkdayjobs.com/CNI/job/Egg-Harbor-Twp-NJ/Technical-Specialist_R9834) · Chickasaw Nation Industries (via SimplifyJobs New Grad) · Egg Harbor Township, NJ · *not engineering (Specialist)*
+- [Management Development Program - Consumer Credit Risk Management](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Credit-Risk-Management--Buffalo--NY-_R92260) · M&T Bank (via SimplifyJobs New Grad) · Buffalo, NY · *not engineering (Credit Risk)*
+- [Contract Data Technician](https://ats.rippling.com/raptor-maps-inc/jobs/1a5df389-14c5-4c4e-abb5-2f5ec4b5083e) · Raptor Maps (via SimplifyJobs New Grad) · Boston, MA; Austin, TX; Denver, CO · *not tech (Technician)*
+- [Applied Scientist Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626) · Oracle (via SimplifyJobs New Grad) · United States · *internship (Intern)*
+- [GIS Specialist 1](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/GIS-Specialist-I_R26_476) · City Utilities of Springfield (via SimplifyJobs New Grad) · Springfield, MO · *not engineering (Specialist)*
+- [Data Assistant - Youth Programs](https://sparkthejourney.bamboohr.com/careers/76/) · Spark the Journey (via SimplifyJobs New Grad) · Washington, DC · *not engineering (Assistant)*
+- [Contract Project Technician](https://ats.rippling.com/raptor-maps-inc/jobs/0d13bdef-07cb-437c-874d-4546206a30e9) · Raptor Maps (via SimplifyJobs New Grad) · Boston, MA; Austin, TX; Denver, CO · *not tech (Technician)*
+- [Platform Software Engineer Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) · Oracle (via SimplifyJobs New Grad) · United States · *internship (Intern)*
+- [Data Analyst](https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false) · iSoftStone (via SimplifyJobs New Grad) · Menlo Park, CA · *old (posted 2026-12-02)*
+- [Software Engineer](https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer) · Space Dynamics Laboratory (via SimplifyJobs New Grad) · Logan, UT · *old (posted 2026-12-02)*
+- [Quantitative Strategist Associate - ETF Desk](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--ETF-Desk-Quantitative-Strategist---New-York-_JR046962) · Morgan Stanley (via SimplifyJobs New Grad) · NYC · *old (posted 2026-12-02)*
+- [Software Engineer 2 - Search Backend](https://ebay.wd5.myworkdayjobs.com/apply/job/New-York-City/Software-Engineer-2--Search-Backend_R0077548) · eBay (via SimplifyJobs New Grad) · NYC · *old (posted 2026-12-02)*
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113257) · Microsoft (via SimplifyJobs New Grad) · Redmond, WA · *old (posted 2026-12-02)*
+- [Data Engineer](https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326) · OUTFRONT Media (via SimplifyJobs New Grad) · NYC · *old (posted 2026-12-02)*
+- [Data Engineer](https://job-boards.greenhouse.io/air/jobs/4531343009) · Air (via SimplifyJobs New Grad) · Pittsburgh, PA · *old (posted 2026-12-02)*
+- [Audience Insights Analyst](https://job-boards.greenhouse.io/hearst/jobs/4529649009) · Hearst (via SimplifyJobs New Grad) · Milwaukee, WI · *old (posted 2026-12-02)*
+- [Junior Software Engineer](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) · Red Arch Solutions (via SimplifyJobs New Grad) · Annapolis Junction, MD · *old (posted 2026-12-02)*
+- [Machine Learning Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) · Adobe (via SimplifyJobs New Grad) · San Jose, CA · *old (posted 2026-12-02)*
+- [Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) · Adobe (via SimplifyJobs New Grad) · SF · *old (posted 2026-12-02)*
+- [Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) · Adobe (via SimplifyJobs New Grad) · San Jose, CA · *old (posted 2026-12-02)*
+- [Associate Data Engineer](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) · Marcus Thomas (via SimplifyJobs New Grad) · Cleveland, OH · *old (posted 2026-12-02)*
+- [Software Engineer - Starlink Aviation](https://boards.greenhouse.io/spacex/jobs/8968043002) · SpaceX (via SimplifyJobs New Grad) · Redmond, WA · *old (posted 2026-12-03)*
+- [Software Engineer - Starlink Enterprise Products](https://boards.greenhouse.io/spacex/jobs/8968037002) · SpaceX (via SimplifyJobs New Grad) · Redmond, WA · *old (posted 2026-12-03)*
+- [Robotics Software Engineer](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply) · Monarch Quantum (via SimplifyJobs New Grad) · San Diego, CA · *old (posted 2026-12-03)*
+- [Research Engineer - Simulation](https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true) · Scout AI (via SimplifyJobs New Grad) · Sunnyvale, CA · *old (posted 2026-12-03)*
+- [Real-Time Software Engineer](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123) · Hottinger Brüel & Kjaer (via SimplifyJobs New Grad) · Pompano Beach, FL · *old (posted 2026-12-03)*
+- [Associate Data Engineer 1](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187) · BCBST (via SimplifyJobs New Grad) · Remote in USA · *old (posted 2026-12-03)*
+- [Application Engineer 1](https://jobs-selectmedicalcorp.icims.com/jobs/393484/job?mobile=true&needsRedirect=false) · Select Medical (via SimplifyJobs New Grad) · Mechanicsburg, PA · *old (posted 2026-12-03)*
+- [Machine Learning Engineer](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483) · PayPal (via SimplifyJobs New Grad) · San Jose, CA · *old (posted 2026-12-03)*
+- [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/apply) · neurohire.ai (via SimplifyJobs New Grad) · Remote in USA · *old (posted 2026-12-03)*
+- [Associate Software Engineer](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778) · Western Governors University (via SimplifyJobs New Grad) · Salt Lake City, UT · *old (posted 2026-12-03)*
+- [R&D Software Engineer](https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us) · Keysight Technologies (via SimplifyJobs New Grad) · Calabasas, CA · *old (posted 2026-12-03)*
+- [OTC Derivatives Analyst](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/OTC-Derivatives-Analyst_331927-1) · S&P Global (via SimplifyJobs New Grad) · NYC · *old (posted 2026-12-03)*
+- [Software Engineer 1](https://boards.greenhouse.io/relativity/jobs/8969954002) · Relativity Space (via SimplifyJobs New Grad) · Long Beach, CA · *old (posted 2026-12-03)*
+- [Engineer Data Science](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362) · Oshkosh (via SimplifyJobs New Grad) · Hagerstown, MD · *old (posted 2026-12-03)*
+- [Machine Learning Engineer - Machine Learning Engineering](https://paypal.eightfold.ai/careers/job/274923791064) · PayPal (via SimplifyJobs New Grad) · San Jose, CA · *old (posted 2026-12-03)*
+- [Software Engineer New Grad Intern - Undergrad - Full-Time](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) · Oracle (via SimplifyJobs New Grad) · Nashville, TN · *old (posted 2026-12-03)*
+- [AI and Quant Devtech Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) · NVIDIA (via SimplifyJobs New Grad) · California; NYC · *old (posted 2026-12-03)*
+- [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) · Flagship Pioneering (via SimplifyJobs New Grad) · Cambridge, MA · *old (posted 2026-12-04)*
+- [Developer Technology Engineer - Compute Compression and Data Processing](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) · NVIDIA (via SimplifyJobs New Grad) · Canada; Santa Clara, CA; United States · *old (posted 2026-12-03)*
+- [Engineer 3 - OverWatch Labs](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760) · CrowdStrike (via SimplifyJobs New Grad) · Remote in USA · *old (posted 2026-11-03)*
+- [Data Science Associate](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901) · University of Chicago (via SimplifyJobs New Grad) · Chicago, IL · *old (posted 2026-12-04)*
+- [Business Analyst](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204) · Axcelis Technologies (via SimplifyJobs New Grad) · Beverly, MA · *old (posted 2026-12-04)*
+- [Junior Vision Engineer](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true) · Eyebot (via SimplifyJobs New Grad) · Boston, MA · *old (posted 2026-12-04)*
+- [Data Developer](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) · Global Lending Services (via SimplifyJobs New Grad) · Greenville, SC · *old (posted 2026-12-04)*
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · Microsoft (via SimplifyJobs New Grad) · Annapolis Junction, MD · *old (posted 2026-12-04)*
+- [Software Engineer](https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9/application?embed=true) · Cybernetic Labs (via SimplifyJobs New Grad) · SF; NYC · *old (posted 2026-12-04)*
+- [AI Engineer](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) · Johns Hopkins Applied Physics Laboratory (via SimplifyJobs New Grad) · Laurel, MD · *old (posted 2026-12-04)*
+- [Software Developer - EO/IR System Algorithm Development](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) · Leidos (via SimplifyJobs New Grad) · Huntsville, AL · *old (posted 2026-12-04)*
+- [Software Engineer New Grad - BS/MS Degree](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) · Applied Materials (via SimplifyJobs New Grad) · Santa Clara, CA · *old (posted 2026-12-04)*
+- [Software Engineer AV HIL Platform and Services – Early Career](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) · General Motors (via SimplifyJobs New Grad) · Sunnyvale, CA · *old (posted 2026-12-04)*
+- [Software Engineer 1 - CP&I](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392) · Nike (via SimplifyJobs New Grad) · Beaverton, OR · *old (posted 2026-12-04)*
+- [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) · Affirm (via SimplifyJobs New Grad) · Remote in USA · *old (posted 2026-12-04)*
+- [Researcher - AI for Science](https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true) · Abaka AI (via SimplifyJobs New Grad) · Mountain View, CA · *old (posted 2026-12-05)*
+- [Researcher - Coding and Agents](https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true) · Abaka AI (via SimplifyJobs New Grad) · Mountain View, CA · *old (posted 2026-12-05)*
+- [Researcher - Multimodal](https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true) · Abaka AI (via SimplifyJobs New Grad) · Mountain View, CA · *old (posted 2026-12-05)*
+- [Analyst – Market Data](https://ice.jibeapply.com/jobs/13944?icims=1&lang=en-us) · Intercontinental Exchange (via SimplifyJobs New Grad) · Bedford, MA; Atlanta, GA · *old (posted 2026-11-10)*
+- [C/C++ GUI Developer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) · Amentum (via SimplifyJobs New Grad) · Houston, TX · *old (posted 2026-12-05)*
+- [Cloud Software Developer](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) · Hewlett Packard Enterprise (via SimplifyJobs New Grad) · Sunnyvale, CA · *old (posted 2026-12-06)*
+- [Systems Engineer](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084) · GlobalFoundries (via SimplifyJobs New Grad) · Richardson, TX · *old (posted 2026-12-06)*
+- [Software Engineer 0](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false) · WOOD Consulting Services (via SimplifyJobs New Grad) · Fort Meade, MD · *old (posted 2026-12-04)*
+- [Associate Business System Analyst](https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987) · KBP Brands (via SimplifyJobs New Grad) · Leawood, KS · *old (posted 2026-12-03)*
+- [Associate Simulation Software Engineer / Simulation Software Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121) · Northrop Grumman (via SimplifyJobs New Grad) · Dulles, VA · *old (posted 2026-12-07)*
+- [Business and Process Analyst New Grad](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809) · Bank of Montreal (via SimplifyJobs New Grad) · Chicago, IL · *old (posted 2026-12-07)*
+- [Business and Process Analyst New Grad](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810) · Bank of Montreal (via SimplifyJobs New Grad) · Chicago, IL · *old (posted 2026-12-07)*
+- [Software Engineer 1](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763) · Everfox (via SimplifyJobs New Grad) · Richardson, TX · *old (posted 2026-12-07)*
+- [Associate Software Engineer](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) · Western Governors University (via SimplifyJobs New Grad) · Salt Lake City, UT · *old (posted 2026-12-07)*
+- [Research and Development Graduate Programme - R&D - Data Sciences & AI](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958) · AstraZeneca (via SimplifyJobs New Grad) · Cambridge, MA · *old (posted 2026-12-07)*
+- [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true) · Machina Cognita Technologies (via SimplifyJobs New Grad) · Carlsbad, CA · *old (posted 2026-12-07)*
+- [Junior Machine Learning Engineer](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) · Machina Cognita Technologies (via SimplifyJobs New Grad) · Carlsbad, CA · *old (posted 2026-12-07)*
+- [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) · Machina Cognita Technologies (via SimplifyJobs New Grad) · Northern Virginia, VA · *old (posted 2026-12-07)*
+- [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true) · Machina Cognita Technologies (via SimplifyJobs New Grad) · Lafayette, IN · *old (posted 2026-12-07)*
+- [Systems Engineer/Analyst - Air & Missile Defense](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Systems-Engineer-Analyst--Air---Missile-Defense-_R2208-1) · Torch Technologies (via SimplifyJobs New Grad) · Huntsville, AL · *old (posted 2026-11-17)*
+- [Associate Data Engineer](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) · Deluxe (via SimplifyJobs New Grad) · Atlanta, GA · *old (posted 2026-12-07)*
+- [Software Engineer](https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true) · Baba (via SimplifyJobs New Grad) · NYC · *old (posted 2026-12-07)*
+- [Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) · Adobe (via SimplifyJobs New Grad) · Seattle, WA · *old (posted 2026-12-07)*
+- [College Basketball Scout](https://sportsinfosolutions1.applytojob.com/apply/Gsf3kwCVKy/20262027-College-Basketball-Scout-Oklahoma-StateOklahoma) · Sports Info Solutions (via SimplifyJobs New Grad) · Stillwater, OK · *old (posted 2026-11-17)*
+- [Java Software Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797) · Leidos (via SimplifyJobs New Grad) · San Diego, CA · *old (posted 2026-11-12)*
+- [Associate AI Developer - FinOps Platform](https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Pleasanton/FinOps-Engineer--Cost-Analytics---Platform_001579) · BlackLine (via SimplifyJobs New Grad) · Pleasanton, CA · *old (posted 2026-10-05)*
+- [AI Graduate](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor) · CameraMatics (via SimplifyJobs New Grad) · Austin, TX · *old (posted 2026-11-26)*
+- [Front-End Engineer II - AMZ10587263](https://www.amazon.jobs/jobs/10624933/apply) · Amazon (via speedyapply New Grad SWE) · Seattle, WA · *frontend (Front-End)*
+- [Front-End Engineer III - AMZ10587299](https://www.amazon.jobs/jobs/10623401/apply) · Amazon (via speedyapply New Grad SWE) · Boston, MA · *frontend (Front-End)*
+- [Front-End Engineer III - AMZ10563831](https://www.amazon.jobs/jobs/10620449/apply) · Amazon (via speedyapply New Grad SWE) · Arlington, VA · *frontend (Front-End)*
+- [Front-End Engineer III - AMZ10563917](https://www.amazon.jobs/jobs/10620454/apply) · Amazon (via speedyapply New Grad SWE) · Irving, TX · *frontend (Front-End)*
+- [Platform Customer Engineer - SMB - Google Cloud](https://www.google.com/about/careers/applications/jobs/results/75046531895304902) · Google (via speedyapply New Grad SWE) · Atlanta, GA +1 · *not tech (Customer Engineer)*
+- [Front-End Engineer III - AMZ10563979](https://www.amazon.jobs/jobs/10618952/apply) · Amazon (via speedyapply New Grad SWE) · New York City, NY · *frontend (Front-End)*
+- [Front End Engineer II - AWS Solutions](https://www.amazon.jobs/jobs/10612240/apply) · Amazon (via speedyapply New Grad SWE) · Seattle, WA · *frontend (Front End)*
+- [Android Police - News Editor](https://valnettech.applytojob.com/apply/Xs4TlTT7vx/Android-Police-News-Editor) · Valnet (via speedyapply New Grad SWE) · New York City, NY · *not engineering (Editor)*
+- [Classified Cloud Manager](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Classified-Cloud-Manager_JR2026531583) · Boeing (via speedyapply New Grad SWE) · Hazelwood, MO · *senior (Manager)*
+- [Mixed Signal Validation Engineer IOs](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/Mixed-Signal-Validation-Engineer-IOs_JR0289831) · Intel (via speedyapply New Grad SWE) · Folsom, CA +1 · *not software (Validation Engineer)*
+- [RF Front-End Module Design Engineer - RFIC Engineering](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) · SpaceX (via speedyapply New Grad SWE) · Redmond, WA · *frontend (Front-End)*
+- [Front End Developer](https://careers-vtgdefense.icims.com/jobs/9554/job) · VTG (via speedyapply New Grad SWE) · Chantilly, VA · *frontend (Front End)*
+- [Software Dev Engineer II - AMZ27480.2](https://www.amazon.jobs/jobs/10621985/apply) · Amazon (via speedyapply New Grad SWE) · Pittsburgh, PA · *old (posted 2026-12-07)*
+- [Software Dev Engineer II - AMZ27373.2](https://www.amazon.jobs/jobs/10621990/apply) · Amazon (via speedyapply New Grad SWE) · Boston, MA · *old (posted 2026-12-07)*
+- [Software Dev Engineer II - AMZ26548.3](https://www.amazon.jobs/jobs/10621988/apply) · Amazon (via speedyapply New Grad SWE) · Cupertino, CA · *old (posted 2026-12-07)*
+- [Software Dev Engineer II - AMZ28197.2](https://www.amazon.jobs/jobs/10621986/apply) · Amazon (via speedyapply New Grad SWE) · East Palo Alto, CA · *old (posted 2026-12-07)*
+- [Amazon Dedicated Cloud Engineer - Pyxis](https://www.amazon.jobs/jobs/10621291/apply) · Amazon (via speedyapply New Grad SWE) · Arlington, VA · *old (posted 2026-12-05)*
+- [Software Dev Engineer II - AMZ26886.3](https://www.amazon.jobs/jobs/10620098/apply) · Amazon (via speedyapply New Grad SWE) · Austin, TX · *old (posted 2026-12-04)*
+- [Software Dev Engineer II - AMZ10455898](https://www.amazon.jobs/jobs/10620423/apply) · Amazon (via speedyapply New Grad SWE) · Portland, OR · *old (posted 2026-12-04)*
+- [Software Dev Engineer II - AMZ27165.2](https://www.amazon.jobs/jobs/10620097/apply) · Amazon (via speedyapply New Grad SWE) · Arlington, VA · *old (posted 2026-12-04)*
+- [Software Dev Engineer II - AMZ26511.3](https://www.amazon.jobs/jobs/10620933/apply) · Amazon (via speedyapply New Grad SWE) · Santa Clara, CA · *old (posted 2026-12-04)*
+- [Embedded Software Engineer - Camera - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) · Snap (via speedyapply New Grad SWE) · San Diego, CA · *old (posted 2026-12-04)*
+- [Software Dev Engineer II - AMZ26546.3](https://www.amazon.jobs/jobs/10619467/apply) · Amazon (via speedyapply New Grad SWE) · Dallas, TX · *old (posted 2026-12-03)*
+- [Software Dev Engineer II - AMZ27607.2](https://www.amazon.jobs/jobs/10619450/apply) · Amazon (via speedyapply New Grad SWE) · Portland, OR · *old (posted 2026-12-03)*
+- [Software Dev Engineer II - AMZ26881.3](https://www.amazon.jobs/jobs/10619451/apply) · Amazon (via speedyapply New Grad SWE) · San Francisco, CA · *old (posted 2026-12-03)*
+- [Software Dev Engineer II - AMZ27754.2](https://www.amazon.jobs/jobs/10619460/apply) · Amazon (via speedyapply New Grad SWE) · Irving, TX · *old (posted 2026-12-03)*
+- [Software Dev Engineer II - AMZ27610.2](https://www.amazon.jobs/jobs/10619455/apply) · Amazon (via speedyapply New Grad SWE) · Austin, TX · *old (posted 2026-12-03)*
+- [Software Dev Engineer II - AMZ24351.3](https://www.amazon.jobs/jobs/10619457/apply) · Amazon (via speedyapply New Grad SWE) · New York City, NY · *old (posted 2026-12-03)*
+- [Software Engineer II - CTJ - Top Secret](https://apply.careers.microsoft.com/careers/job/1970393557076223) · Microsoft (via speedyapply New Grad SWE) · Reston, VA +1 · *old (posted 2026-11-20)*
+- [Software Engineer](https://www.metacareers.com/jobs/1716715563447639) · Meta (via speedyapply New Grad SWE) · Menlo Park, CA · *old (posted 2026-11-18)*
+- [Software Engineer I - Payments](https://www.amazon.jobs/jobs/10605073/apply) · Amazon (via speedyapply New Grad SWE) · San Francisco, CA · *old (posted 2026-11-14)*
+- [Software Engineer](https://www.metacareers.com/jobs/1109736028124254) · Meta (via speedyapply New Grad SWE) · Bellevue, WA · *old (posted 2026-10-15)*
+- [Software Engineer - Systems](https://www.metacareers.com/jobs/1515325607094247) · Meta (via speedyapply New Grad SWE) · Bellevue, WA · *old (posted 2026-10-10)*
+- [Software Engineer - Machine Learning](https://www.metacareers.com/jobs/1411980221041400) · Meta (via speedyapply New Grad SWE) · Seattle, WA · *old (posted 2026-09-29)*
+- [Cloud Network Engineer](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/MacDill-AFB-FL/Cloud-Network-Engineer_R0254627) · Booz Allen (via speedyapply New Grad SWE) · MacDill AFB, FL +1 · *old (posted 2026-12-07)*
+- [Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609) · Ford Motor Company (via speedyapply New Grad SWE) · Dearborn, MI · *old (posted 2026-12-07)*
+- [Cloud Engineer Graduate](https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-1) · Hewlett Packard Enterprise (via speedyapply New Grad SWE) · Sunnyvale, CA · *old (posted 2026-12-07)*
+- [Associate - Software Engineer](https://ms.wd5.myworkdayjobs.com/en-US/external/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440) · Morgan Stanley (via speedyapply New Grad SWE) · Alpharetta, GA · *old (posted 2026-12-07)*
+- [Associate Embedded / Embedded Software Engineer - Mission and Displays](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1) · Northrop Grumman (via speedyapply New Grad SWE) · Melbourne, FL · *old (posted 2026-12-07)*
+- [Software Engineer - Android](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139259) · PayPal (via speedyapply New Grad SWE) · Austin, TX +1 · *old (posted 2026-12-07)*
+- [Software Engineer - Android](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266) · PayPal (via speedyapply New Grad SWE) · New York City, NY +1 · *old (posted 2026-12-07)*
+- [Software Engineer](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1) · PayPal (via speedyapply New Grad SWE) · New York City, NY +1 · *old (posted 2026-12-07)*
+- [Software Developer](https://schoolsfirstfcu.wd115.myworkdayjobs.com/en-US/careers/job/Tustin-CA/Software-Developer_JR106353-1) · SchoolsFirst FCU (via speedyapply New Grad SWE) · Tustin, CA · *old (posted 2026-12-07)*
+- [Personal Banker St Cloud MN](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Personal-Banker-St-Cloud-MN_R-590361) · Wells Fargo (via speedyapply New Grad SWE) · Saint Cloud, MN · *old (posted 2026-12-07)*
+- [Personal Banker St Cloud MN](https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Personal-Banker-St-Cloud-MN_R-590362-1) · Wells Fargo (via speedyapply New Grad SWE) · Saint Cloud, MN · *old (posted 2026-12-07)*
+- [MKTG309: Wordpress Content Developer](https://volunteers-jerseystem.icims.com/jobs/2692/mktg309%3a-wordpress-content-developer/job) · JerseySTEM (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-06)*
+- [Software Engineer II - TS/SCI](https://lockheedmartin.eightfold.ai/careers/job/996478337196) · Lockheed Martin (via speedyapply New Grad SWE) · Sunnyvale, CA · *old (posted 2026-12-06)*
+- [Software Engineer II - TS/SCI](https://lockheedmartin.eightfold.ai/careers/job/996478337549) · Lockheed Martin (via speedyapply New Grad SWE) · Sunnyvale, CA · *old (posted 2026-12-06)*
+- [Developer Field Marketer](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd) · Cognition (via speedyapply New Grad SWE) · Americas +1 · *old (posted 2026-12-05)*
+- [Career Developer - Opportunity Accelerator](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) · Goodwill Easterseals Miami Valley (via speedyapply New Grad SWE) · Dayton, OH · *old (posted 2026-12-05)*
+- [Cloud Administrator - Bilingual - Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265396-cloud-administrator-bilingual-korean-?oga=true) · SBT Global (via speedyapply New Grad SWE) · Irvine, CA · *old (posted 2026-12-05)*
+- [Backend Engineer](https://www.upwind.io/careers/co/us-remote/11.677/backend-engineer/all) · Upwind (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-12-05)*
+- [How-to Geek - Tech Writer - Windows - PC Hardware - Software & Linux](https://valnettech.applytojob.com/apply/uViOHp91x0/Howto-Geek-Tech-Writer-Windows-PC-Hardware-Software-Linux) · Valnet (via speedyapply New Grad SWE) · Philadelphia, PA · *old (posted 2026-12-05)*
+- [Early Career NASA Spacecraft Flight Software Development Engineer](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) · CACI (via speedyapply New Grad SWE) · Houston, TX · *old (posted 2026-12-04)*
+- [Digital Android Software Engineer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1) · Citi (via speedyapply New Grad SWE) · Irving, TX · *old (posted 2026-12-04)*
+- [Applications Developer - TS/SCI with Polygraph](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565-2) · GDIT (via speedyapply New Grad SWE) · McLean, VA · *old (posted 2026-12-04)*
+- [Software Engineer - Backend & Distributed Systems - REMOTE](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer--Backend---Distributed-Systems--REMOTE-_Req197061) · Home Depot (via speedyapply New Grad SWE) · Remote - Georgia, USA · *old (posted 2026-12-04)*
+- [Software Engineer II - AI/ML](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---AI-ML_Req200671) · Home Depot (via speedyapply New Grad SWE) · Remote - Georgia, USA · *old (posted 2026-12-04)*
+- [Customer Service Representative - Tax Software](https://intelogix.wd108.myworkdayjobs.com/en-US/external/job/El-Paso-TX/Customer-Service-Representative---Tax-Software_JR101871) · InteLogix (via speedyapply New Grad SWE) · El Paso, TX · *old (posted 2026-12-04)*
+- [Entry Level Software Tester](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Entry-Level-Software-Tester_R-00196288) · Leidos (via speedyapply New Grad SWE) · Huntsville, AL · *old (posted 2026-12-04)*
+- [Graduate Program Cloud Computing](https://jobs.smartrecruiters.com/SopraSteria1/744000165039387-graduate-program-cloud-computing?oga=true) · Sopra Steria I2S (via speedyapply New Grad SWE) · Bundesweit, DE · *old (posted 2026-12-04)*
+- [Cloud Architect - m/w/d](https://jobs.smartrecruiters.com/SopraSteria1/744000165036683-cloud-architect-m-w-d-?oga=true) · Sopra Steria I2S (via speedyapply New Grad SWE) · Bundesweit, DE · *old (posted 2026-12-04)*
+- [Software Test Engineer I - Systems Test](https://tandemdiabetes.wd12.myworkdayjobs.com/en-US/tandemdiabetes/job/California---High-Bluff/Software-Test-Engineer-I--Systems-Test-_JR101675-1) · Tandem Diabetes Care (via speedyapply New Grad SWE) · California, USA · *old (posted 2026-12-04)*
+- [Cloud Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460) · Trace3 (via speedyapply New Grad SWE) · Denver, CO · *old (posted 2026-12-04)*
+- [Software Quality Assurance Engineer](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00359233) · ASML (via speedyapply New Grad SWE) · San Jose, CA · *old (posted 2026-12-03)*
+- [Site Reliability Engineer II - Full Time - United States](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Boulder-Colorado-US/Site-Reliability-Engineer-II--Full-Time----United-States_2027109) · Cisco (via speedyapply New Grad SWE) · Boulder, CO +2 · *old (posted 2026-12-03)*
+- [Vocational Specialist - M-F Days - Job Developer - Meaningful Employment - Disability Services](https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Menifee/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000003009) · Easterseals Southern California (via speedyapply New Grad SWE) · Menifee, CA · *old (posted 2026-12-03)*
+- [ECM Software Engineer](https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Kentucky/ECM-Software-Engineer_R-439157) · Humana (via speedyapply New Grad SWE) · Remote - Kentucky, USA · *old (posted 2026-12-03)*
+- [Platform Developer I - Business Applications](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1) · Invenergy (via speedyapply New Grad SWE) · Chicago, IL · *old (posted 2026-12-03)*
+- [Junior Python Developer](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/Junior-Python-Developer_R-00183794-1) · Leidos (via speedyapply New Grad SWE) · Chantilly, VA +1 · *old (posted 2026-12-03)*
+- [Business Applications Developer](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Business-Applications-Developer_R70761) · Motorola Solutions (via speedyapply New Grad SWE) · Schaumburg, IL +1 · *old (posted 2026-12-03)*
+- [Android Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Software-Engineer_R62561) · Motorola Solutions (via speedyapply New Grad SWE) · Plantation, FL · *old (posted 2026-12-03)*
+- [Cybersecurity Firmware Engineer - Junior](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cybersecurity-Firmware-Engineer--Junior_R0254601-1) · Booz Allen (via speedyapply New Grad SWE) · Rome, NY · *old (posted 2026-12-02)*
+- [Software Engineer - Tactical Decision Aids](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Bethesda-MD/Software-Engineer--Tactical-Decision-Aids-_R-00198130) · Leidos (via speedyapply New Grad SWE) · Bethesda, MD · *old (posted 2026-12-02)*
+- [Associate Software Engineer](https://litera.wd12.myworkdayjobs.com/en-US/litera_careers/job/Denver-CO/Associate-Software-Engineer_R-501347) · Litera (via speedyapply New Grad SWE) · Denver, CO · *old (posted 2026-12-02)*
+- [Associate Software Engineer](https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job) · PowerSchool (via speedyapply New Grad SWE) · Plano, TX · *old (posted 2026-12-02)*
+- [Associate Software Engineer I - CDS / Engine System Software - Onsite](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098) · Raytheon (via speedyapply New Grad SWE) · East Hartford, CT · *old (posted 2026-12-02)*
+- [Associate/ Software Engineer - Test Emphasis](https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Test-Engineer_2026-21952) · SEL (via speedyapply New Grad SWE) · Washington, DC +1 · *old (posted 2026-12-02)*
+- [Software Engineer Full Stack / Backend II - Full-Time - United States](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Full-Time----United-States_2023953) · Cisco (via speedyapply New Grad SWE) · San Jose, CA +12 · *old (posted 2026-12-01)*
+- [#Linux Device Driver Software Engineer](https://careers.qualcomm.com/careers/job/446722445757) · Qualcomm (via speedyapply New Grad SWE) · San Diego, CA · *old (posted 2026-11-23)*
+- [Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure - OCI - Nashville - TN](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350824) · Oracle (via speedyapply New Grad SWE) · Nashville, TN · *old (posted 2026-11-20)*
+- [#Engineer - Full-Stack Platform Development](https://careers.qualcomm.com/careers/job/446722333246) · Qualcomm (via speedyapply New Grad SWE) · San Diego, CA · *old (posted 2026-11-20)*
+- [Junior Software Engineer](https://job-boards.greenhouse.io/skyryse/jobs/8384242) · Skyryse (via speedyapply New Grad SWE) · El Segundo, CA · *old (posted 2026-11-13)*
+- [Site Reliability Engineer](https://foxconnassemblyllc.applytojob.com/apply/R2s19hSWdZ/Site-Reliability-Engineer) · Foxconn Industrial Internet - FII (via speedyapply New Grad SWE) · Houston, TX · *old (posted 2026-11-12)*
+- [Junior Backend Engineer - Platform](https://apply.workable.com/bask-health-1/j/1A2C5E6D86/) · Bask (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-11)*
+- [Flight Control Software Engineer I - Onsite](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01870923) · Raytheon (via speedyapply New Grad SWE) · Cedar Rapids, IA · *old (posted 2026-10-27)*
+- [Flight Control Software Engineer I - Onsite](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083) · Raytheon (via speedyapply New Grad SWE) · Cedar Rapids, IA · *old (posted 2026-10-20)*
+- [Calling all Embedded Software Engineers!](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/Calling-all-Embedded-Software-Engineers-_R10253219) · Northrop Grumman (via speedyapply New Grad SWE) · Chandler, AZ · *old (posted 2026-09-29)*
+- [Quant Developer - Quant Associate Programme - 2027](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002) · Marshall Wace (via speedyapply New Grad SWE) · New York City, NY · *old (posted 2026-08-27)*
+- [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007?gh_jid=5215629007) · Anduril (via speedyapply New Grad SWE) · Broomfield, CO +1 · *old (posted 2026-08-19)*
+- [Research Scientist - Advanced Packaging - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) · NVIDIA (via speedyapply New Grad AI) · Santa Clara, CA · *not software (Packaging)*
+- [AI Data Operation Manager - Graduate - TikTok AI Data Service and Operations - 2027 Start](https://lifeattiktok.com/search/7714600765092022581) · TikTok (via speedyapply New Grad AI) · San Jose, CA · *senior (Manager)*
+- [Partner Operations Manager - Graduate - TikTok AI Data Service and Operations - 2027 Start](https://lifeattiktok.com/search/7714592492383684869) · TikTok (via speedyapply New Grad AI) · San Jose, CA · *senior (Manager)*
+- [Content Judgement Operations - Graduate - TikTok AI Data Service and Operations - 2027 Start](https://lifeattiktok.com/search/7714604975856781573) · TikTok (via speedyapply New Grad AI) · San Jose, CA · *not engineering (Content)*
+- [2027 Summer Co op Process and CMC Data Science Waltham MA](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640) · Sanofi (via speedyapply New Grad AI) · Waltham, MA · *internship (Co op)*
+- [Research Scientist 1 - UW Virology Lab - Temporary](https://uw.wd5.myworkdayjobs.com/en-US/uwhires/job/Seattle-WA/Research-Scientist-1--UW-Virology-Lab--One-Year-Appointment-_REQ-0000131297) · University of Washington (via speedyapply New Grad AI) · Seattle, WA · *not tech (Virology)*
+- [2027 Summer Co op Process and CMC Data Science Waltham MA](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636) · Sanofi (via speedyapply New Grad AI) · Waltham, MA · *internship (Co op)*
+- [Field Strategist - Agentic AI - US/CAN Remote](https://jobs.smartrecruiters.com/Sutherland/744000166267452-field-strategist-agentic-ai-us-can-remote?oga=true) · Sutherland (via speedyapply New Grad AI) · Rochester, NY · *not engineering (Strategist)*
+- [Project & Data Analyst - 1822 - GovOps Contracting & Procurement Reform Team - Office of the City Administrator](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296126-project-data-analyst-1822-govops-contracting-procurement-reform-team-office-of-the-city-administrator?oga=true) · City of San Francisco (via speedyapply New Grad AI) · San Francisco, CA · *not engineering (Procurement)*
+- [2027 US Coop Analytical Chemistry AI in NMR Cambridge](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706) · Sanofi (via speedyapply New Grad AI) · Cambridge, MA · *internship (Coop)*
+- [AI Implementation Consultant](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---Remote-CO/AI-Implementation-Consultant_R58571) · Trimble (via speedyapply New Grad AI) · Remote - New Jersey, USA +1 · *not engineering (Consultant)*
+- [General Physician - AI Evaluation](https://apply.workable.com/gramian/j/40EC1B91FE/) · Gramian Consulting Group (via speedyapply New Grad AI) · USA · *not tech (Physician)*
+- [Algo Trading Quant- Credit Trading Analyst](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/New-York/Algo-Trading-Quant--Credit-Trading-Analyst_JR00121590) · BBVA (via speedyapply New Grad AI) · New York City, NY · *not tech (Trading Analyst)*
+- [Internal Audit - New York - Associate - Data Analytics & Reporting - 10122198](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/190571) · Goldman Sachs (via speedyapply New Grad AI) · New York City, NY · *not engineering (Audit)*
+- [Associate Research Partner - Frontier AI](https://job-boards.greenhouse.io/turing/jobs/6279248004) · Turing (via speedyapply New Grad AI) · San Francisco, CA · *not tech (Partner)*
+- [IT Audit & Data Analyst](https://careers-citynational.icims.com/jobs/6175/it-audit-%26-data-analyst/job) · City National Bank of Florida (via speedyapply New Grad AI) · Coral Gables, FL · *not engineering (Audit)*
+- [Legal Data Associate - NYC](https://jobs.ashbyhq.com/legora/0573a49e-e33c-44d4-9d53-d73f2eaed8d3) · Legora AB (via speedyapply New Grad AI) · New York City, NY · *not engineering (Legal)*
+- [Release of Information Coordinator - Business Data Analyst 1](https://externalcareers-ohsu.icims.com/jobs/42326/release-of-information-coordinator-%28business-data-analyst-1%29/job) · Oregon Health & Science University (via speedyapply New Grad AI) · Portland, OR · *not engineering (Coordinator)*
+- [Data Engineer II - AMZ26680.3](https://www.amazon.jobs/jobs/10621984/apply) · Amazon (via speedyapply New Grad AI) · Dallas, TX · *old (posted 2026-12-07)*
+- [Applied Scientist III - AMZ9898360](https://www.amazon.jobs/jobs/10620894/apply) · Amazon (via speedyapply New Grad AI) · Seattle, WA · *old (posted 2026-12-04)*
+- [Data and Applied Scientist](https://apply.careers.microsoft.com/careers/job/1970393557114664) · Microsoft (via speedyapply New Grad AI) · Redmond, WA · *old (posted 2026-12-04)*
+- [Applied Scientist II - AMZ1513176](https://www.amazon.jobs/jobs/10618909/apply) · Amazon (via speedyapply New Grad AI) · Seattle, WA · *old (posted 2026-12-02)*
+- [Data Engineer II - AMZ27252.1](https://www.amazon.jobs/jobs/10617664/apply) · Amazon (via speedyapply New Grad AI) · North Reading, MA · *old (posted 2026-12-01)*
+- [Azure/AI Technology Consultant-CTJ-Poly](https://apply.careers.microsoft.com/careers/job/1970393557109140) · Microsoft (via speedyapply New Grad AI) · Annapolis Junction, MD · *old (posted 2026-12-01)*
+- [Data Engineer - Product Analytics](https://www.metacareers.com/jobs/1593841782238738) · Meta (via speedyapply New Grad AI) · Menlo Park, CA · *old (posted 2026-10-03)*
+- [Azure/AI Technology Consultant-CTJ-Poly](https://apply.careers.microsoft.com/careers/job/1970393557008805) · Microsoft (via speedyapply New Grad AI) · Reston, VA · *old (posted 2026-09-27)*
+- [Research and Development - R&D Graduate programme - Data Sciences & AI - US - Gaithersburg - MD](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959) · AstraZeneca (via speedyapply New Grad AI) · Gaithersburg, MD · *old (posted 2026-12-07)*
+- [Product Data Engineering - Data Steward - Associate - Salt Lake City - UT](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/190461) · Goldman Sachs (via speedyapply New Grad AI) · Salt Lake City, UT · *old (posted 2026-12-07)*
+- [Data Scientist](https://clearoneadvantage.breezy.hr/p/abff38990f25-data-scientist) · ClearOne Advantage (via speedyapply New Grad AI) · Phoenix, AZ · *old (posted 2026-12-05)*
+- [Data Scientist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a670083c-06c1-4384-81c6-516aa161864a&jobId=600667) · KLAS Research (via speedyapply New Grad AI) · Pleasant Grove, UT · *old (posted 2026-12-05)*
+- [Data engineer](https://jobs.smartrecruiters.com/ProximateTechnologiesInc1/744000165263465-data-engineer?oga=true) · Proximate Technologies (via speedyapply New Grad AI) · Houston, TX · *old (posted 2026-12-05)*
+- [Research Scientist - Computational Protein Design](https://elanco.wd5.myworkdayjobs.com/en-US/external_career/job/Indianapolis-IN/Research-Scientist---Computational-Protein-Design_R0028227-1) · Elanco (via speedyapply New Grad AI) · Indianapolis, IN · *old (posted 2026-12-04)*
+- [Data Engineer - Hybrid - Frisco - TX or Phoenix - AZ](https://apply.workable.com/v4c/j/464A835139/) · V4C.ai (via speedyapply New Grad AI) · Frisco, TX +1 · *old (posted 2026-12-04)*
+- [Reporting/Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704869) · Inadev (via speedyapply New Grad AI) · Reston, VA · *old (posted 2026-12-03)*
+- [Associate Administrator - AI Platforms](https://careers-kehe.icims.com/jobs/36477/associate-administrator%2c-ai-platforms/job) · KeHE (via speedyapply New Grad AI) · Naperville, IL · *old (posted 2026-12-03)*
+- [Associate Data Engineer II](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-II_R-51973) · BlueCross BlueShield of Tennessee (via speedyapply New Grad AI) · Remote - Chattanooga, TN · *old (posted 2026-12-02)*
+- [Data Scientist - Fraud Analytics](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) · DataVisor (via speedyapply New Grad AI) · Mountain View, CA · *old (posted 2026-12-02)*
+- [Machine Intelligence and Autonomy Engineer - Entry Level](https://jobs.jobvite.com/src-inc/job/oXK7Afw8) · Syracuse Research Corporation (via speedyapply New Grad AI) · Syracuse, NY · *old (posted 2026-11-19)*
+- [Data Engineer Asc - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477503118) · Lockheed Martin (via speedyapply New Grad AI) · Fort Worth, TX · *old (posted 2026-10-23)*
+- [Associate Business Data Analyst](https://jobs.dayforcehcm.com/en-US/hcmportal/candidateportal/jobs/3088) · Security Benefit (via speedyapply New Grad AI) · Topeka, KS · *old (posted 2026-10-07)*
+- [Data Analyst Asc - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477132506) · Lockheed Martin (via speedyapply New Grad AI) · Fort Worth, TX · *old (posted 2026-09-30)*
+- [RTL Power Optimization Engineer – New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/RTL-Power-Optimization-Engineer---New-College-Grad-2026_JR2021841) · NVIDIA · US, CA, Santa Clara · *not software (RTL)*
+- [Senior Member of Technical Staff - AI Research (SMTS)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Senior-Member-of-Technical-Staff---AI-Research--SMTS-_JR371465) · Salesforce · California - Palo Alto · *senior (Senior)*
+- [Lead Product Designer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Lead-Product-Designer_JR368719-1) · Salesforce · 2 Locations · *senior (Lead)*
+- [Portfolio Delivery Leader - Technology, Media and Telco (TMT)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Portfolio-Delivery-Leader---Technology--Media-and-Telco--TMT-_JR370559) · Salesforce · 6 Locations · *senior (Leader)*
+- [Lead UX Engineer, Design Systems](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Lead-UX-Engineer--Design-Systems_JR370537-1) · Salesforce · 4 Locations · *senior (Lead)*
+- [SVP Experience Operations & AI Transformation](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1) · Salesforce · 4 Locations · *not engineering (Operations)*
+- [Product Security Lead](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Product-Security-Lead_JR366752-1) · Salesforce · Virginia - Washington DC Metro - Remote · *senior (Lead)*
+- [Program Manager, Research & Insights](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Program-Manager--Research---Insights_JR371287) · Salesforce · Indiana - Indianapolis · *senior (Manager)*
+- [Principal Design Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Design-Engineer--Experience-Strategy---Studio_JR368682) · Salesforce · California - San Francisco · *senior (Principal)*
+- [Principal Product Designer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Product-Designer--Experience-Strategy---Studio_JR368684) · Salesforce · California - San Francisco · *senior (Principal)*
+- [Product Marketing Manager, Agent Exchange](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Product-Marketing-Manager--Agent-Exchange_JR369358) · Salesforce · 3 Locations · *senior (Manager)*
+- [Director, GTM Product Marketing](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Director--GTM-Product-Marketing_JR370118) · Salesforce · Washington - Seattle · *senior (Director)*
+- [Director, Product Marketing](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Director--Product-Marketing_JR370115) · Salesforce · California - San Francisco · *senior (Director)*
+- [Senior Forward Deployed Engineer, Fin - Digital Enterprise Technology](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Senior-Forward-Deployed-Engineer--Fin---Digital-Enterprise-Technology_JR369926) · Salesforce · 2 Locations · *senior (Senior)*
+- [Customer Success Manager (Own from Salesforce)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Customer-Success-Manager--Own-from-Salesforce-_JR369941) · Salesforce · 5 Locations · *senior (Manager)*
+- [Senior Software Engineer - Management Plane Engineering](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964) · Salesforce · 2 Locations · *senior (Senior)*
+- [Senior Manager, GTM Product Marketing](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Senior-Manager--GTM-Product-Marketing_JR369997) · Salesforce · Illinois - Chicago · *senior (Senior)*
+- [Senior Director, Product Finance](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/San-Francisco---remote-first-in-US/Senior-Director--Product-Finance_JR101166) · Circle (USDC) · 51 Locations · *senior (Senior)*
+- [Principal, Credit Underwriting](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/New-York-City---remote-first-in-US/Principal--Credit-Underwriting_JR101237) · Circle (USDC) · New York City - remote first in US · *senior (Principal)*
+- [Senior Manager, Partner Management, Liquidity Partnerships](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/New-York-City---remote-first-in-US/Senior-Manager--Partner-Management--Liquidity-Partnerships_JR101242) · Circle (USDC) · New York City - remote first in US · *senior (Senior)*
+- [Lead Blockchain Security Engineer, Product Security](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/London---remote-first-in-UK/Lead-Blockchain-Security-Engineer--Product-Security_JR101230) · Circle (USDC) · 3 Locations · *senior (Lead)*
+- [Director, Web and Digital Experiences](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/San-Francisco---remote-first-in-US/Director--Web-and-Digital-Experiences_JR101236) · Circle (USDC) · 25 Locations · *senior (Director)*
+- [Senior Manager, Know Your Customer](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/San-Francisco---remote-first-in-US/Manager--Know-Your-Customer_JR100895-1) · Circle (USDC) · 25 Locations · *senior (Senior)*
+- [Senior Counsel, Regulatory Strategy, EMEA](https://circle.wd1.myworkdayjobs.com/en-US/Circle/job/Dublin---remote-first-in-Ireland/Senior-Counsel--Regulatory-Strategy--EMEA_JR101239) · Circle (USDC) · 2 Locations · *senior (Senior)*
+- [Research PhD Intern - AI Systems](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) · Intel · US, Oregon, Hillsboro · *internship (Intern)*
