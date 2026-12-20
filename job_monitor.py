@@ -1105,7 +1105,8 @@ RIPPLING_DETAIL_TIMEOUT = 10
 
 
 def fetch_rippling_jobs(url: str, get_json=None) -> list[dict] | None:
-    """https://ats.rippling.com/api/v2/board/<board>/jobs?... : a Rippling board, whole (boards/rippling.py).
+    """https://ats.rippling.com/api/v2/board/<board>/jobs?... : a Rippling board, whole, read at
+    api.rippling.com (boards/rippling.py: read_url).
     The list gives no dates: at a board's first check (_RIPPLING_DATING), each posting the email would
     keep gets its own date from its page, so the catch-up can email the recent ones. A page that isn't
     found (the job closed since) leaves that job undated. If a page answers with an error or without a
@@ -1114,7 +1115,7 @@ def fetch_rippling_jobs(url: str, get_json=None) -> list[dict] | None:
     if Rippling doesn't answer, throttles, or errs on two boards, no more dates are asked this run."""
     get_json = get_json or (lambda u, params=None, timeout=60: _get_json(u, params, timeout))
     board = rippling.board_of(url)
-    data = get_json(url) if board else None
+    data = get_json(rippling.read_url(board)) if board else None
     if not isinstance(data, dict):
         return None
     jobs, pages = rippling.jobs_from(data)
@@ -1122,7 +1123,7 @@ def fetch_rippling_jobs(url: str, get_json=None) -> list[dict] | None:
         log.warning(f"  [rippling] {board}: {pages} pages of jobs, more than the {rippling.MAX_PAGES} read; not read")
         return None  # (not the whole board: a job missing from a part read would be forgotten, then emailed again)
     for page in range(1, pages):
-        more = get_json(rippling.api_url(board, page))
+        more = get_json(rippling.read_url(board, page))
         if not isinstance(more, dict):
             return None  # (not the whole board: a job missing from a part read would be forgotten, then emailed again)
         jobs += rippling.jobs_from(more)[0]
@@ -3629,6 +3630,9 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         log.exception("  Could not load what's known about the iCIMS (Jibe) sites")
     loaded_board_meta = copy.deepcopy(board_meta)
     board_targets, boards_now, fetched = [], False, {}
+    # (a full check counts from when it starts, not from the run's end once Workday is read: at the
+    # run's end, the next run, 30 minutes on, would find the hour not up, and the check would come every 90)
+    boards_started = datetime.now().isoformat(timespec="seconds")
     boards_on = bool(board_entries) and board_entries[0].get("enabled", True) is not False
     if board_entries:
         if len(board_entries) > 1:
@@ -3849,7 +3853,7 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
             found[_url_key(board[1])].append(code)
     workable.remember_codes(board_meta["known"], found)
     if fetched or boards_now:
-        _finish_board_check(board_meta, fetched, board_urls, full=boards_now)
+        _finish_board_check(board_meta, fetched, board_urls, full=boards_now, started=boards_started)
     if board_entries:
         page = format_boards_page(board_meta, board_targets)
         if not boards_page_path().exists() or boards_page_path().read_text(encoding="utf-8") != page:
@@ -4156,8 +4160,8 @@ def _board_meta(state: dict) -> dict:
             "workday": part("workday"), "greenhouse_sites": part("greenhouse_sites"), "list_read": part("list_read")}
 
 
-def _finish_board_check(meta: dict, fetched: dict, board_urls: set, full: bool):
-    """Note this check of the company job boards in meta (full: all were due), and log it."""
+def _finish_board_check(meta: dict, fetched: dict, board_urls: set, full: bool, started: str | None = None):
+    """Note this check of the company job boards in meta (full: all were due, from `started`), and log it."""
     now = datetime.now().isoformat(timespec="seconds")
     for url, (status, _, _) in fetched.items():
         if status == "missing":
@@ -4165,7 +4169,7 @@ def _finish_board_check(meta: dict, fetched: dict, board_urls: set, full: bool):
         elif status in ("ok", "unchanged"):
             meta["missing"].pop(url, None)
     if full:
-        meta["checked_at"] = now
+        meta["checked_at"] = started or now
     meta["etags"] = {u: e for u, e in meta["etags"].items() if u in board_urls}
     meta["missing"] = {u: t for u, t in meta["missing"].items() if u in board_urls}
     counts = Counter(status for status, _, _ in fetched.values())

@@ -2251,6 +2251,27 @@ class OracleBoardTests(MonitorTestCase):
                       jm.boards_page_path().read_text())
         self.assertIn("1 Oracle.", jm.boards_page_path().read_text())
 
+    def test_a_full_check_of_the_boards_counts_from_when_it_starts(self):
+        # (not from the run's end, once Workday has had the rest of it: the next run, 30 minutes after this one
+        # started, must find the hour up, or the boards would be checked every 90 minutes, not every hour)
+        today = datetime.now(timezone.utc).date().isoformat()
+        row = simplify_row("American Express", "Software Engineer I", url=oracle_link(1001))
+        self.pages[AMEX_ORACLE_API] = oracle_api((1001, "Software Engineer I", today, "US"))
+        self.run_lists(row)
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        meta["checked_at"] = (datetime.now() - timedelta(hours=2)).isoformat(timespec="seconds")
+        jm.save_state({}, boards=meta)
+        finish, before = jm._finish_board_check, []
+
+        def late_finish(*args, **kwargs):
+            before.append(datetime.now().isoformat(timespec="seconds"))
+            time.sleep(1.1)  # (Workday read until the run's end)
+            return finish(*args, **kwargs)
+        self.patch(jm, "_finish_board_check", late_finish)
+        self.run_lists(row)
+        self.assertLessEqual(self.saved_state()[jm.BOARDS_KEY]["checked_at"], before[0])
+        self.assertTrue(jm.boards_due({"every_hours": 1}, {"checked_at": (datetime.now() - timedelta(minutes=55)).isoformat()}))
+
     def test_the_site_your_entry_reads_is_not_read_again(self):
         mine = "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true" \
                "&finder=findReqs;siteNumber=CX_1001,limit=100,locationId=300000000289738,sortBy=POSTING_DATES_DESC"
@@ -2711,23 +2732,27 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_a_rippling_board_is_read_whole_and_its_new_roles_emailed(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         self.assertEqual(self.run_lists(row), {})
         # Rippling gives no dates: its first check records what it lists, and emails nothing.
         self.assertEqual(self.run_lists(row), {})
         self.assertEqual(len(self.saved_state()[api]), 2)
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (3, "ML Engineer", "US"), (4, "Software Engineer II", "GB"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (3, "ML Engineer", "US"), (4, "Software Engineer II", "GB"))
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["ML Engineer"]})
         board = jm.plan_boards({"platforms": ["rippling"]}, [], {}, self.saved_state()[jm.BOARDS_KEY], False)[0]
         self.assertEqual(board["_forget_gone_days"], jm.FORGET_GONE_DAYS)  # (read whole: a job missing from it has closed)
         self.assertIn("| Acme Robotics | [Rippling](https://ats.rippling.com/acme/jobs) |", jm.boards_page_path().read_text())
+        # (read at api.rippling.com: ats.rippling.com answers every request with a bot check)
+        self.assertFalse([u for u, _ in self.requests_made if u.startswith("https://ats.rippling.com/")])
 
     def test_a_new_rippling_boards_recent_roles_are_emailed_with_dates_from_their_pages(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         detail = lambda n: f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (6, "Software Engineer II", "GB"),
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (6, "Software Engineer II", "GB"),
                                        (7, "Senior Staff Software Engineer", "US"), (2, "Backend Software Engineer", "US"),
                                        (3, "ML Engineer", "US"), (4, "Office Manager", "US"))
         recent = json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
@@ -2739,7 +2764,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertEqual(self.run_lists(row), {})
         # Only the jobs the email would keep are dated (not one abroad, a senior one or the office manager); dating
         # stops when Rippling doesn't answer, and the board isn't caught up: dated again next run.
-        dated = lambda: [u for u, _ in self.requests_made if "/platform/api/" in u]
+        dated = lambda: [u for u, _ in self.requests_made if "/platform/api/ats/v1/" in u]
         self.assertEqual(dated(), [detail(1), detail(2)])
         known = lambda: self.saved_state()[jm.BOARDS_KEY]["known"][jm._registry_key(api)]
         self.assertNotIn("caught_up", known())
@@ -2750,15 +2775,16 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertIn("caught_up", known())
         # (from then on a job not seen before is new, without dates)
         self.requests_made.clear()
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (5, "Data Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (5, "Data Engineer", "US"))
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["Data Engineer"]})
         self.assertFalse(dated())
 
     def test_a_rippling_job_whose_page_has_no_date_is_left_undated(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         detail = lambda n: f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (3, "ML Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (3, "ML Engineer", "US"))
         self.pages[detail(1)] = FakeResponse("", 404)  # (closed since the list was read)
         self.pages[detail(2)] = FakeResponse("", 404)
         self.pages[detail(3)] = json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
@@ -2769,8 +2795,9 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
     def test_a_rippling_board_whose_dates_cant_be_had_is_caught_up_after_a_few_tries(self):
         # (its pages answer without a date: Rippling may have changed them; tried again RIPPLING_DATING_TRIES times)
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         for n in (1, 2):
             self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"] = json.dumps({"name": "x"})
         known = lambda: self.saved_state()[jm.BOARDS_KEY]["known"][jm._registry_key(api)]
@@ -2783,7 +2810,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_one_rippling_boards_errors_dont_stop_the_others_dates(self):
         boards = [jm.rippling.api_url(b) for b in ("acme", "beta", "zeta")]
-        answers = {u: json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2])) for u in boards}
+        answers = {jm.rippling.read_url(u.split("/")[-2]): json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2]))
+                   for u in boards}
         asked = []
         failing = {"acme"}
 
@@ -2812,7 +2840,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         for url in boards:
             jm.fetch_rippling_jobs(url, get_json=get)
         self.assertEqual((jm._RIPPLING_UNDATED, jm._RIPPLING_DATING_OFF[0]), (set(boards), True))
-        self.assertNotIn("/board/zeta/jobs/", " ".join(u for u in asked if "/platform/api/" in u))
+        self.assertNotIn("/board/zeta/jobs/", " ".join(u for u in asked if "/platform/api/ats/v1/" in u))
 
     def test_your_entry_on_a_jibe_site_counts_only_recent_postings_as_new(self):
         # Only the newest are read: after a passing server error the site is read in its own order, older postings too.
@@ -2834,7 +2862,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_rippling_dating_stops_for_the_run_when_rippling_doesnt_answer(self):
         boards = [jm.rippling.api_url(b) for b in ("acme", "zeta")]
-        answers = {u: json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2])) for u in boards}
+        answers = {jm.rippling.read_url(u.split("/")[-2]): json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2]))
+                   for u in boards}
         asked = []
 
         def get(url, params=None, timeout=None):
@@ -2847,7 +2876,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         jm._RIPPLING_DATING_SPENT[0], jm._RIPPLING_DATING_OFF[0] = 0.0, False
         for url in boards:
             jm.fetch_rippling_jobs(url, get_json=get)
-        self.assertEqual([u for u in asked if "/platform/api/" in u], [jm.rippling.detail_url("acme", "x/" + RIPPLING_UUID.format(1))])
+        self.assertEqual([u for u in asked if "/platform/api/ats/v1/" in u], [jm.rippling.detail_url("acme", "x/" + RIPPLING_UUID.format(1))])
         self.assertEqual(jm._RIPPLING_UNDATED, set(boards))
         self.assertTrue(jm._RIPPLING_DATING_OFF[0])
 
@@ -2861,7 +2890,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
         def get(u, params=None, timeout=None):
             get.last_status = 200
-            if "/platform/api/" in u:
+            if "/platform/api/ats/v1/" in u:
                 asked.append(u)
                 clock[0] += 3  # (each date takes 3 s)
                 return {"createdOn": "2026-11-20T00:00:00Z"}
@@ -2882,8 +2911,9 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_rippling_dates_have_a_time_limit_per_run(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(2)}"] = \
             json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
         self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(1)}"] = \
@@ -2892,21 +2922,21 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.patch(jm, "RIPPLING_DATING_SECONDS", 0)
         self.requests_made.clear()
         self.assertEqual(self.run_lists(row), {})  # (no time for dates this run: none asked, not caught up)
-        self.assertFalse([u for u, _ in self.requests_made if "/platform/api/" in u])
+        self.assertFalse([u for u, _ in self.requests_made if "/platform/api/ats/v1/" in u])
         self.patch(jm, "RIPPLING_DATING_SECONDS", 120)
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["Backend Software Engineer"]})
 
     def test_a_rippling_board_with_a_page_missing_is_not_read(self):
-        api = jm.rippling.api_url("acme")
-        answers = {api: json.loads(rippling_api((1, "Software Engineer", "US"), pages=3)),
-                   jm.rippling.api_url("acme", 1): json.loads(rippling_api((2, "ML Engineer", "US"), pages=3)),
-                   jm.rippling.api_url("acme", 2): json.loads(rippling_api((3, "Data Engineer", "US"), pages=3))}
+        api, read = jm.rippling.api_url("acme"), jm.rippling.read_url
+        answers = {read("acme"): json.loads(rippling_api((1, "Software Engineer", "US"), pages=3)),
+                   read("acme", 1): json.loads(rippling_api((2, "ML Engineer", "US"), pages=3)),
+                   read("acme", 2): json.loads(rippling_api((3, "Data Engineer", "US"), pages=3))}
         self.assertEqual([j["title"] for j in jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: answers.get(u))],
                          ["Software Engineer", "ML Engineer", "Data Engineer"])
-        del answers[jm.rippling.api_url("acme", 2)]
+        del answers[read("acme", 2)]
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: answers.get(u)))
         # More pages than are read: not read whole, so not read.
-        huge = {api: json.loads(rippling_api((1, "Software Engineer", "US"), pages=jm.rippling.MAX_PAGES + 1))}
+        huge = {read("acme"): json.loads(rippling_api((1, "Software Engineer", "US"), pages=jm.rippling.MAX_PAGES + 1))}
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: huge.get(u, {"items": []})))
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: None))
 

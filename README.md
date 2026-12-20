@@ -237,7 +237,9 @@ Three more platforms are read the same way (Nov 2026):
   sends visitors to a Jibe site (Bank OZK, VTG) has that site added instead; one that sends
   them elsewhere (Atlassian's, to atlassian.com) is only noted.
 - **Rippling** (`ats.rippling.com/<board>/jobs`: about 180 boards in the lists, like Boom
-  Supersonic and Foundation Robotics), read whole each hour; `boards/rippling.py`. Rippling's
+  Supersonic and Foundation Robotics), read whole each hour; `boards/rippling.py`. A board is read
+  through the same API on api.rippling.com: ats.rippling.com, the boards' own address, has answered
+  every request with a Cloudflare bot check since December 2026. Rippling's
   list gives no posting dates, so at a board's first check the jobs the email would keep (a few
   per board) get their date from their own page, and the ones from the last 3 days are emailed;
   if a job's page errs or has no date, or a run's 2 minutes of date requests are used up, the
@@ -486,7 +488,7 @@ When a target's `url` is one of these public job-board APIs, the monitor reads i
 | Lever | `https://api.lever.co/v0/postings/<company>` | `location=`, `department=`, `team=`, `commitment=` |
 | Oracle HCM | `https://<host>.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?...finder=findReqs;siteNumber=...` | the finder's own parameters |
 | iCIMS (Jibe sites) | `https://<site>/api/jobs?page=1&limit=100&sortBy=posted_date&descending=true&internal=false` | the API's own parameters |
-| Rippling | `https://ats.rippling.com/api/v2/board/<board>/jobs?page=0&pageSize=1000&groupJobsByLocation=true` | |
+| Rippling | `https://ats.rippling.com/api/v2/board/<board>/jobs?page=0&pageSize=1000&groupJobsByLocation=true` (read at api.rippling.com) | |
 | Gem | `https://api.gem.com/job_board/v0/<board>/job_posts/` | |
 | TalentBrew (e.g. jobs.intuit.com) | `https://<site>/search-jobs/results?...&SearchResultsModuleName=Search+Results&SortCriteria=1&SortDirection=1&RecordsPerPage=50` | the search page's own filters (`FacetFilters[0].ID=...`) |
 

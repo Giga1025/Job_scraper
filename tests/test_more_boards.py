@@ -276,6 +276,8 @@ class RipplingTests(unittest.TestCase):
                      f"https://ats.rippling.com/en-GB/Acme-Careers/jobs/{uuid}/apply", "https://ats.rippling.com/embed/Acme-Careers/jobs",
                      f"https://ATS.rippling.com/fr/Acme-Careers/jobs/{uuid}?src=x", api):
             self.assertEqual(rippling.board_of(link), "Acme-Careers", link)  # (case kept: the API needs it)
+        self.assertEqual(rippling.read_url("Acme-Careers", 2), "https://api.rippling.com/platform/api/ats/v2/board/Acme-Careers/jobs"
+                                                               "?page=2&pageSize=1000&groupJobsByLocation=true")
         for other in ("https://ats.rippling.com/", "https://ats.rippling.com/Acme/about", "https://ats.rippling.com/api/jobs",
                       f"https://example.com/Acme/jobs/{uuid}", "https://ats.rippling.com/Acme/jobs/123", None, "::"):
             self.assertIsNone(rippling.board_of(other), other)
