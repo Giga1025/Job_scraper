@@ -1877,8 +1877,12 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
             first = False
             results[board["url"]] = one(board, asked=True)
 
-    with ThreadPoolExecutor(max_workers=BOARD_WORKERS + sum(w for w, _ in paced.values())) as pool:
-        readers = [pool.submit(paced_reader, platform, queue, delay)
+    # (two pools: the paced readers' threads, idle once their platform is done or taken as down, aren't lent to the
+    # rest, which stay at BOARD_WORKERS at a time; with iCIMS down in Dec 2026, 16 idle threads more on Greenhouse
+    # left 193 of its boards unread)
+    with ThreadPoolExecutor(max_workers=max(1, sum(w for w, _ in paced.values()))) as paced_pool, \
+            ThreadPoolExecutor(max_workers=BOARD_WORKERS) as pool:
+        readers = [paced_pool.submit(paced_reader, platform, queue, delay)
                    for platform, (workers, delay) in paced.items()
                    for queue in [[b for b in boards if _board_platform(b["url"]) == platform]]
                    for _ in range(workers)]

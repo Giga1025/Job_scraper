@@ -2781,6 +2781,27 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertEqual({r[0] for r in jm.fetch_boards(sites, {}).values()}, {"missing"})
         self.assertEqual(len(asked), 25)
 
+    def test_boards_are_read_at_most_board_workers_at_a_time_whatever_the_paced_readers_do(self):
+        # (the paced readers' threads, idle once iCIMS was taken as down, were lent to the rest: 24 boards at a time on
+        # Greenhouse instead of 8, and 193 of its boards went unread)
+        self.patch(jm, "BOARD_WORKERS", 2)
+        self.patch(jm, "ICIMS_WORKERS", 4)
+        boards = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(12)]
+        busy, most, lock = [0], [0], jm.threading.Lock()
+
+        def get(url, params=None, headers=None, timeout=None):
+            with lock:
+                busy[0] += 1
+                most[0] = max(most[0], busy[0])
+            jm.time.sleep(0.05)
+            with lock:
+                busy[0] -= 1
+            return FakeResponse(gh_board((1, "Software Engineer")))
+        self.patch(jm.requests, "get", get)
+        results = jm.fetch_boards(boards, {})
+        self.assertEqual({r[0] for r in results.values()}, {"ok"})
+        self.assertEqual(most[0], 2)
+
     def test_a_rippling_board_is_read_whole_and_its_new_roles_emailed(self):
         api = jm.rippling.api_url("acme")
         read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
