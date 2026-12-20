@@ -192,7 +192,8 @@ their posting date for a company's first check; `boards/oracle.py`. Goldman Sach
 own career sites (your entries) show their Oracle sites' postings under the same numbers, so a job
 on both is emailed once; any other company's Oracle site isn't read while one of your entries has
 its name (the two would email each job twice), unless its own site is mapped the same way
-(`FRONT_ENDS` in `boards/oracle.py`).
+(`FRONT_ENDS` in `boards/oracle.py`). A company's Oracle site on its own domain is read the same
+way once its host is in `OWN_HOSTS` (Dell's, `enterpriseplatform.dell.com`, since it left Workday).
 
 Three more platforms are read the same way (Nov 2026):
 
@@ -344,6 +345,23 @@ date), so a company's thousands of older postings don't flood your inbox but a r
 yesterday isn't missed. Boards first checked before `catch_up_days` existed are caught up the
 same way once. Each board is asked "anything changed since this version?" (its ETag), so an
 unchanged one answers with no data. A board that no longer exists is tried again a day later.
+The hour counts from when a check starts (it used to count from the run's end, so checks came
+every 90 minutes). A platform whose first 10 boards read in a check get no answer (no
+response, a server error, a page that isn't the API's, a refusal) while none of its boards
+answered is taken as down for that check: its other boards wait for the next one, so an outage
+doesn't eat the run. One of its boards is still asked every 30 seconds, and if it answers, the
+rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
+check took 16 minutes, and Workday got no time. A board that answers "not found" doesn't count
+toward the 10: it's gone, but the platform is up.
+
+An **Ashby** board whose public posting API is off ("not found") while its page,
+`jobs.ashbyhq.com/<board>`, still lists jobs (Whatnot, EvenUp, Chainlink Labs and Cherry in
+December 2026) is read through the API its page uses (`boards/ashby.py`). That API gives no
+posting dates or countries, so such a board's first check only records what it lists, the US
+filter goes by its place names, and its links are the ones the posting API would give.
+**Lever**'s API tells a company's name apart by case since December 2026 (`Nomagic`, not
+`nomagic`). A board is read in the case its links use, and one that answered "not found" in
+lower case is read in its links' case once a list links it again.
 
 Only titles containing one of `tech_titles` (software, ML, AI, infrastructure, inference,
 forward deployed, member of technical staff, research engineer/scientist, new grad, ...) are
@@ -472,7 +490,8 @@ link (an edited title or location).
 The log and `boards.md` say how many sites each run read, couldn't read, and left for the next
 run (and `boards.md`, how many runs a round of all sites takes at that pace). `boards.md` also
 marks each site not read yet ("waiting for its turn", or "couldn't be read at its last try" when
-it was tried) and each read before that couldn't be read at its last tries.
+it was tried) and each read before that couldn't be read at its last tries, with the reason the
+last try gave (a bot check, the page not loading in time, a server error...).
 Runs now take about 25-30 minutes: Workday uses what's left of each half hour (the workflow's
 safety limit is 40 minutes).
 
@@ -484,7 +503,7 @@ When a target's `url` is one of these public job-board APIs, the monitor reads i
 | Service | URL form | Optional filters in the URL |
 |---|---|---|
 | Greenhouse | `https://boards-api.greenhouse.io/v1/boards/<board>/jobs` | `departments[]=<id or name>`, `offices[]=` |
-| Ashby | `https://api.ashbyhq.com/posting-api/job-board/<board>` | `department=<name>`, `team=<name>` |
+| Ashby | `https://api.ashbyhq.com/posting-api/job-board/<board>` (its page's API when the posting API is off) | `department=<name>`, `team=<name>` |
 | Lever | `https://api.lever.co/v0/postings/<company>` | `location=`, `department=`, `team=`, `commitment=` |
 | Oracle HCM | `https://<host>.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?...finder=findReqs;siteNumber=...` | the finder's own parameters |
 | iCIMS (Jibe sites) | `https://<site>/api/jobs?page=1&limit=100&sortBy=posted_date&descending=true&internal=false` | the API's own parameters |

@@ -2730,6 +2730,57 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
             self.assertEqual(jm.fetch_boards([{"url": ACME_JIBE_API, "name": "Acme"}], {})[ACME_JIBE_API][0], outcome, code)
             self.assertEqual(len(sent), asked, code)  # (a server error: the sort may be refused, so its own order is tried too)
 
+    def test_a_platform_that_doesnt_answer_is_left_for_the_next_check(self):
+        # (iCIMS from Dec 17, 2026: every Jibe site timing out or showing a maintenance page; each board waiting out
+        # its timeout made the check take 16 minutes, and Workday got none of the run)
+        for workers in ("BOARD_WORKERS", "LEVER_WORKERS", "SMARTRECRUITERS_WORKERS", "ICIMS_WORKERS"):
+            self.patch(jm, workers, 1 if workers == "BOARD_WORKERS" else 0)  # (one at a time: the order is the boards')
+        sites = [{"url": jm.jibe.api_url(f"careers.site{n}.com"), "name": f"Site {n}"} for n in range(25)]
+        greenhouse = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(3)]
+        asked, answering = [], set()
+
+        def get(url, params=None, headers=None, timeout=None):
+            asked.append(url)
+            host = jm.urlparse(url).netloc
+            if host == "boards-api.greenhouse.io":
+                return FakeResponse(gh_board((1, "Software Engineer")))
+            if host in answering:
+                return FakeResponse(jibe_api((1001, "Software Engineer", self.now, "US"), host=host))
+            if host == "careers.site3.com":
+                return FakeResponse("<html>Temporarily unavailable</html>")  # (a maintenance page: no answer either)
+            if host == "careers.site4.com":
+                return FakeResponse("", 504)
+            raise jm.requests.ConnectionError("Connection reset by peer")
+        self.patch(jm.requests, "get", get)
+        with self.assertLogs(jm.log, level="WARNING") as logs:
+            results = jm.fetch_boards(sites + greenhouse, {})
+        jibe_asked = {jm.urlparse(u).netloc for u in asked} - {"boards-api.greenhouse.io"}
+        self.assertEqual(jibe_asked, {f"careers.site{n}.com" for n in range(jm.BOARD_OUTAGE_AFTER)})
+        self.assertEqual({results[s["url"]][0] for s in sites}, {"failed"})  # (read again next time)
+        self.assertEqual([results[b["url"]][0] for b in greenhouse], ["ok"] * 3)  # (another platform is read as ever)
+        self.assertTrue(any("iCIMS (Jibe): the first 10 boards read this run got no answer" in m for m in logs.output))
+        # While it's taken as down, one board is still asked now and then (here: each time); if it answers, the rest are read.
+        asked.clear()
+        answering.update(f"careers.site{n}.com" for n in range(jm.BOARD_OUTAGE_AFTER, 25))
+        self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 0)
+        results = jm.fetch_boards(sites, {})
+        self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 25)
+        self.assertEqual([results[s["url"]][0] for s in sites[jm.BOARD_OUTAGE_AFTER:]], ["ok"] * (25 - jm.BOARD_OUTAGE_AFTER))
+        self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 3600)
+        answering.clear()
+        # A board that answers before then: the platform is up, so each of its boards is asked.
+        asked.clear()
+        answering.add("careers.site0.com")
+        results = jm.fetch_boards(sites, {})
+        self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 25)
+        self.assertEqual(results[sites[0]["url"]][0], "ok")
+        # Nor does "not found" count as no answer (the board is gone, not the platform).
+        asked.clear()
+        answering.clear()
+        self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: (asked.append(url), FakeResponse("", 404))[1])
+        self.assertEqual({r[0] for r in jm.fetch_boards(sites, {}).values()}, {"missing"})
+        self.assertEqual(len(asked), 25)
+
     def test_a_rippling_board_is_read_whole_and_its_new_roles_emailed(self):
         api = jm.rippling.api_url("acme")
         read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
@@ -3808,6 +3859,39 @@ class BoardTests(MonitorTestCase):
         self.assertEqual(reported, {})
         self.assertIn(GH_ACME, self.saved_state())
 
+    def test_a_lever_board_not_found_in_lower_case_is_read_in_the_case_its_links_use(self):
+        # (Lever's API has wanted a company's exact name since Dec 2026: postings/Nomagic, not postings/nomagic;
+        # boards were noted in lower case before, so one now "not found" is re-pointed when a link names it)
+        lower, cased = "https://api.lever.co/v0/postings/nomagic", "https://api.lever.co/v0/postings/Nomagic"
+        works = "https://api.lever.co/v0/postings/palantir"
+        known = {jm._registry_key(lower): {"url": lower, "name": "Nomagic", "added": "2026-11-13", "via": "a list", "caught_up": "2026-11-13"},
+                 jm._registry_key(works): {"url": works, "name": "Palantir", "added": "2026-11-13", "via": "a list", "caught_up": "2026-11-13"}}
+        missing = {lower: "2026-12-19T10:00:00"}
+        links = [("https://jobs.lever.co/Nomagic/0e7ecf76-1111-4a2b-9c3d-000000000001", "Nomagic"),
+                 ("https://jobs.lever.co/Palantir/0e7ecf76-1111-4a2b-9c3d-000000000002", "Palantir"),
+                 ("https://jobs.lever.co/NewCo/0e7ecf76-1111-4a2b-9c3d-000000000003", "NewCo")]
+        records = [{"url": "https://jobs.lever.co/nomagic/0e7ecf76-1111-4a2b-9c3d-000000000009", "title": "Software Engineer"}]
+        state = {lower: records}
+        self.assertEqual(jm.grow_board_registry(known, links, "a list", "2026-12-20", missing, state), 1)
+        self.assertEqual(known[jm._registry_key(lower)]["url"], cased)  # (one key, whatever the case)
+        self.assertEqual(missing, {})  # (asked again now)
+        # Its records move with it: what it lists that they lack is new (posted while it wasn't found), and emailed.
+        self.assertEqual(state, {cased: records})
+        self.assertEqual(known[jm._registry_key(lower)]["caught_up"], "2026-11-13")
+        self.assertEqual(known[jm._registry_key(works)]["caught_up"], "2026-11-13")
+        # With none recorded, its next check is a first one, caught up again: the roles from the last catch_up_days are emailed.
+        known[jm._registry_key(lower)]["url"], missing[lower] = lower, "2026-12-19T10:00:00"
+        jm.grow_board_registry(known, links[:1], "a list", "2026-12-20", missing, {})
+        self.assertEqual(known[jm._registry_key(lower)]["url"], cased)
+        self.assertNotIn("caught_up", known[jm._registry_key(lower)])
+        self.assertEqual(known[jm._registry_key(works)]["url"], works)  # (it's read fine: a link's other case changes nothing)
+        self.assertEqual(known[jm._registry_key("https://api.lever.co/v0/postings/newco")]["url"],
+                         "https://api.lever.co/v0/postings/NewCo")
+        # Without knowing which boards weren't found, nothing is re-pointed.
+        known[jm._registry_key(lower)]["url"] = lower
+        jm.grow_board_registry(known, links[:1], "a list", "2026-12-20")
+        self.assertEqual(known[jm._registry_key(lower)]["url"], lower)
+
     def test_board_links_are_recognised(self):
         cases = {
             "https://job-boards.greenhouse.io/Acme/jobs/123": ("greenhouse", GH_ACME),
@@ -3815,7 +3899,8 @@ class BoardTests(MonitorTestCase):
             "https://job-boards.eu.greenhouse.io/acme/jobs/5": ("greenhouse", GH_ACME),
             "https://boards.greenhouse.io/embed/job_app?for=acme&token=5": ("greenhouse", GH_ACME),
             "https://jobs.ashbyhq.com/zeta/0e7ecf76-1111-4a2b-9c3d-000000000001/application": ("ashby", ASHBY_ZETA),
-            "https://jobs.lever.co/Beta/0e7ecf76-1111-4a2b-9c3d-000000000001/apply": ("lever", "https://api.lever.co/v0/postings/beta"),
+            # (a Lever company's name keeps its case: Lever's API wants it exact)
+            "https://jobs.lever.co/Beta/0e7ecf76-1111-4a2b-9c3d-000000000001/apply": ("lever", "https://api.lever.co/v0/postings/Beta"),
             "https://jobs.eu.lever.co/beta/x": ("lever", "https://api.eu.lever.co/v0/postings/beta"),
         }
         for link, expected in cases.items():
@@ -3981,6 +4066,44 @@ class BoardTests(MonitorTestCase):
         known = {}
         jm.grow_board_registry(known, [("https://jobs.ashbyhq.com/Alpaca%20Research/x", "Alpaca Research")], "a list", "2026-11-21")
         self.assertEqual([(i["name"], i["url"]) for i in known.values()], [("Alpaca Research", api)])
+
+    def test_an_ashby_board_whose_posting_api_is_off_is_read_from_its_page(self):
+        # (Whatnot, EvenUp, Chainlink Labs, Cherry in Dec 2026: the posting API "not found", the board page listing jobs)
+        api, gone = "https://api.ashbyhq.com/posting-api/job-board/Alpaca%20Research", "https://api.ashbyhq.com/posting-api/job-board/gone"
+        self.pages[api] = self.pages[gone] = FakeResponse("", 404)
+        posted = []
+
+        def post(url, json=None, headers=None, timeout=None):
+            posted.append(json["variables"]["organizationHostedJobsPageName"])
+            if json["variables"]["organizationHostedJobsPageName"] != "Alpaca Research":
+                return FakeResponse(jm.json.dumps({"data": {"jobBoard": None}}))
+            return FakeResponse(jm.json.dumps({"data": {"jobBoard": {"teams": [], "jobPostings": [
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000001", "title": "Software Engineer", "locationName": "Boise, ID"}]}}}))
+        self.patch(jm.requests, "post", post)
+        results = jm.fetch_boards([{"url": api, "name": "Alpaca Research"}, {"url": gone, "name": "Gone"}], {})
+        self.assertEqual(results[api][0], "ok")
+        self.assertEqual(results[api][1], [{"title": "Software Engineer", "location": "Boise, ID", "countries": [],
+                                            "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000001"}])
+        self.assertEqual(results[gone][0], "missing")  # (no page either: the board is gone)
+        self.assertEqual(sorted(posted), ["Alpaca Research", "gone"])
+        # The page API not answering: read again next time, not taken as gone.
+        self.patch(jm.requests, "post", lambda *a, **k: FakeResponse("", 502))
+        self.assertEqual(jm.fetch_boards([{"url": api, "name": "Alpaca Research"}], {})[api][0], "failed")
+        self.patch(jm.requests, "post", post)
+        # A board can go by two names (Helsing: its company's id in the registry, "Helsing" in the posting API's links):
+        # a job is known by its id, whichever name its link has.
+        job = "0e7ecf76-1111-4a2b-9c3d-000000000001"
+        self.assertEqual(jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job}"}),
+                         jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/282fac21-1111-4a2b-9c3d-00000000abcd/{job.upper()}"}))
+        self.assertNotEqual(jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job}"}),
+                            jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job[:-1]}2"}))
+        # Not when the posting API didn't answer at all (that board is read next time), nor with a department or team asked for.
+        posted.clear()
+        self.pages[api] = FakeResponse("", 503)
+        self.assertEqual(jm.fetch_boards([{"url": api, "name": "Alpaca Research"}], {})[api][0], "failed")
+        self.pages[api + "?team=Eng"] = FakeResponse("", 404)
+        self.assertIsNone(jm.fetch_ashby_api_jobs(api + "?team=Eng", get_json=jm._board_get_json(None, {})))
+        self.assertEqual(posted, [])
 
     def test_boards_from_the_config_and_from_lists_used_only_to_find_companies(self):
         self.pages[INTERNSHIPS_URL] = json.dumps([
@@ -5945,20 +6068,29 @@ class WorkdayBrowserTests(WorkdayTestCase):
             [line] = [l for l in jm.boards_page_path().read_text().splitlines() if l.startswith(f"| {name} |")]
             return line.split(" | ")[1]
 
-        # Tried but never read: still "not read yet" (and why); read: no note.
-        self.assertTrue(row("Acme").endswith("(not read yet: couldn't be read at its last try)"), row("Acme"))
-        self.assertTrue(row("Beta").endswith("(not read yet: couldn't be read at its last try)"), row("Beta"))
+        # Tried but never read: still "not read yet" (and why: how many tries, and what the last one met); read: no note.
+        self.assertTrue(row("Acme").endswith("(not read yet: couldn't be read at its last try; the last: "
+                                             "Workday answered with a bot check or refusal (403, challenge))"), row("Acme"))
+        self.assertIn("(not read yet: couldn't be read at its last try; the last: the site answered with a server error", row("Beta"))
         self.assertTrue(row("Gamma").endswith(")"))
         self.assertNotIn("(", row("Gamma").split("](")[1].rstrip(")"))
         gamma_api = "https://gamma.wd1.myworkdayjobs.com/wday/cxs/gamma/Careers/jobs"
         self.browser_answers = {WD_BETA_API: "unavailable", gamma_api: "timeout"}
         self.run_wd()
         self.assertNotIn("(not", row("Acme"))
-        self.assertTrue(row("Beta").endswith("(not read yet: couldn't be read at its last 2 tries)"), row("Beta"))
-        self.assertTrue(row("Gamma").endswith("(couldn't be read at its last try)"), row("Gamma"))
+        self.assertIn("(not read yet: couldn't be read at its last 2 tries; the last: the site answered with a server error", row("Beta"))
+        self.assertIn("(couldn't be read at its last try; the last: its job list didn't arrive: timed out", row("Gamma"))
         known = self.known()
         self.assertEqual([known[jm._url_key(f"https://{n}.wd1.myworkdayjobs.com/Careers")].get("failed_tries") for n in ("beta", "gamma")], [2, 1])
         self.assertNotIn("failed_tries", known[jm._url_key(WD_SITE)])
+        self.assertNotIn("failed_why", known[jm._url_key(WD_SITE)])  # (read since: no longer failing)
+        # A try that fails without a reason drops the last one (it would mislead); a reason is escaped for the table.
+        registry = {"k": {"url": WD_SITE, "failed_tries": 1, "failed_why": "a bot check"}}
+        jm.workday.note(registry, [{"url": WD_SITE, "_board_key": "k"}], {WD_SITE: ("failed", None, None)}, "2026-12-20T10:00:00", {})
+        self.assertEqual((registry["k"]["failed_tries"], registry["k"].get("failed_why")), (2, None))
+        jm.workday.note(registry, [{"url": WD_SITE, "_board_key": "k"}], {WD_SITE: ("failed", None, None)}, "2026-12-20T10:30:00",
+                        {WD_SITE: "HTTP 500 | <b>*down*</b>\nnow"})
+        self.assertIn("the last: HTTP 500 \\| \\<b\\>\\*down\\*\\</b\\> now", jm._workday_flag(registry["k"]))
 
     def test_a_company_name_workday_doesnt_have_is_skipped_at_once_and_waits_a_day(self):
         # Workday answers a company name it doesn't have with a server error (500) that leads to its

@@ -9,7 +9,7 @@ from pathlib import Path
 REPO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_DIR))
 
-from boards import gem, icims, jibe, rippling  # noqa: E402
+from boards import ashby, gem, icims, jibe, oracle, rippling  # noqa: E402
 
 COUNTRY_NAMES = {"US": "United States", "IN": "India", "CA": "Canada", "GB": "United Kingdom", "MY": "Malaysia"}
 
@@ -266,6 +266,45 @@ class JibeTests(unittest.TestCase):
         self.assertEqual(len(jibe.read_site("careers.acme.com", get)), 400)  # (back to a day before its last good read)
         jibe.learn(known, {known["a"]["url"]: ("unchanged", None, None)})
         self.assertLess(datetime.now(timezone.utc) - datetime.fromisoformat(known["a"]["read_at"]), timedelta(minutes=1))
+
+
+class AshbyPageTests(unittest.TestCase):
+    def test_a_boards_page_is_read_when_its_posting_api_is_off(self):
+        asked = []
+
+        def post(url, body):
+            asked.append((url, body))
+            return {"data": {"jobBoard": {"teams": [{"id": "t1", "name": "Eng"}], "jobPostings": [
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000001", "title": " Software  Engineer, New Grad ", "teamId": "t1",
+                 "locationName": "New York, NY", "secondaryLocations": [{"locationName": "Remote - US"}, {"locationName": "New York, NY"}]},
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000002", "title": "Designer", "locationName": None, "secondaryLocations": None},
+                {"id": "", "title": "No id"}, {"id": "3", "title": "  "}, None]}}}
+
+        jobs = ashby.read_page("Alpaca Research", post)
+        self.assertEqual(asked[0][0], ashby.PAGE_API)
+        self.assertEqual(asked[0][1]["variables"], {"organizationHostedJobsPageName": "Alpaca Research"})
+        self.assertEqual(jobs, [
+            {"title": "Software Engineer, New Grad", "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000001",
+             "location": "New York, NY; Remote - US", "countries": []},
+            {"title": "Designer", "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000002",
+             "location": "", "countries": []}])
+        self.assertEqual(ashby.read_page("acme", lambda url, body: {"data": {"jobBoard": {"jobPostings": []}}}), [])
+        self.assertIsNone(ashby.read_page("gone", lambda url, body: {"data": {"jobBoard": None}}))  # (no such board)
+        # An answer that isn't the API's raises: the board is read again next time, not taken as gone.
+        for answer in (None, {"errors": [{"message": "x"}]}, {"data": None}, [], "x", {"data": {"jobBoard": {"teams": []}}}):
+            with self.assertRaises(ValueError, msg=answer):
+                ashby.read_page("acme", lambda url, body: answer)
+
+
+class OracleOwnDomainTests(unittest.TestCase):
+    def test_an_oracle_site_on_a_companys_own_domain(self):
+        # (Dell's left Workday for an Oracle site at enterpriseplatform.dell.com in Dec 2026)
+        link = "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303228"
+        self.assertEqual(oracle.site_of(link), ("enterpriseplatform.dell.com", "CX_1001"))
+        self.assertEqual(oracle.job_number(link), ("enterpriseplatform.dell.com", "303228"))
+        self.assertTrue(oracle.is_api_url(oracle.api_url("enterpriseplatform.dell.com", "CX_1001")))
+        for other in ("https://careers.example.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1", "https://dell.com/x"):
+            self.assertIsNone(oracle.site_of(other), other)
 
 
 class RipplingTests(unittest.TestCase):

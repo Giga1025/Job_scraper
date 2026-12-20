@@ -11,13 +11,17 @@ a posting missing from a read may still be open (it is never forgotten for that:
 job_monitor.FORGET_GONE_PLATFORMS).
 
 A posting is known across links by its host and requisition number (job_monitor.job_keys), the
-same in a list's link and in the API's answer whatever the language in the link."""
+same in a list's link and in the API's answer whatever the language in the link.
+
+A few companies serve their Oracle site from their own domain (OWN_HOSTS): Dell's moved from
+Workday to enterpriseplatform.dell.com in Dec 2026. Such a site is read the same way there."""
 import re
 from urllib.parse import urlparse
 
 LIMIT = 100  # postings a read (the API's most), newest first
 
 _HOST = re.compile(r"^[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.oraclecloud\.com$")
+OWN_HOSTS = {"enterpriseplatform.dell.com"}  # Oracle sites on a company's own domain (the same paths and API)
 _SITE_PATH = re.compile(r"^/hcmUI/CandidateExperience/[^/]+/sites/([A-Za-z0-9_-]+)(?:/|$)", re.IGNORECASE)
 _JOB_PATH = re.compile(r"/sites/[^/]+/job/(\d+)(?:/|$)", re.IGNORECASE)
 _API_PATH = "/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
@@ -33,6 +37,11 @@ FRONT_ENDS = {
 }
 
 
+def is_host(host: str) -> bool:
+    """Whether this host (lower-case) serves Oracle sites: <name>.oraclecloud.com, or one of OWN_HOSTS."""
+    return bool(_HOST.match(host)) or host in OWN_HOSTS
+
+
 def _host(link) -> str:
     try:
         return urlparse(str(link or "").strip()).netloc.lower()
@@ -44,7 +53,7 @@ def site_of(link) -> tuple[str, str] | None:
     """(host, site number) of a career-site link (a posting's or the site's), or of a site's API
     URL; None for anything else."""
     host = _host(link)
-    if not _HOST.match(host):
+    if not is_host(host):
         return None
     parsed = urlparse(str(link).strip())
     match = _SITE_PATH.match(parsed.path)
@@ -84,7 +93,7 @@ def job_number(link) -> tuple[str, str] | None:
         pattern, oracle_host = FRONT_ENDS[host]
         match = pattern.match(path)
         return (oracle_host, match.group(1)) if match else None
-    if not _HOST.match(host):
+    if not is_host(host):
         return None
     match = _JOB_PATH.search(path)
     return (host, match.group(1)) if match else None
@@ -94,9 +103,9 @@ def knows_links_of(url) -> bool:
     """Whether postings read from this address (one of your entries) can be matched with an Oracle
     site's by requisition number: an Oracle site, or a career site in FRONT_ENDS."""
     host = _host(url).removeprefix("www.")
-    return bool(_HOST.match(host)) or host in FRONT_ENDS
+    return is_host(host) or host in FRONT_ENDS
 
 
 def is_api_url(url) -> bool:
     host = _host(url)
-    return bool(_HOST.match(host)) and urlparse(str(url)).path.rstrip("/").lower() == _API_PATH.lower()
+    return is_host(host) and urlparse(str(url)).path.rstrip("/").lower() == _API_PATH.lower()

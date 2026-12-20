@@ -28,8 +28,30 @@ Jobright aren't needed.
       browser, about 430-480 a run of about 1,810 (each about every 2 hours), with few skipped.
 
 ## More companies
-- [ ] **Boards gone (404)**: 56 Greenhouse, Ashby and Lever boards no longer exist (Nov 19: 20, 19
-      and 17). Find where those companies moved and add their new boards.
+- [x] **Boards gone (404)** (Dec 2026): of about 150 companies whose boards answered "not found"
+      or couldn't be read, about 40 moved to boards not checked yet (added under `companies` in
+      `targets/startups.json`: Thoughtworks, MaintainX, Marqeta, LiveRamp, Harness, Spring Health
+      for Alma, SonarSource for Gitar...). About 30 are read again without that: Lever boards whose
+      names have capitals (Nomagic, CesiumAstro, Aprio...), Ashby boards with the posting API off
+      (Whatnot, EvenUp...). About 10 are gone for good.
+- [ ] **Platforms not read yet**: about 20 companies moved to platforms the monitor doesn't read
+      (Teamtailor, BambooHR, Pinpoint, Breezy, Kula, Avature, Darwinbox...): 3Pillar Global,
+      60 Decibels, AI Fund, Apera, Atlas Energy, Autoroboto, AvicenaTech, Buyers Edge, Everstream,
+      Fundamental Research Labs, Hankook, Latitude, Lindy, SHEIN, Sennos, Shyft, ThreatLocker,
+      Transcarent, Trio, eternal.ag. Worth a module only if a platform gathers several more.
+- [ ] **Workday sites that moved** (Dec 2026): Workday is moving companies to new data centers
+      (wd5 -> wd115 or wd504, wd1 -> wd115, wd3 -> wd116 or wd502), and the old address then answers
+      a server error. Of about 50 sites failing for weeks, about 25 had moved (added under
+      `companies`, or already read at the new address through the lists); some left Workday
+      (Dell for Oracle, ThoughtSpot and 23andMe for Rippling; Northrop Grumman for Eightfold, Gensler
+      for Avature, not read here); about 12 answer at the same address from elsewhere and fail on
+      GitHub for another reason, which `boards.md` now names for each site. Next: when a site
+      answers a server error, try its tenant and site on the other data centers through the browser
+      (a few a run) and follow it.
+- [ ] **iCIMS outage** (from Dec 17, 2026): every Jibe site and classic portal times out or shows
+      a maintenance page (status.icims.com too). A check now leaves a platform whose first 10
+      boards don't answer for the next check. Once iCIMS is back, confirm the sites read again:
+      each Jibe site catches up from before its last good read.
 - [ ] **All of Workable**: its hourly file (already read in full) has every Workable company, about
       5,300. Watch them all, with a block list of staffing and gig companies (about 2 real extra
       roles a day, about 10 junk ones before the block list).
