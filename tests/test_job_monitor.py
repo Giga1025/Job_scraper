@@ -868,13 +868,12 @@ class SameCompanyTests(MonitorTestCase):
         self.assertEqual(jm.job_keys("https://careers.example/jobs/" + u1), {("uuid", u1)})
         self.assertEqual(jm._posting_ids("https://careers.example/jobs/" + u1), set())
 
-    def test_the_shipped_config_groups_only_the_two_uber_entries(self):
+    def test_the_shipped_config_has_one_entry_per_company(self):
+        # (Uber's University entry was removed in Dec 2026: its all-US entry lists the same roles)
         config = jm.load_config(REPO_DIR / "config_all.json")
         targets = [t for t in config["targets"] if not t.get("_section")]
-        siblings = jm._sibling_urls(targets)
-        uber = {t["url"] for t in targets if t.get("name") == "Uber"}
-        self.assertEqual(len(uber), 2)
-        self.assertEqual(siblings, {url: uber - {url} for url in uber})
+        self.assertEqual(jm._sibling_urls(targets), {})
+        self.assertEqual(len({t["url"] for t in targets if t.get("name") == "Uber"}), 1)
 
 
 class DetectionTests(MonitorTestCase):
@@ -2252,6 +2251,27 @@ class OracleBoardTests(MonitorTestCase):
                       jm.boards_page_path().read_text())
         self.assertIn("1 Oracle.", jm.boards_page_path().read_text())
 
+    def test_a_full_check_of_the_boards_counts_from_when_it_starts(self):
+        # (not from the run's end, once Workday has had the rest of it: the next run, 30 minutes after this one
+        # started, must find the hour up, or the boards would be checked every 90 minutes, not every hour)
+        today = datetime.now(timezone.utc).date().isoformat()
+        row = simplify_row("American Express", "Software Engineer I", url=oracle_link(1001))
+        self.pages[AMEX_ORACLE_API] = oracle_api((1001, "Software Engineer I", today, "US"))
+        self.run_lists(row)
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        meta["checked_at"] = (datetime.now() - timedelta(hours=2)).isoformat(timespec="seconds")
+        jm.save_state({}, boards=meta)
+        finish, before = jm._finish_board_check, []
+
+        def late_finish(*args, **kwargs):
+            before.append(datetime.now().isoformat(timespec="seconds"))
+            time.sleep(1.1)  # (Workday read until the run's end)
+            return finish(*args, **kwargs)
+        self.patch(jm, "_finish_board_check", late_finish)
+        self.run_lists(row)
+        self.assertLessEqual(self.saved_state()[jm.BOARDS_KEY]["checked_at"], before[0])
+        self.assertTrue(jm.boards_due({"every_hours": 1}, {"checked_at": (datetime.now() - timedelta(minutes=55)).isoformat()}))
+
     def test_the_site_your_entry_reads_is_not_read_again(self):
         mine = "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true" \
                "&finder=findReqs;siteNumber=CX_1001,limit=100,locationId=300000000289738,sortBy=POSTING_DATES_DESC"
@@ -2710,25 +2730,101 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
             self.assertEqual(jm.fetch_boards([{"url": ACME_JIBE_API, "name": "Acme"}], {})[ACME_JIBE_API][0], outcome, code)
             self.assertEqual(len(sent), asked, code)  # (a server error: the sort may be refused, so its own order is tried too)
 
+    def test_a_platform_that_doesnt_answer_is_left_for_the_next_check(self):
+        # (iCIMS from Dec 17, 2026: every Jibe site timing out or showing a maintenance page; each board waiting out
+        # its timeout made the check take 16 minutes, and Workday got none of the run)
+        for workers in ("BOARD_WORKERS", "LEVER_WORKERS", "SMARTRECRUITERS_WORKERS", "ICIMS_WORKERS"):
+            self.patch(jm, workers, 1 if workers == "BOARD_WORKERS" else 0)  # (one at a time: the order is the boards')
+        sites = [{"url": jm.jibe.api_url(f"careers.site{n}.com"), "name": f"Site {n}"} for n in range(25)]
+        greenhouse = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(3)]
+        asked, answering = [], set()
+
+        def get(url, params=None, headers=None, timeout=None):
+            asked.append(url)
+            host = jm.urlparse(url).netloc
+            if host == "boards-api.greenhouse.io":
+                return FakeResponse(gh_board((1, "Software Engineer")))
+            if host in answering:
+                return FakeResponse(jibe_api((1001, "Software Engineer", self.now, "US"), host=host))
+            if host == "careers.site3.com":
+                return FakeResponse("<html>Temporarily unavailable</html>")  # (a maintenance page: no answer either)
+            if host == "careers.site4.com":
+                return FakeResponse("", 504)
+            raise jm.requests.ConnectionError("Connection reset by peer")
+        self.patch(jm.requests, "get", get)
+        with self.assertLogs(jm.log, level="WARNING") as logs:
+            results = jm.fetch_boards(sites + greenhouse, {})
+        jibe_asked = {jm.urlparse(u).netloc for u in asked} - {"boards-api.greenhouse.io"}
+        self.assertEqual(jibe_asked, {f"careers.site{n}.com" for n in range(jm.BOARD_OUTAGE_AFTER)})
+        self.assertEqual({results[s["url"]][0] for s in sites}, {"failed"})  # (read again next time)
+        self.assertEqual([results[b["url"]][0] for b in greenhouse], ["ok"] * 3)  # (another platform is read as ever)
+        self.assertTrue(any("iCIMS (Jibe): the first 10 boards read this run got no answer" in m for m in logs.output))
+        # While it's taken as down, one board is still asked now and then (here: each time); if it answers, the rest are read.
+        asked.clear()
+        answering.update(f"careers.site{n}.com" for n in range(jm.BOARD_OUTAGE_AFTER, 25))
+        self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 0)
+        results = jm.fetch_boards(sites, {})
+        self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 25)
+        self.assertEqual([results[s["url"]][0] for s in sites[jm.BOARD_OUTAGE_AFTER:]], ["ok"] * (25 - jm.BOARD_OUTAGE_AFTER))
+        self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 3600)
+        answering.clear()
+        # A board that answers before then: the platform is up, so each of its boards is asked.
+        asked.clear()
+        answering.add("careers.site0.com")
+        results = jm.fetch_boards(sites, {})
+        self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 25)
+        self.assertEqual(results[sites[0]["url"]][0], "ok")
+        # Nor does "not found" count as no answer (the board is gone, not the platform).
+        asked.clear()
+        answering.clear()
+        self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: (asked.append(url), FakeResponse("", 404))[1])
+        self.assertEqual({r[0] for r in jm.fetch_boards(sites, {}).values()}, {"missing"})
+        self.assertEqual(len(asked), 25)
+
+    def test_boards_are_read_at_most_board_workers_at_a_time_whatever_the_paced_readers_do(self):
+        # (the paced readers' threads, idle once iCIMS was taken as down, were lent to the rest: 24 boards at a time on
+        # Greenhouse instead of 8, and 193 of its boards went unread)
+        self.patch(jm, "BOARD_WORKERS", 2)
+        self.patch(jm, "ICIMS_WORKERS", 4)
+        boards = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(12)]
+        busy, most, lock = [0], [0], jm.threading.Lock()
+
+        def get(url, params=None, headers=None, timeout=None):
+            with lock:
+                busy[0] += 1
+                most[0] = max(most[0], busy[0])
+            jm.time.sleep(0.05)
+            with lock:
+                busy[0] -= 1
+            return FakeResponse(gh_board((1, "Software Engineer")))
+        self.patch(jm.requests, "get", get)
+        results = jm.fetch_boards(boards, {})
+        self.assertEqual({r[0] for r in results.values()}, {"ok"})
+        self.assertEqual(most[0], 2)
+
     def test_a_rippling_board_is_read_whole_and_its_new_roles_emailed(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         self.assertEqual(self.run_lists(row), {})
         # Rippling gives no dates: its first check records what it lists, and emails nothing.
         self.assertEqual(self.run_lists(row), {})
         self.assertEqual(len(self.saved_state()[api]), 2)
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (3, "ML Engineer", "US"), (4, "Software Engineer II", "GB"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (3, "ML Engineer", "US"), (4, "Software Engineer II", "GB"))
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["ML Engineer"]})
         board = jm.plan_boards({"platforms": ["rippling"]}, [], {}, self.saved_state()[jm.BOARDS_KEY], False)[0]
         self.assertEqual(board["_forget_gone_days"], jm.FORGET_GONE_DAYS)  # (read whole: a job missing from it has closed)
         self.assertIn("| Acme Robotics | [Rippling](https://ats.rippling.com/acme/jobs) |", jm.boards_page_path().read_text())
+        # (read at api.rippling.com: ats.rippling.com answers every request with a bot check)
+        self.assertFalse([u for u, _ in self.requests_made if u.startswith("https://ats.rippling.com/")])
 
     def test_a_new_rippling_boards_recent_roles_are_emailed_with_dates_from_their_pages(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         detail = lambda n: f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (6, "Software Engineer II", "GB"),
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (6, "Software Engineer II", "GB"),
                                        (7, "Senior Staff Software Engineer", "US"), (2, "Backend Software Engineer", "US"),
                                        (3, "ML Engineer", "US"), (4, "Office Manager", "US"))
         recent = json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
@@ -2740,7 +2836,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertEqual(self.run_lists(row), {})
         # Only the jobs the email would keep are dated (not one abroad, a senior one or the office manager); dating
         # stops when Rippling doesn't answer, and the board isn't caught up: dated again next run.
-        dated = lambda: [u for u, _ in self.requests_made if "/platform/api/" in u]
+        dated = lambda: [u for u, _ in self.requests_made if "/platform/api/ats/v1/" in u]
         self.assertEqual(dated(), [detail(1), detail(2)])
         known = lambda: self.saved_state()[jm.BOARDS_KEY]["known"][jm._registry_key(api)]
         self.assertNotIn("caught_up", known())
@@ -2751,15 +2847,16 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertIn("caught_up", known())
         # (from then on a job not seen before is new, without dates)
         self.requests_made.clear()
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (5, "Data Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (5, "Data Engineer", "US"))
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["Data Engineer"]})
         self.assertFalse(dated())
 
     def test_a_rippling_job_whose_page_has_no_date_is_left_undated(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         detail = lambda n: f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (3, "ML Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"), (3, "ML Engineer", "US"))
         self.pages[detail(1)] = FakeResponse("", 404)  # (closed since the list was read)
         self.pages[detail(2)] = FakeResponse("", 404)
         self.pages[detail(3)] = json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
@@ -2770,8 +2867,9 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
     def test_a_rippling_board_whose_dates_cant_be_had_is_caught_up_after_a_few_tries(self):
         # (its pages answer without a date: Rippling may have changed them; tried again RIPPLING_DATING_TRIES times)
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         for n in (1, 2):
             self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(n)}"] = json.dumps({"name": "x"})
         known = lambda: self.saved_state()[jm.BOARDS_KEY]["known"][jm._registry_key(api)]
@@ -2784,7 +2882,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_one_rippling_boards_errors_dont_stop_the_others_dates(self):
         boards = [jm.rippling.api_url(b) for b in ("acme", "beta", "zeta")]
-        answers = {u: json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2])) for u in boards}
+        answers = {jm.rippling.read_url(u.split("/")[-2]): json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2]))
+                   for u in boards}
         asked = []
         failing = {"acme"}
 
@@ -2813,7 +2912,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         for url in boards:
             jm.fetch_rippling_jobs(url, get_json=get)
         self.assertEqual((jm._RIPPLING_UNDATED, jm._RIPPLING_DATING_OFF[0]), (set(boards), True))
-        self.assertNotIn("/board/zeta/jobs/", " ".join(u for u in asked if "/platform/api/" in u))
+        self.assertNotIn("/board/zeta/jobs/", " ".join(u for u in asked if "/platform/api/ats/v1/" in u))
 
     def test_your_entry_on_a_jibe_site_counts_only_recent_postings_as_new(self):
         # Only the newest are read: after a passing server error the site is read in its own order, older postings too.
@@ -2835,7 +2934,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_rippling_dating_stops_for_the_run_when_rippling_doesnt_answer(self):
         boards = [jm.rippling.api_url(b) for b in ("acme", "zeta")]
-        answers = {u: json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2])) for u in boards}
+        answers = {jm.rippling.read_url(u.split("/")[-2]): json.loads(rippling_api((1, "Software Engineer", "US"), board=u.split("/")[-2]))
+                   for u in boards}
         asked = []
 
         def get(url, params=None, timeout=None):
@@ -2848,7 +2948,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         jm._RIPPLING_DATING_SPENT[0], jm._RIPPLING_DATING_OFF[0] = 0.0, False
         for url in boards:
             jm.fetch_rippling_jobs(url, get_json=get)
-        self.assertEqual([u for u in asked if "/platform/api/" in u], [jm.rippling.detail_url("acme", "x/" + RIPPLING_UUID.format(1))])
+        self.assertEqual([u for u in asked if "/platform/api/ats/v1/" in u], [jm.rippling.detail_url("acme", "x/" + RIPPLING_UUID.format(1))])
         self.assertEqual(jm._RIPPLING_UNDATED, set(boards))
         self.assertTrue(jm._RIPPLING_DATING_OFF[0])
 
@@ -2862,7 +2962,7 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
         def get(u, params=None, timeout=None):
             get.last_status = 200
-            if "/platform/api/" in u:
+            if "/platform/api/ats/v1/" in u:
                 asked.append(u)
                 clock[0] += 3  # (each date takes 3 s)
                 return {"createdOn": "2026-11-20T00:00:00Z"}
@@ -2883,8 +2983,9 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
 
     def test_rippling_dates_have_a_time_limit_per_run(self):
         api = jm.rippling.api_url("acme")
+        read = jm.rippling.read_url("acme")  # (where it is read: boards/rippling.py)
         row = simplify_row("Acme Robotics", "Software Engineer", url=f"https://ats.rippling.com/acme/jobs/{RIPPLING_UUID.format(1)}")
-        self.pages[api] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
+        self.pages[read] = rippling_api((1, "Software Engineer", "US"), (2, "Backend Software Engineer", "US"))
         self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(2)}"] = \
             json.dumps({"createdOn": datetime.now(timezone.utc).isoformat()})
         self.pages[f"https://api.rippling.com/platform/api/ats/v1/board/acme/jobs/{RIPPLING_UUID.format(1)}"] = \
@@ -2893,21 +2994,21 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.patch(jm, "RIPPLING_DATING_SECONDS", 0)
         self.requests_made.clear()
         self.assertEqual(self.run_lists(row), {})  # (no time for dates this run: none asked, not caught up)
-        self.assertFalse([u for u, _ in self.requests_made if "/platform/api/" in u])
+        self.assertFalse([u for u, _ in self.requests_made if "/platform/api/ats/v1/" in u])
         self.patch(jm, "RIPPLING_DATING_SECONDS", 120)
         self.assertEqual(self.run_lists(row), {"Acme Robotics": ["Backend Software Engineer"]})
 
     def test_a_rippling_board_with_a_page_missing_is_not_read(self):
-        api = jm.rippling.api_url("acme")
-        answers = {api: json.loads(rippling_api((1, "Software Engineer", "US"), pages=3)),
-                   jm.rippling.api_url("acme", 1): json.loads(rippling_api((2, "ML Engineer", "US"), pages=3)),
-                   jm.rippling.api_url("acme", 2): json.loads(rippling_api((3, "Data Engineer", "US"), pages=3))}
+        api, read = jm.rippling.api_url("acme"), jm.rippling.read_url
+        answers = {read("acme"): json.loads(rippling_api((1, "Software Engineer", "US"), pages=3)),
+                   read("acme", 1): json.loads(rippling_api((2, "ML Engineer", "US"), pages=3)),
+                   read("acme", 2): json.loads(rippling_api((3, "Data Engineer", "US"), pages=3))}
         self.assertEqual([j["title"] for j in jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: answers.get(u))],
                          ["Software Engineer", "ML Engineer", "Data Engineer"])
-        del answers[jm.rippling.api_url("acme", 2)]
+        del answers[read("acme", 2)]
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: answers.get(u)))
         # More pages than are read: not read whole, so not read.
-        huge = {api: json.loads(rippling_api((1, "Software Engineer", "US"), pages=jm.rippling.MAX_PAGES + 1))}
+        huge = {read("acme"): json.loads(rippling_api((1, "Software Engineer", "US"), pages=jm.rippling.MAX_PAGES + 1))}
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: huge.get(u, {"items": []})))
         self.assertIsNone(jm.fetch_rippling_jobs(api, get_json=lambda u, params=None: None))
 
@@ -2924,6 +3025,173 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
                                   (5, "Data Engineer", self.now, "United States - Remote"))
         self.assertEqual(self.run_lists(companies=companies), {"Nuvo": ["Data Engineer"]})
         self.assertIn("1 Gem.", jm.boards_page_path().read_text())
+
+
+ACME_PORTAL = "careers-acme.icims.com"
+ACME_PORTAL_API = jm.icims.api_url(ACME_PORTAL)
+
+
+def portal_card(number, title, days_ago=None, place="US-MA-Pittsfield", host=ACME_PORTAL):
+    """A job card on Acme's iCIMS portal (days_ago: its posting date, if the card shows one; place None: none)."""
+    date = (datetime.now(timezone.utc) - timedelta(days=days_ago)).strftime("%m/%d/%Y %I:%M %p") if days_ago is not None else None
+    return ((f'<li class="iCIMS_JobCardItem"><div class="row">' + (f'<span title="{date}">x</span>' if date else "")
+             + f'<a class="iCIMS_Anchor" href="https://{host}/jobs/{number}/x/job?in_iframe=1"><h3>{title}</h3></a><dl>')
+            + (f'<div class="iCIMS_JobHeaderTag"><dt>Job Location</dt><dd><span>{place}</span></dd></div>' if place else "")
+            + '</dl></div></li>')
+
+
+def portal_page(*cards, next_page=None):
+    more = f'<a href="https://{ACME_PORTAL}/jobs/search?pr={next_page}&amp;in_iframe=1">next</a>' if next_page else ""
+    return f'<html><body><ul class="iCIMS_JobsTable">{"".join(cards)}</ul>{more}</body></html>'
+
+
+class IcimsPortalTests(MonitorTestCase):
+    """iCIMS classic portals (boards/icims.py), found through the lists like other boards."""
+
+    def setUp(self):
+        super().setUp()
+        jm.jibe.learn({})
+        self.addCleanup(jm.jibe.learn, {})
+
+    def run_lists(self, *rows):
+        self.pages[SIMPLIFY_URL] = json.dumps(list(rows))
+        feed = target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"],
+                      max_age_days=7)
+        boards = {"name": "Company job boards", "mode": "boards", "every_hours": 1, "catch_up_days": 3,
+                  "platforms": ["icims", "jibe"], "tech_titles": ["software", "ml", "engineer"]}
+        jm.jibe.learn({})
+        reported = self.run_monitor([feed, boards], email=WORKING_EMAIL, role_filter=REPO_ROLE_FILTER, us_only=True)[1]
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        meta["checked_at"] = (datetime.now() - timedelta(hours=2)).isoformat(timespec="seconds")
+        jm.save_state({}, boards=meta)
+        return reported
+
+    def test_a_portal_the_lists_link_is_read_and_its_new_us_roles_emailed(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job?mobile=true&needsRedirect=false")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.assertEqual(self.run_lists(row), {})
+        self.assertEqual(self.run_lists(row), {})  # (the list links Acme's portal: its first check records it)
+        known = self.saved_state()[jm.BOARDS_KEY]["known"]
+        self.assertEqual([(i["name"], i["url"]) for i in known.values()], [("Acme", ACME_PORTAL_API)])
+        self.pages[ACME_PORTAL_API] = portal_page(
+            portal_card(1003, "Software Engineer, New Grad"), portal_card(1004, "ML Engineer", place="CA-ON-Toronto"),
+            portal_card(1005, "Backend Software Engineer", days_ago=30),  # (its card dates it a month back: not new)
+            portal_card(1006, "Data Engineer", days_ago=1), portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.assertEqual(self.run_lists(row), {"Acme": ["Software Engineer, New Grad", "Data Engineer"]})
+        page = jm.boards_page_path().read_text()
+        self.assertIn(f"| Acme | [iCIMS](https://{ACME_PORTAL}/jobs/search?ss=1) |", page)
+        self.assertIn("1 iCIMS portals", page)
+        # The list's link and the portal's are one posting.
+        self.assertEqual(jm._posting_ids(row["url"]), {("icims", "acme", "1001")})
+
+    def test_a_posting_on_two_of_a_customers_portals_is_emailed_once(self):
+        campus = "campus-acme.icims.com"
+        rows = [simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job"),
+                simplify_row("Acme Campus", "Software Engineer II", url=f"https://{campus}/jobs/1000/job")]
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer II"))
+        self.pages[jm.icims.api_url(campus)] = portal_page(portal_card(1000, "Software Engineer II", host=campus))
+        self.run_lists(*rows)
+        self.run_lists(*rows)
+        self.assertEqual(len(self.saved_state()[jm.BOARDS_KEY]["known"]), 2)
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1003, "Software Engineer, New Grad"), portal_card(1001, "Software Engineer I"),
+                                                  portal_card(1000, "Software Engineer II"))
+        self.pages[jm.icims.api_url(campus)] = portal_page(portal_card(1003, "Software Engineer, New Grad", host=campus),
+                                                           portal_card(1000, "Software Engineer II", host=campus))
+        reported = self.run_lists(*rows)
+        self.assertEqual(sorted(t for titles in reported.values() for t in titles), ["Software Engineer, New Grad"])
+
+    def test_a_posting_a_portal_no_longer_lists_is_forgotten_unless_its_read_stopped_short(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"), portal_card(1000, "Software Engineer"))
+        self.run_lists(row)
+        self.run_lists(row)
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"))  # (1000 closed)
+        self.run_lists(row)
+        gone = lambda: {r["url"].split("/")[4]: jm.GONE_KEY in r for r in self.saved_state()[ACME_PORTAL_API]}
+        self.assertEqual(gone(), {"1001": False, "1000": True})  # (forgotten once missing for FORGET_GONE_DAYS)
+        # A read that stopped at MAX_PAGES: what it didn't reach isn't gone.
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1002, "Office Manager"), next_page=1)
+        with mock.patch.object(jm.icims, "MAX_PAGES", 1):
+            self.run_lists(row)
+        self.assertEqual(gone(), {"1002": False, "1001": False, "1000": True})
+
+    def test_after_an_outage_what_went_up_since_the_portals_last_good_read_is_new(self):
+        meta = {"known": {}, "list_etags": {}}
+        jm.grow_board_registry(meta["known"], [(f"https://{ACME_PORTAL}/jobs/5/job", "Acme")], "a list", "2026-12-14")
+        rules = lambda: {k: v for k, v in jm.plan_boards({"platforms": ["icims"]}, [], {}, meta, False)[0].items()
+                         if k in ("_new_within_days", "_retention", "_forget_gone_days")}
+        self.assertEqual(rules(), {"_new_within_days": 7.0, "_retention": jm.icims.RETENTION, "_forget_gone_days": jm.FORGET_GONE_DAYS})
+        info = next(iter(meta["known"].values()))
+        jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("failed", None, None)})
+        self.assertNotIn("read_at", info)
+        jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("ok", [], None)})
+        self.assertIn("read_at", info)
+        self.assertEqual(rules()["_new_within_days"], 7.0)
+        info["read_at"] = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat(timespec="seconds")
+        self.assertAlmostEqual(rules()["_new_within_days"], 11.0, places=2)
+
+    def test_a_portal_no_longer_read_doesnt_hide_the_lists_rows_for_what_it_recorded(self):
+        first = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I"),
+                                                  portal_card(1002, "Backend Software Engineer", days_ago=30))
+        self.run_lists(first)
+        self.run_lists(first)  # (its first check records 1002 without emailing it)
+        meta = self.saved_state()[jm.BOARDS_KEY]
+        for info in meta["known"].values():
+            info["moved_to"] = "https://www.acme.com/careers"  # (now sends visitors elsewhere: not read)
+        jm.save_state({}, boards=meta)
+        late = simplify_row("Acme", "Backend Software Engineer", url=f"https://{ACME_PORTAL}/jobs/1002/job")
+        self.assertEqual(self.run_lists(first, late), {"Acme (via SimplifyJobs New Grad)": ["Backend Software Engineer"]})
+
+    def test_a_new_postings_place_comes_from_its_page_when_its_card_has_none(self):
+        row = simplify_row("Acme", "Software Engineer I", url=f"https://{ACME_PORTAL}/jobs/1001/job")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1001, "Software Engineer I", place=None))
+        self.run_lists(row)
+        self.run_lists(row)
+        page = lambda country: ('<script type="application/ld+json">{"@type": "JobPosting", "datePosted": "%s", '
+                                '"jobLocation": {"address": {"addressCountry": "%s", "addressLocality": "X"}}}</script>'
+                                % (datetime.now(timezone.utc).isoformat(), country))
+        self.pages[f"https://{ACME_PORTAL}/jobs/1002/x/job?in_iframe=1"] = page("IN")
+        self.pages[f"https://{ACME_PORTAL}/jobs/1003/x/job?in_iframe=1"] = page("US")
+        self.pages[ACME_PORTAL_API] = portal_page(portal_card(1002, "Software Engineer", place=None),
+                                                  portal_card(1003, "Backend Software Engineer", place=None),
+                                                  portal_card(1001, "Software Engineer I", place=None))
+        self.assertEqual(self.run_lists(row), {"Acme": ["Backend Software Engineer"]})  # (1002 is in India)
+
+    def test_a_portal_whose_jibe_site_is_read_or_that_moved_is_not_read(self):
+        meta = {"known": {}, "list_etags": {}}
+        jm.grow_board_registry(meta["known"], [(f"https://{ACME_PORTAL}/jobs/5/job", "Acme"),
+                                               ("https://careers-beta.icims.com/jobs/6/job", "Beta")], "a list", "2026-12-14")
+        plan = lambda: sorted(b["name"] for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False))
+        self.assertEqual(plan(), ["Acme", "Beta"])
+        # Acme's Jibe site applies on its portal: the same postings, read there.
+        jm.grow_board_registry(meta["known"], [("https://careers.acme.com/jobs/7?icims=1", "Acme")], "a list", "2026-12-14")
+        meta["known"][jm._registry_key(jm.jibe.api_url("careers.acme.com"))].update(client="acme", portals=[ACME_PORTAL])
+        jm.jibe.learn(meta["known"])
+        self.assertEqual(plan(), ["Acme", "Beta"])  # (the Jibe site's Acme, and Beta's portal)
+        self.assertEqual([jm._board_platform(b["url"]) for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False)],
+                         ["jibe", "icims"])
+        # Acme's other portal is read (it can list what the Jibe site's newest don't), its postings known by the client.
+        self.assertFalse(jm._portal_skipped({"url": jm.icims.api_url("campus-acme.icims.com")}))
+        self.assertEqual(jm.jibe.job_key("https://campus-acme.icims.com/jobs/7/x/job"), ("jibe", "acme", "7"))
+        self.assertEqual(jm.jibe.job_key("https://campus-beta.icims.com/jobs/7/x/job"), None)
+        # Beta's portal sends visitors to its Jibe site: that site joins, and the portal isn't read again.
+        jm.icims.MOVED.clear()
+        jm.icims.MOVED["careers-beta.icims.com"] = "https://careers.beta.com/careers-home/jobs"
+        self.addCleanup(jm.icims.MOVED.clear)
+        jm._note_moved_portals(meta["known"], "2026-12-14")
+        beta = meta["known"][jm._registry_key(jm.icims.api_url("careers-beta.icims.com"))]
+        self.assertEqual(beta["moved_to"], "https://careers.beta.com/careers-home/jobs")
+        self.assertIn(jm._registry_key(jm.jibe.api_url("careers.beta.com")), meta["known"])
+        self.assertEqual([jm._board_platform(b["url"]) for b in jm.plan_boards({"platforms": ["icims", "jibe"]}, [], {}, meta, False)],
+                         ["jibe", "jibe"])
+        # One that moved to a site that isn't a Jibe site (Atlassian's own) is only noted.
+        jm.icims.MOVED.clear()
+        jm.grow_board_registry(meta["known"], [("https://campus-americas.icims.com/jobs/8/job", "Atlassian")], "a list", "2026-12-14")
+        jm.icims.MOVED["campus-americas.icims.com"] = "https://www.atlassian.com/company/careers/all-jobs"
+        before = len(meta["known"])
+        jm._note_moved_portals(meta["known"], "2026-12-14")
+        self.assertEqual(len(meta["known"]), before)
 
 
 class ListRowAgeTests(MonitorTestCase):
@@ -3517,6 +3785,8 @@ class DailyCheckTests(MonitorTestCase):
         body = html_of(daily[0])
         self.assertIn("All sources look normal", body)
         self.assertIn("Your own entries: 1 checked each run, all working.", body)
+        self.assertIn("New matching roles found since the first run noted", body)
+        self.assertIn("Emailed in the last 24 hours: 1 role in 1 email(s), each with the roles found since the one before.", body)
         record = next(iter(self.saved_state()[jm.SOURCES_KEY].values()))
         self.assertTrue(record["summary_at"])
         self.assertEqual([e["roles"] for e in record["emails"]], [1])
@@ -3610,6 +3880,39 @@ class BoardTests(MonitorTestCase):
         self.assertEqual(reported, {})
         self.assertIn(GH_ACME, self.saved_state())
 
+    def test_a_lever_board_not_found_in_lower_case_is_read_in_the_case_its_links_use(self):
+        # (Lever's API has wanted a company's exact name since Dec 2026: postings/Nomagic, not postings/nomagic;
+        # boards were noted in lower case before, so one now "not found" is re-pointed when a link names it)
+        lower, cased = "https://api.lever.co/v0/postings/nomagic", "https://api.lever.co/v0/postings/Nomagic"
+        works = "https://api.lever.co/v0/postings/palantir"
+        known = {jm._registry_key(lower): {"url": lower, "name": "Nomagic", "added": "2026-11-13", "via": "a list", "caught_up": "2026-11-13"},
+                 jm._registry_key(works): {"url": works, "name": "Palantir", "added": "2026-11-13", "via": "a list", "caught_up": "2026-11-13"}}
+        missing = {lower: "2026-12-19T10:00:00"}
+        links = [("https://jobs.lever.co/Nomagic/0e7ecf76-1111-4a2b-9c3d-000000000001", "Nomagic"),
+                 ("https://jobs.lever.co/Palantir/0e7ecf76-1111-4a2b-9c3d-000000000002", "Palantir"),
+                 ("https://jobs.lever.co/NewCo/0e7ecf76-1111-4a2b-9c3d-000000000003", "NewCo")]
+        records = [{"url": "https://jobs.lever.co/nomagic/0e7ecf76-1111-4a2b-9c3d-000000000009", "title": "Software Engineer"}]
+        state = {lower: records}
+        self.assertEqual(jm.grow_board_registry(known, links, "a list", "2026-12-20", missing, state), 1)
+        self.assertEqual(known[jm._registry_key(lower)]["url"], cased)  # (one key, whatever the case)
+        self.assertEqual(missing, {})  # (asked again now)
+        # Its records move with it: what it lists that they lack is new (posted while it wasn't found), and emailed.
+        self.assertEqual(state, {cased: records})
+        self.assertEqual(known[jm._registry_key(lower)]["caught_up"], "2026-11-13")
+        self.assertEqual(known[jm._registry_key(works)]["caught_up"], "2026-11-13")
+        # With none recorded, its next check is a first one, caught up again: the roles from the last catch_up_days are emailed.
+        known[jm._registry_key(lower)]["url"], missing[lower] = lower, "2026-12-19T10:00:00"
+        jm.grow_board_registry(known, links[:1], "a list", "2026-12-20", missing, {})
+        self.assertEqual(known[jm._registry_key(lower)]["url"], cased)
+        self.assertNotIn("caught_up", known[jm._registry_key(lower)])
+        self.assertEqual(known[jm._registry_key(works)]["url"], works)  # (it's read fine: a link's other case changes nothing)
+        self.assertEqual(known[jm._registry_key("https://api.lever.co/v0/postings/newco")]["url"],
+                         "https://api.lever.co/v0/postings/NewCo")
+        # Without knowing which boards weren't found, nothing is re-pointed.
+        known[jm._registry_key(lower)]["url"] = lower
+        jm.grow_board_registry(known, links[:1], "a list", "2026-12-20")
+        self.assertEqual(known[jm._registry_key(lower)]["url"], lower)
+
     def test_board_links_are_recognised(self):
         cases = {
             "https://job-boards.greenhouse.io/Acme/jobs/123": ("greenhouse", GH_ACME),
@@ -3617,7 +3920,8 @@ class BoardTests(MonitorTestCase):
             "https://job-boards.eu.greenhouse.io/acme/jobs/5": ("greenhouse", GH_ACME),
             "https://boards.greenhouse.io/embed/job_app?for=acme&token=5": ("greenhouse", GH_ACME),
             "https://jobs.ashbyhq.com/zeta/0e7ecf76-1111-4a2b-9c3d-000000000001/application": ("ashby", ASHBY_ZETA),
-            "https://jobs.lever.co/Beta/0e7ecf76-1111-4a2b-9c3d-000000000001/apply": ("lever", "https://api.lever.co/v0/postings/beta"),
+            # (a Lever company's name keeps its case: Lever's API wants it exact)
+            "https://jobs.lever.co/Beta/0e7ecf76-1111-4a2b-9c3d-000000000001/apply": ("lever", "https://api.lever.co/v0/postings/Beta"),
             "https://jobs.eu.lever.co/beta/x": ("lever", "https://api.eu.lever.co/v0/postings/beta"),
         }
         for link, expected in cases.items():
@@ -3783,6 +4087,44 @@ class BoardTests(MonitorTestCase):
         known = {}
         jm.grow_board_registry(known, [("https://jobs.ashbyhq.com/Alpaca%20Research/x", "Alpaca Research")], "a list", "2026-11-21")
         self.assertEqual([(i["name"], i["url"]) for i in known.values()], [("Alpaca Research", api)])
+
+    def test_an_ashby_board_whose_posting_api_is_off_is_read_from_its_page(self):
+        # (Whatnot, EvenUp, Chainlink Labs, Cherry in Dec 2026: the posting API "not found", the board page listing jobs)
+        api, gone = "https://api.ashbyhq.com/posting-api/job-board/Alpaca%20Research", "https://api.ashbyhq.com/posting-api/job-board/gone"
+        self.pages[api] = self.pages[gone] = FakeResponse("", 404)
+        posted = []
+
+        def post(url, json=None, headers=None, timeout=None):
+            posted.append(json["variables"]["organizationHostedJobsPageName"])
+            if json["variables"]["organizationHostedJobsPageName"] != "Alpaca Research":
+                return FakeResponse(jm.json.dumps({"data": {"jobBoard": None}}))
+            return FakeResponse(jm.json.dumps({"data": {"jobBoard": {"teams": [], "jobPostings": [
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000001", "title": "Software Engineer", "locationName": "Boise, ID"}]}}}))
+        self.patch(jm.requests, "post", post)
+        results = jm.fetch_boards([{"url": api, "name": "Alpaca Research"}, {"url": gone, "name": "Gone"}], {})
+        self.assertEqual(results[api][0], "ok")
+        self.assertEqual(results[api][1], [{"title": "Software Engineer", "location": "Boise, ID", "countries": [],
+                                            "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000001"}])
+        self.assertEqual(results[gone][0], "missing")  # (no page either: the board is gone)
+        self.assertEqual(sorted(posted), ["Alpaca Research", "gone"])
+        # The page API not answering: read again next time, not taken as gone.
+        self.patch(jm.requests, "post", lambda *a, **k: FakeResponse("", 502))
+        self.assertEqual(jm.fetch_boards([{"url": api, "name": "Alpaca Research"}], {})[api][0], "failed")
+        self.patch(jm.requests, "post", post)
+        # A board can go by two names (Helsing: its company's id in the registry, "Helsing" in the posting API's links):
+        # a job is known by its id, whichever name its link has.
+        job = "0e7ecf76-1111-4a2b-9c3d-000000000001"
+        self.assertEqual(jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job}"}),
+                         jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/282fac21-1111-4a2b-9c3d-00000000abcd/{job.upper()}"}))
+        self.assertNotEqual(jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job}"}),
+                            jm.compute_job_id({"url": f"https://jobs.ashbyhq.com/Helsing/{job[:-1]}2"}))
+        # Not when the posting API didn't answer at all (that board is read next time), nor with a department or team asked for.
+        posted.clear()
+        self.pages[api] = FakeResponse("", 503)
+        self.assertEqual(jm.fetch_boards([{"url": api, "name": "Alpaca Research"}], {})[api][0], "failed")
+        self.pages[api + "?team=Eng"] = FakeResponse("", 404)
+        self.assertIsNone(jm.fetch_ashby_api_jobs(api + "?team=Eng", get_json=jm._board_get_json(None, {})))
+        self.assertEqual(posted, [])
 
     def test_boards_from_the_config_and_from_lists_used_only_to_find_companies(self):
         self.pages[INTERNSHIPS_URL] = json.dumps([
@@ -4121,6 +4463,28 @@ class HealthTests(MonitorTestCase):
         self.pages[board] = "{}"  # not a job list: that is a problem
         self.run_both(target(name="OpenSea", url=board, mode="api"))
         self.assertEqual(self.health()[board]["kind"], "failed")
+
+    def test_a_removed_entry_whose_link_is_read_as_a_company_board_is_not_reported(self):
+        # (xAI's entry, removed while the lists still link its Greenhouse board: the board is read in its place, quietly)
+        entry = target(name="Acme on Greenhouse", url=GH_ACME, mode="api")
+        real_get = self.fake_get
+        self.patch(jm.requests, "get", lambda url, *a, **k: FakeResponse("", status_code=404) if url.startswith(GH_ACME)
+                   else real_get(url, *a, **k))
+        self.pages[SIMPLIFY_URL] = json.dumps([simplify_row("Acme", "Software Engineer", url=gh_link(1), days_ago=1)])
+        feed = target(name="SimplifyJobs New Grad", url=SIMPLIFY_URL, mode="feed", format="simplify", categories=["Software"],
+                      max_age_days=90)
+        boards = {"name": "Company job boards", "mode": "boards", "every_hours": 1, "catch_up_days": 3,
+                  "platforms": ["greenhouse"], "tech_titles": ["software"]}
+        self.run_both(entry, feed, boards)
+        self.run_both(entry, feed, boards)  # (the list's link puts Acme's board in the registry; your entry reads it)
+        self.age(GH_ACME, 7)
+        self.new_acme_posting("ML Engineer")  # (an email, which lists what isn't working)
+        self.run_both(entry, feed, boards)
+        self.assertEqual([p["name"] for p in self.problems], ["Acme on Greenhouse"])
+        self.new_acme_posting("Software Engineer")
+        self.run_both(feed, boards)  # (the entry removed: the board is read as a company board)
+        self.assertEqual(self.problems, [])
+        self.assertNotIn(GH_ACME, self.health())
 
     def test_reasons_in_plain_words(self):
         cases = {"429 Client Error: Too Many Requests for url": "429", "403 Client Error: Forbidden": "403",
@@ -5725,20 +6089,29 @@ class WorkdayBrowserTests(WorkdayTestCase):
             [line] = [l for l in jm.boards_page_path().read_text().splitlines() if l.startswith(f"| {name} |")]
             return line.split(" | ")[1]
 
-        # Tried but never read: still "not read yet" (and why); read: no note.
-        self.assertTrue(row("Acme").endswith("(not read yet: couldn't be read at its last try)"), row("Acme"))
-        self.assertTrue(row("Beta").endswith("(not read yet: couldn't be read at its last try)"), row("Beta"))
+        # Tried but never read: still "not read yet" (and why: how many tries, and what the last one met); read: no note.
+        self.assertTrue(row("Acme").endswith("(not read yet: couldn't be read at its last try; the last: "
+                                             "Workday answered with a bot check or refusal (403, challenge))"), row("Acme"))
+        self.assertIn("(not read yet: couldn't be read at its last try; the last: the site answered with a server error", row("Beta"))
         self.assertTrue(row("Gamma").endswith(")"))
         self.assertNotIn("(", row("Gamma").split("](")[1].rstrip(")"))
         gamma_api = "https://gamma.wd1.myworkdayjobs.com/wday/cxs/gamma/Careers/jobs"
         self.browser_answers = {WD_BETA_API: "unavailable", gamma_api: "timeout"}
         self.run_wd()
         self.assertNotIn("(not", row("Acme"))
-        self.assertTrue(row("Beta").endswith("(not read yet: couldn't be read at its last 2 tries)"), row("Beta"))
-        self.assertTrue(row("Gamma").endswith("(couldn't be read at its last try)"), row("Gamma"))
+        self.assertIn("(not read yet: couldn't be read at its last 2 tries; the last: the site answered with a server error", row("Beta"))
+        self.assertIn("(couldn't be read at its last try; the last: its job list didn't arrive: timed out", row("Gamma"))
         known = self.known()
         self.assertEqual([known[jm._url_key(f"https://{n}.wd1.myworkdayjobs.com/Careers")].get("failed_tries") for n in ("beta", "gamma")], [2, 1])
         self.assertNotIn("failed_tries", known[jm._url_key(WD_SITE)])
+        self.assertNotIn("failed_why", known[jm._url_key(WD_SITE)])  # (read since: no longer failing)
+        # A try that fails without a reason drops the last one (it would mislead); a reason is escaped for the table.
+        registry = {"k": {"url": WD_SITE, "failed_tries": 1, "failed_why": "a bot check"}}
+        jm.workday.note(registry, [{"url": WD_SITE, "_board_key": "k"}], {WD_SITE: ("failed", None, None)}, "2026-12-20T10:00:00", {})
+        self.assertEqual((registry["k"]["failed_tries"], registry["k"].get("failed_why")), (2, None))
+        jm.workday.note(registry, [{"url": WD_SITE, "_board_key": "k"}], {WD_SITE: ("failed", None, None)}, "2026-12-20T10:30:00",
+                        {WD_SITE: "HTTP 500 | <b>*down*</b>\nnow"})
+        self.assertIn("the last: HTTP 500 \\| \\<b\\>\\*down\\*\\</b\\> now", jm._workday_flag(registry["k"]))
 
     def test_a_company_name_workday_doesnt_have_is_skipped_at_once_and_waits_a_day(self):
         # Workday answers a company name it doesn't have with a server error (500) that leads to its

@@ -36,6 +36,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qs, urlparse
 
 from .common import posted_at
+from .icims import customer as _icims_customer
 
 LIMIT = 100  # postings a page (the API's most), newest first
 MAX_PAGES = 5
@@ -55,6 +56,9 @@ _US_PLACES = {"united states", "united states of america", "usa", "us", "puerto 
 # host -> client (or the site's host, if its client isn't known), for every address learned: Jibe
 # sites, the classic iCIMS portals behind them, and the other domains they name for their postings
 _CLIENTS: dict[str, str] = {}
+# iCIMS customer -> client, from the classic portals learned: the customer's other portals list the same
+# postings under the same numbers (Lutron's student portal, studentopportunities-lutron, and careers-lutron)
+_CUSTOMERS: dict[str, str] = {}
 _SITES: set[str] = set()  # the hosts of the Jibe sites in the registry (their links needn't say icims=1)
 _ALIASES: set[str] = set()  # other domains a site names for its postings (keys only: not sites to read)
 _READ_AT: dict[str, datetime] = {}  # host -> the last good read of any of its client's sites
@@ -214,7 +218,8 @@ def job_key(link) -> tuple | None:
         return None
     if _ICIMS_HOST.match(host):
         match = re.match(r"^/jobs/(\d+)(?:/|$)", parsed.path)
-        return ("jibe", _CLIENTS[host], match.group(1)) if match and host in _CLIENTS else None
+        who = _CLIENTS.get(host) or _CUSTOMERS.get(_icims_customer(host))
+        return ("jibe", who, match.group(1)) if match and who else None
     if host not in _ALIASES and not site_of(link):
         return None
     match = _JOB_PATH.match(parsed.path.rstrip("/") or "/")
@@ -267,6 +272,7 @@ def learn(known: dict, fetched: dict | None = None):
             info.pop("aliases", None)
     _ORDER.clear()
     _CLIENTS.clear()
+    _CUSTOMERS.clear()
     _SITES.clear()
     _ALIASES.clear()
     _READ_AT.clear()
@@ -282,6 +288,9 @@ def learn(known: dict, fetched: dict | None = None):
         for alias in addresses(info, site_hosts) - {host} - set(_strings(info.get("portals"))):
             _ALIASES.add(alias)
             _CLIENTS.setdefault(alias, who)
+    for host, who in _CLIENTS.items():
+        if _ICIMS_HOST.match(host):
+            _CUSTOMERS.setdefault(_icims_customer(host), who)
 
 
 def addresses(info: dict, site_hosts) -> set[str]:

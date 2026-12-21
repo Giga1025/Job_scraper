@@ -1,8 +1,10 @@
 """Rippling job boards: links like ats.rippling.com/<board>/jobs/<id> (about 180 boards in the lists:
 Rippling, Boom Supersonic, D-Wave, Root Insurance, Foundation Robotics, Riot Platforms...).
 
-A board is read whole through the public JSON API its page uses (api_url), one row per job with
-every place and its country (groupJobsByLocation). The list gives no posting dates, so at a board's
+A board is read whole through the public JSON API its page uses, one row per job with every place
+and its country (groupJobsByLocation). A board is known by that API's address on ats.rippling.com
+(api_url), but read at the same API on api.rippling.com (read_url): ats.rippling.com has answered
+every request with a Cloudflare bot check ("Just a moment...", 403) since December 2026. The list gives no posting dates, so at a board's
 first check the jobs its filters would keep (at most MAX_DATED) get their date from their own page
 (detail_url: when the job was created), and the catch-up emails the recent ones; from then on a job
 not seen before is new. The board name is case-sensitive, kept as written."""
@@ -40,6 +42,11 @@ def board_of(link) -> str | None:
 
 def api_url(board: str, page: int = 0) -> str:
     return f"https://{HOST}/api/v2/board/{board}/jobs?page={page}&pageSize={PAGE_SIZE}&groupJobsByLocation=true"
+
+
+def read_url(board: str, page: int = 0) -> str:
+    """Where a page of a board's jobs is read (the same answer as api_url's, which a bot check now hides)."""
+    return f"https://api.rippling.com/platform/api/ats/v2/board/{board}/jobs?page={page}&pageSize={PAGE_SIZE}&groupJobsByLocation=true"
 
 
 def is_api_url(url) -> bool:

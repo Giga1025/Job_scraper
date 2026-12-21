@@ -308,6 +308,7 @@ class Reader:
         self.in_a_row = 0          # sites skipped in a row
         self.stopped = None        # why Workday reading stopped for this run, once it has
         self._said_broken = False  # the browser couldn't start while plain requests work: said once
+        self.whys: dict[str, str] = {}  # site -> why it couldn't be read this run (note() keeps it)
 
     @staticmethod
     def clock() -> float:
@@ -347,6 +348,7 @@ class Reader:
         if status == "refused":  # (a bot check: it counts toward the stop whatever the site's history)
             status, counts = "skipped", True
         if status == "skipped":
+            self.whys[site] = str(why or "")
             say(f"  [workday] {name or site}: skipped this run ({why})."
                 + ("" if counts else " (It couldn't be read at its last tries either, and this isn't a bot check: "
                                      "it doesn't count toward the stop.)"))
@@ -555,10 +557,11 @@ def order(sites: list[dict], known: dict, linked: dict) -> list[dict]:
     return never + tried
 
 
-def note(known: dict, sites: list[dict], results: dict, now: str):
+def note(known: dict, sites: list[dict], results: dict, now: str, whys: dict | None = None):
     """Note in the registry (known: {board key: info}) each site read_sites tried: "tried_at" (for
-    the order), "read_at" when it was read, and "failed_tries": how many tries in a row couldn't
-    read it (none once it is read, or gone: 404)."""
+    the order), "read_at" when it was read, "failed_tries": how many tries in a row couldn't read
+    it (none once it is read, or gone: 404), and "failed_why": why the last of those couldn't
+    (whys: Reader.whys; boards.md shows it)."""
     for site in sites:
         info = known.get(site.get("_board_key"))
         if site["url"] not in results or not isinstance(info, dict):
@@ -570,8 +573,13 @@ def note(known: dict, sites: list[dict], results: dict, now: str):
         if status == "failed":
             tries = info.get("failed_tries")
             info["failed_tries"] = (tries if isinstance(tries, int) and tries > 0 else 0) + 1
+            if (whys or {}).get(site["url"]):
+                info["failed_why"] = whys[site["url"]][:200]
+            else:  # (none given this time: an older reason would mislead)
+                info.pop("failed_why", None)
         else:
             info.pop("failed_tries", None)
+            info.pop("failed_why", None)
 
 
 def read_sites(reader: Reader, sites: list[dict], seen: dict, minutes: float, known: dict | None = None,

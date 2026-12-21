@@ -192,7 +192,8 @@ their posting date for a company's first check; `boards/oracle.py`. Goldman Sach
 own career sites (your entries) show their Oracle sites' postings under the same numbers, so a job
 on both is emailed once; any other company's Oracle site isn't read while one of your entries has
 its name (the two would email each job twice), unless its own site is mapped the same way
-(`FRONT_ENDS` in `boards/oracle.py`).
+(`FRONT_ENDS` in `boards/oracle.py`). A company's Oracle site on its own domain is read the same
+way once its host is in `OWN_HOSTS` (Dell's, `enterpriseplatform.dell.com`, since it left Workday).
 
 Three more platforms are read the same way (Nov 2026):
 
@@ -218,10 +219,28 @@ Three more platforms are read the same way (Nov 2026):
   job on both is emailed once; a site isn't read while one of your entries has its name but reads
   somewhere else, or reads the site under another name. To add one under `companies`, link its
   search page or a posting with `?icims=1` added (a company's own domain can't otherwise be told
-  from any other site). iCIMS's classic portals (`*.icims.com`, about 340 in the lists) aren't
-  read yet (see `TODO.md`).
+  from any other site).
+- **iCIMS classic portals** (`<name>.icims.com`: about 390 in the lists, like General Dynamics
+  Mission Systems, Charles Schwab, SAS, Rambus and Susquehanna; Dec 2026). A portal has no JSON
+  API, so its search page is read, card by card (title, link, place like "US-MA-Pittsfield",
+  and on some portals the posting date), whole: every page, up to 150 (most have 1-8; only two
+  have more than 150), because a job's number is given when it's created, not posted, so a new
+  posting can sit below older ones, and some portals list A-Z (Susquehanna). A posting a portal
+  no longer lists is forgotten after 60 days, as on Greenhouse; a page that can't be read (twice)
+  fails that portal's read for the run. `boards/icims.py`. A new posting whose card has no place
+  or date (Schwab, SAS, Rambus) gets them from its own page, if its title is one the boards would
+  email (a page's placeholder date, two years back, isn't taken). The portals have 16 readers of
+  their own, so reading them all (about 2,800 pages, about 2 minutes) happens alongside the other
+  boards rather than after them. A
+  portal whose company's Jibe site is read (about 36, like AMD's and Garmin's) isn't read again:
+  same postings, same numbers; a company's other portals (Lutron's student portal) are read,
+  and a posting on two of them, or on one and the Jibe site, is emailed once. One that now
+  sends visitors to a Jibe site (Bank OZK, VTG) has that site added instead; one that sends
+  them elsewhere (Atlassian's, to atlassian.com) is only noted.
 - **Rippling** (`ats.rippling.com/<board>/jobs`: about 180 boards in the lists, like Boom
-  Supersonic and Foundation Robotics), read whole each hour; `boards/rippling.py`. Rippling's
+  Supersonic and Foundation Robotics), read whole each hour; `boards/rippling.py`. A board is read
+  through the same API on api.rippling.com: ats.rippling.com, the boards' own address, has answered
+  every request with a Cloudflare bot check since December 2026. Rippling's
   list gives no posting dates, so at a board's first check the jobs the email would keep (a few
   per board) get their date from their own page, and the ones from the last 3 days are emailed;
   if a job's page errs or has no date, or a run's 2 minutes of date requests are used up, the
@@ -326,6 +345,23 @@ date), so a company's thousands of older postings don't flood your inbox but a r
 yesterday isn't missed. Boards first checked before `catch_up_days` existed are caught up the
 same way once. Each board is asked "anything changed since this version?" (its ETag), so an
 unchanged one answers with no data. A board that no longer exists is tried again a day later.
+The hour counts from when a check starts (it used to count from the run's end, so checks came
+every 90 minutes). A platform whose first 10 boards read in a check get no answer (no
+response, a server error, a page that isn't the API's, a refusal) while none of its boards
+answered is taken as down for that check: its other boards wait for the next one, so an outage
+doesn't eat the run. One of its boards is still asked every 30 seconds, and if it answers, the
+rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
+check took 16 minutes, and Workday got no time. A board that answers "not found" doesn't count
+toward the 10: it's gone, but the platform is up.
+
+An **Ashby** board whose public posting API is off ("not found") while its page,
+`jobs.ashbyhq.com/<board>`, still lists jobs (Whatnot, EvenUp, Chainlink Labs and Cherry in
+December 2026) is read through the API its page uses (`boards/ashby.py`). That API gives no
+posting dates or countries, so such a board's first check only records what it lists, the US
+filter goes by its place names, and its links are the ones the posting API would give.
+**Lever**'s API tells a company's name apart by case since December 2026 (`Nomagic`, not
+`nomagic`). A board is read in the case its links use, and one that answered "not found" in
+lower case is read in its links' case once a list links it again.
 
 Only titles containing one of `tech_titles` (software, ML, AI, infrastructure, inference,
 forward deployed, member of technical staff, research engineer/scientist, new grad, ...) are
@@ -454,7 +490,8 @@ link (an edited title or location).
 The log and `boards.md` say how many sites each run read, couldn't read, and left for the next
 run (and `boards.md`, how many runs a round of all sites takes at that pace). `boards.md` also
 marks each site not read yet ("waiting for its turn", or "couldn't be read at its last try" when
-it was tried) and each read before that couldn't be read at its last tries.
+it was tried) and each read before that couldn't be read at its last tries, with the reason the
+last try gave (a bot check, the page not loading in time, a server error...).
 Runs now take about 25-30 minutes: Workday uses what's left of each half hour (the workflow's
 safety limit is 40 minutes).
 
@@ -466,11 +503,11 @@ When a target's `url` is one of these public job-board APIs, the monitor reads i
 | Service | URL form | Optional filters in the URL |
 |---|---|---|
 | Greenhouse | `https://boards-api.greenhouse.io/v1/boards/<board>/jobs` | `departments[]=<id or name>`, `offices[]=` |
-| Ashby | `https://api.ashbyhq.com/posting-api/job-board/<board>` | `department=<name>`, `team=<name>` |
+| Ashby | `https://api.ashbyhq.com/posting-api/job-board/<board>` (its page's API when the posting API is off) | `department=<name>`, `team=<name>` |
 | Lever | `https://api.lever.co/v0/postings/<company>` | `location=`, `department=`, `team=`, `commitment=` |
 | Oracle HCM | `https://<host>.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?...finder=findReqs;siteNumber=...` | the finder's own parameters |
 | iCIMS (Jibe sites) | `https://<site>/api/jobs?page=1&limit=100&sortBy=posted_date&descending=true&internal=false` | the API's own parameters |
-| Rippling | `https://ats.rippling.com/api/v2/board/<board>/jobs?page=0&pageSize=1000&groupJobsByLocation=true` | |
+| Rippling | `https://ats.rippling.com/api/v2/board/<board>/jobs?page=0&pageSize=1000&groupJobsByLocation=true` (read at api.rippling.com) | |
 | Gem | `https://api.gem.com/job_board/v0/<board>/job_posts/` | |
 | TalentBrew (e.g. jobs.intuit.com) | `https://<site>/search-jobs/results?...&SearchResultsModuleName=Search+Results&SortCriteria=1&SortDirection=1&RecordsPerPage=50` | the search page's own filters (`FacetFilters[0].ID=...`) |
 

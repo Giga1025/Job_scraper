@@ -2,13 +2,14 @@
 run: JibeRipplingGemBoardTests in test_job_monitor.py)."""
 import sys
 import unittest
+from unittest import mock
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_DIR))
 
-from boards import gem, jibe, rippling  # noqa: E402
+from boards import ashby, gem, icims, jibe, oracle, rippling  # noqa: E402
 
 COUNTRY_NAMES = {"US": "United States", "IN": "India", "CA": "Canada", "GB": "United Kingdom", "MY": "Malaysia"}
 
@@ -267,6 +268,45 @@ class JibeTests(unittest.TestCase):
         self.assertLess(datetime.now(timezone.utc) - datetime.fromisoformat(known["a"]["read_at"]), timedelta(minutes=1))
 
 
+class AshbyPageTests(unittest.TestCase):
+    def test_a_boards_page_is_read_when_its_posting_api_is_off(self):
+        asked = []
+
+        def post(url, body):
+            asked.append((url, body))
+            return {"data": {"jobBoard": {"teams": [{"id": "t1", "name": "Eng"}], "jobPostings": [
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000001", "title": " Software  Engineer, New Grad ", "teamId": "t1",
+                 "locationName": "New York, NY", "secondaryLocations": [{"locationName": "Remote - US"}, {"locationName": "New York, NY"}]},
+                {"id": "0e7ecf76-1111-4a2b-9c3d-000000000002", "title": "Designer", "locationName": None, "secondaryLocations": None},
+                {"id": "", "title": "No id"}, {"id": "3", "title": "  "}, None]}}}
+
+        jobs = ashby.read_page("Alpaca Research", post)
+        self.assertEqual(asked[0][0], ashby.PAGE_API)
+        self.assertEqual(asked[0][1]["variables"], {"organizationHostedJobsPageName": "Alpaca Research"})
+        self.assertEqual(jobs, [
+            {"title": "Software Engineer, New Grad", "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000001",
+             "location": "New York, NY; Remote - US", "countries": []},
+            {"title": "Designer", "url": "https://jobs.ashbyhq.com/Alpaca%20Research/0e7ecf76-1111-4a2b-9c3d-000000000002",
+             "location": "", "countries": []}])
+        self.assertEqual(ashby.read_page("acme", lambda url, body: {"data": {"jobBoard": {"jobPostings": []}}}), [])
+        self.assertIsNone(ashby.read_page("gone", lambda url, body: {"data": {"jobBoard": None}}))  # (no such board)
+        # An answer that isn't the API's raises: the board is read again next time, not taken as gone.
+        for answer in (None, {"errors": [{"message": "x"}]}, {"data": None}, [], "x", {"data": {"jobBoard": {"teams": []}}}):
+            with self.assertRaises(ValueError, msg=answer):
+                ashby.read_page("acme", lambda url, body: answer)
+
+
+class OracleOwnDomainTests(unittest.TestCase):
+    def test_an_oracle_site_on_a_companys_own_domain(self):
+        # (Dell's left Workday for an Oracle site at enterpriseplatform.dell.com in Dec 2026)
+        link = "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303228"
+        self.assertEqual(oracle.site_of(link), ("enterpriseplatform.dell.com", "CX_1001"))
+        self.assertEqual(oracle.job_number(link), ("enterpriseplatform.dell.com", "303228"))
+        self.assertTrue(oracle.is_api_url(oracle.api_url("enterpriseplatform.dell.com", "CX_1001")))
+        for other in ("https://careers.example.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1", "https://dell.com/x"):
+            self.assertIsNone(oracle.site_of(other), other)
+
+
 class RipplingTests(unittest.TestCase):
     def test_links_and_the_api(self):
         api = "https://ats.rippling.com/api/v2/board/Acme-Careers/jobs?page=0&pageSize=1000&groupJobsByLocation=true"
@@ -275,6 +315,8 @@ class RipplingTests(unittest.TestCase):
                      f"https://ats.rippling.com/en-GB/Acme-Careers/jobs/{uuid}/apply", "https://ats.rippling.com/embed/Acme-Careers/jobs",
                      f"https://ATS.rippling.com/fr/Acme-Careers/jobs/{uuid}?src=x", api):
             self.assertEqual(rippling.board_of(link), "Acme-Careers", link)  # (case kept: the API needs it)
+        self.assertEqual(rippling.read_url("Acme-Careers", 2), "https://api.rippling.com/platform/api/ats/v2/board/Acme-Careers/jobs"
+                                                               "?page=2&pageSize=1000&groupJobsByLocation=true")
         for other in ("https://ats.rippling.com/", "https://ats.rippling.com/Acme/about", "https://ats.rippling.com/api/jobs",
                       f"https://example.com/Acme/jobs/{uuid}", "https://ats.rippling.com/Acme/jobs/123", None, "::"):
             self.assertIsNone(rippling.board_of(other), other)
@@ -334,6 +376,179 @@ class GemTests(unittest.TestCase):
             ("Role 3", "Philadelphia, United States", ["United States"], "2026-11-01T00:00:00+00:00"),
             ("Role 4", "Taiwan, Province of China - Remote", ["Taiwan, Province of China"], "2026-11-20T21:06:10+00:00")])
         self.assertEqual(gem.jobs_from({"not": "a list"}), [])
+
+
+def icims_card(number, title, posted=None, place="US-MA-Pittsfield", host="careers-acme.icims.com"):
+    """One job card as an iCIMS portal's search page shows it (posted: "12/11/2026 5:11 PM"; place None: no place)."""
+    date = f'<div class="col-xs-6 header right"><span title="{posted}">2 days ago</span></div>' if posted else ""
+    where = (f'<div class="iCIMS_JobHeaderTag"><dt class="iCIMS_JobHeaderField">Job Location</dt>'
+             f'<dd class="iCIMS_JobHeaderData"><span>{place}</span></dd></div>') if place else ""
+    return (f'<li class="iCIMS_JobCardItem"><div class="row">{date}<div class="col-xs-12 title">'
+            f'<a class="iCIMS_Anchor" href="https://{host}/jobs/{number}/{title.lower().replace(" ", "-")}/job?in_iframe=1">'
+            f'<h3>{title}</h3></a></div><div class="col-xs-12 additionalFields"><dl class="iCIMS_JobHeaderGroup">'
+            f'<div class="iCIMS_JobHeaderTag"><dt class="iCIMS_JobHeaderField">ID</dt><dd class="iCIMS_JobHeaderData">'
+            f'<span>2026-{number}</span></dd></div>{where}</dl></div></div></li>')
+
+
+def icims_page(*cards, next_page=None, host="careers-acme.icims.com"):
+    more = f'<a href="https://{host}/jobs/search?pr={next_page}&amp;in_iframe=1">next</a>' if next_page else ""
+    return f'<html><body><ul class="container-fluid iCIMS_JobsTable">{"".join(cards)}</ul>{more}</body></html>'
+
+
+class IcimsTests(unittest.TestCase):
+    HOST = "careers-acme.icims.com"
+
+    def setUp(self):
+        for table in (icims.MOVED, icims.CAPPED, icims.SEEN, icims.WANTED):
+            table.clear()
+        self.addCleanup(lambda: [t.clear() for t in (icims.MOVED, icims.CAPPED, icims.SEEN, icims.WANTED)])
+
+    def test_links_and_the_board(self):
+        api = "https://careers-acme.icims.com/jobs/search?ss=1&in_iframe=1"
+        self.assertEqual(icims.api_url(self.HOST), api)
+        self.assertEqual(icims.api_url(self.HOST, 2), api + "&pr=2")
+        for link in ("https://careers-acme.icims.com/jobs/72212/job?mobile=true&needsRedirect=false",
+                     "https://careers-acme.icims.com/jobs/72212/software-engineer/job", api, "https://CAREERS-acme.icims.com/jobs/intro"):
+            self.assertEqual(icims.portal_of(link), self.HOST, link)
+        for other in ("https://careers-acme.icims.com/", "https://icims.com/jobs/1/job", "https://careers.acme.com/jobs/1?icims=1", None, "::"):
+            self.assertIsNone(icims.portal_of(other), other)
+        self.assertTrue(icims.is_api_url(api))
+        self.assertFalse(icims.is_api_url("https://careers-acme.icims.com/jobs/search?ss=1"))  # (the page people see)
+        self.assertEqual(icims.page_url(api), "https://careers-acme.icims.com/jobs/search?ss=1")
+        key = ("icims", "acme", "72212")
+        for link in ("https://careers-acme.icims.com/jobs/72212/job?mobile=true&needsRedirect=false",
+                     "https://careers-acme.icims.com/jobs/72212/software-engineer/job", "https://careers-acme.icims.com/jobs/72212",
+                     "https://campus-acme.icims.com/jobs/72212/software-engineer/job"):  # (the customer's other portal: the same job)
+            self.assertEqual(icims.job_key(link), key, link)
+        self.assertEqual([icims.customer(h) for h in ("careers-vhb.icims.com", "careers2-vhb.icims.com", "careers-kimley-horn.icims.com",
+                                                      "acme.icims.com")], ["vhb", "vhb", "kimley-horn", "acme"])
+        self.assertIsNone(icims.job_key("https://careers-acme.icims.com/jobs/search?pr=1"))
+        self.assertIsNone(icims.job_key("https://careers.acme.com/jobs/72212"))
+
+    def test_a_search_page_is_read_card_by_card(self):
+        page = icims_page(icims_card(90052, "Software Engineer", "12/11/2026 5:11 PM"),
+                          icims_card(90053, "ML Engineer", place="CA-ON-Toronto | US-VA-Herndon"),
+                          icims_card(90054, "Data Engineer", place=None),
+                          icims_card(90055, "Platform Engineer", place="Remote"),
+                          icims_card(90056, "Systems Engineer", place="US-VA-Herndon | Remote"),  # (one place without a country)
+                          icims_card(1, "Elsewhere", host="careers-other.icims.com"),
+                          icims_card(90057, "Test Engineer", place="IN-Pune"),  # (a country and a city)
+                          icims_card(90060, "QA Engineer", place="CA-"),  # (a country and nothing)
+                          # (the place in the card's header; a field named for a place that isn't one)
+                          '<li class="iCIMS_JobCardItem"><div class="row"><div class="col-xs-6 header left"><span class="sr-only field-label">'
+                          'Job Locations</span><span>US-MA-Boston | CA-ON-Toronto</span></div><div class="col-xs-12 title">'
+                          '<a class="iCIMS_Anchor" href="https://careers-acme.icims.com/jobs/90058/x/job?in_iframe=1"><h3>Cloud Engineer</h3></a>'
+                          '</div><dl><div class="iCIMS_JobHeaderTag"><dt>Location Type</dt><dd><span>Hybrid</span></dd></div></dl></div></li>')
+        jobs = icims.jobs_from(page, self.HOST)
+        self.assertEqual([(j["title"], j["url"], j["location"], j["countries"], j.get("posted")) for j in jobs], [
+            ("Software Engineer", "https://careers-acme.icims.com/jobs/90052/software-engineer/job", "US-MA-Pittsfield", ["US"],
+             "2026-12-11T17:11:00+00:00"),
+            ("ML Engineer", "https://careers-acme.icims.com/jobs/90053/ml-engineer/job", "CA-ON-Toronto; US-VA-Herndon", ["CA", "US"], None),
+            ("Data Engineer", "https://careers-acme.icims.com/jobs/90054/data-engineer/job", "", [], None),
+            ("Platform Engineer", "https://careers-acme.icims.com/jobs/90055/platform-engineer/job", "Remote", [], None),
+            ("Systems Engineer", "https://careers-acme.icims.com/jobs/90056/systems-engineer/job", "US-VA-Herndon; Remote", [], None),
+            ("Test Engineer", "https://careers-acme.icims.com/jobs/90057/test-engineer/job", "IN-Pune", ["IN"], None),
+            ("QA Engineer", "https://careers-acme.icims.com/jobs/90060/qa-engineer/job", "CA-", ["CA"], None),
+            ("Cloud Engineer", "https://careers-acme.icims.com/jobs/90058/x/job", "US-MA-Boston; CA-ON-Toronto", ["US", "CA"], None)])
+        self.assertEqual(icims.jobs_from("", self.HOST), [])
+        # A portal that puts the state first ("VA-Arlington", "FL-Titusville"; no country-region-city anywhere on the page):
+        # those aren't countries, though "IN-Pune" elsewhere is one.
+        states = icims_page(icims_card(1, "Test Engineer", place="VA-Arlington"), icims_card(2, "Data Engineer", place="FL-Titusville"),
+                            icims_card(3, "ML Engineer", place="Remote"))
+        self.assertEqual([j["countries"] for j in icims.jobs_from(states, self.HOST)], [[], [], []])
+        india = icims_page(icims_card(1, "Test Engineer", place="IN-Pune"), icims_card(2, "Data Engineer", place="US-Remote"))
+        self.assertEqual([j["countries"] for j in icims.jobs_from(india, self.HOST)], [["IN"], ["US"]])
+        # (a page that declares its encoding, which lxml won't take as text)
+        declared = '<?xml version="1.0" encoding="utf-8"?>' + icims_page(icims_card(90059, "Software Engineer"))
+        self.assertEqual([j["title"] for j in icims.jobs_from(declared, self.HOST)], ["Software Engineer"])
+
+    def test_a_portal_is_read_page_by_page(self):
+        pages = {0: icims_page(*[icims_card(100 + n, f"Engineer {n}") for n in range(20)], next_page=1),
+                 1: icims_page(*[icims_card(200 + n, f"Engineer {n}") for n in range(20)], next_page=2),
+                 2: icims_page(*[icims_card(300 + n, f"Engineer {n}") for n in range(5)])}
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return pages.get(int(url.split("pr=")[1]) if "pr=" in url else 0)
+        self.assertEqual(len(icims.read_portal(self.HOST, get)), 45)
+        self.assertEqual(asked, [icims.api_url(self.HOST, n) for n in (0, 1, 2)])
+        # A page that can't be read is asked for again; one that can't be read twice fails the whole read (nothing is
+        # taken from part of one: not as gone, nor as seen at a first check).
+        failed = []
+
+        def once(url):
+            if "pr=1" in url and not failed:
+                failed.append(url)
+                return None
+            return get(url)
+        self.assertEqual(len(icims.read_portal(self.HOST, once)), 45)
+        self.assertIsNone(icims.read_portal(self.HOST, lambda u: pages[0] if "pr=" not in u else None))
+        self.assertIsNone(icims.read_portal(self.HOST, lambda u: None))
+        # A page repeating the last ends the read.
+        self.assertEqual(len(icims.read_portal(self.HOST, lambda u: pages[0])), 20)
+        # A portal listing A-Z (Susquehanna, 14 pages) is read to its last page.
+        a_z = lambda u: icims_page(*[icims_card((int(u.split("pr=")[1]) if "pr=" in u else 0) * 100 + n, "Engineer") for n in range(20)],
+                                   next_page=((int(u.split("pr=")[1]) if "pr=" in u else 0) + 1) if "pr=13" not in u else None)
+        self.assertEqual(len(icims.read_portal(self.HOST, a_z)), 280)
+        self.assertEqual(icims.CAPPED, set())
+        # At most MAX_PAGES pages: a read stopped there is noted (CAPPED).
+        endless = lambda u: icims_page(*[icims_card(int(u.split("pr=")[1]) * 100 + n if "pr=" in u else n, "Engineer")
+                                         for n in range(20)], next_page=(int(u.split("pr=")[1]) + 1) if "pr=" in u else 1)
+        with mock.patch.object(icims, "MAX_PAGES", 4):
+            self.assertEqual(len(icims.read_portal(self.HOST, endless)), 80)
+        self.assertEqual(icims.CAPPED, {self.HOST})
+
+    def test_a_portal_that_moved_is_noted(self):
+        stub = "<html><script>location.href = 'https:\\/\\/careers.acme.com\\/careers-home\\/jobs';</script></html>"
+        self.assertEqual(icims.read_portal(self.HOST, lambda u: stub), [])
+        self.assertEqual(icims.MOVED, {self.HOST: "https://careers.acme.com/careers-home/jobs"})
+        self.assertIsNone(icims.moved_to(icims_page(icims_card(1, "Engineer")), self.HOST))  # (a real page)
+        # (nor is a whole page that only has such a line somewhere: a sign-in button, say)
+        full = icims_page(*[icims_card(n, "Engineer") for n in range(5)]) + "<script>function signIn() { location.href = 'https://login.acme.com/'; }</script>"
+        self.assertIsNone(icims.moved_to(full, self.HOST))
+        self.assertEqual(len(icims.read_portal(self.HOST, lambda u: full)), 5)
+        self.assertIsNone(icims.moved_to("<script>location.href = '/jobs/intro';</script>", self.HOST))
+
+    def test_a_new_posting_lacking_a_place_or_date_gets_them_from_its_page(self):
+        when = (datetime.now(timezone.utc) - timedelta(days=3)).replace(microsecond=0)
+        detail = ('<script type="application/ld+json">{"@type": "JobPosting", "title": "x", "datePosted": "%s", '
+                  '"jobLocation": [{"@type": "Place", "address": {"addressCountry": "IN", "addressLocality": "Pune", "addressRegion": "MH"}}]}'
+                  '</script>') % when.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        page = icims_page(icims_card(1, "Software Engineer", place=None), icims_card(2, "Data Engineer", place=None),
+                          icims_card(3, "Office Manager", place=None), icims_card(4, "ML Engineer"))
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return detail if "/jobs/" in url and "search" not in url else page
+        icims.SEEN[self.HOST] = {"https://careers-acme.icims.com/jobs/2/data-engineer/job"}  # (recorded before: not new)
+        icims.WANTED[self.HOST] = lambda job: "Engineer" in job["title"]
+        jobs = {j["title"]: j for j in icims.read_portal(self.HOST, get)}
+        self.assertEqual((jobs["Software Engineer"]["countries"], jobs["Software Engineer"]["location"], jobs["Software Engineer"]["posted"]),
+                         (["IN"], "Pune, MH, IN", when.isoformat()))
+        self.assertEqual([u for u in asked if "search" not in u],  # (the highest job numbers first; 4: no date on its card)
+                         ["https://careers-acme.icims.com/jobs/4/ml-engineer/job?in_iframe=1",
+                          "https://careers-acme.icims.com/jobs/1/software-engineer/job?in_iframe=1"])
+        self.assertEqual(jobs["ML Engineer"]["countries"], ["US"])  # (its card's place stays)
+        self.assertEqual(jobs["Data Engineer"]["countries"], [])
+        # A posting's page that doesn't answer is asked for once more.
+        failed = set()
+
+        def flaky(url):
+            if "search" not in url and url not in failed:
+                failed.add(url)
+                return None
+            return get(url)
+        jobs = {j["title"]: j for j in icims.read_portal(self.HOST, flaky)}
+        self.assertEqual(jobs["Software Engineer"]["countries"], ["IN"])
+        self.assertEqual(icims.details("<html></html>"), {})
+        # A page without a real date gives iCIMS's placeholder, now minus two years, and one without a real country
+        # "UNAVAILABLE": neither is taken (the posting isn't old, nor outside the US).
+        placeholder = ('<script type="application/ld+json">{"@type": "JobPosting", "datePosted": "%s", "jobLocation": [{"address": '
+                       '{"addressCountry": "UNAVAILABLE", "addressLocality": "Boston", "addressRegion": "UNAVAILABLE"}}]}</script>'
+                       % (datetime.now(timezone.utc) - timedelta(days=730)).isoformat())
+        self.assertEqual(icims.details(placeholder), {"location": "Boston"})
 
 
 if __name__ == "__main__":

@@ -287,11 +287,6 @@
       "mode": "api"
     },
     {
-      "name": "xAI (Grok)",
-      "url": "https://boards-api.greenhouse.io/v1/boards/xai/jobs",
-      "mode": "api"
-    },
-    {
       "name": "Databricks",
       "url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
       "mode": "browser",
@@ -360,14 +355,7 @@
       "mode": "eightfold"
     },
     {
-      "name": "Uber",
-      "url": "https://jobs.uber.com/en/jobs/?team=University&countries=United+States&pagesize=100",
-      "mode": "browser",
-      "wait_for": "a[href^='/en/jobs/'][href$='/']:not([href='/en/jobs/']):not([href*='saved-jobs'])",
-      "link_selector": "a[href^='/en/jobs/'][href$='/']:not([href='/en/jobs/']):not([href*='saved-jobs'])"
-    },
-    {
-      "_note": "All of Uber's US openings (the entry above is only its University team; 500 per page shows all ~400). Same name, so a posting both list is emailed once.",
+      "_note": "All of Uber's US openings, University roles included (500 per page shows all ~400). Its Oracle site is also read among the company boards; a posting on both is emailed once (FRONT_ENDS in boards/oracle.py).",
       "name": "Uber",
       "url": "https://jobs.uber.com/en/jobs/?countries=United+States&pagesize=500",
       "mode": "browser",

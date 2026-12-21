@@ -12,24 +12,46 @@ Jobright aren't needed.
       Jibe sites count a posting seen for the first time as new only if it went up in the last 7
       days (`_new_within_days`); check the emails for old Oracle postings, and give Oracle the
       same rule if they show up.
-- [ ] **iCIMS classic portals** (`*.icims.com`, about 340 in the lists, like Bank OZK's): no JSON
-      API; read the portal's search page (`/jobs/search?ss=1&in_iframe=1`, newest first) and the
-      JSON-LD on each new posting's page, in `boards/icims.py`. A portal whose company also has a
-      Jibe site is already covered (its postings have the same numbers).
+- [x] **iCIMS classic portals** (Dec 2026): about 390 portals the lists link (General Dynamics
+      Mission Systems, Charles Schwab, SAS, Rambus...), read whole from their search pages, with a
+      new posting's place and date from its own page where its card lacks them (`boards/icims.py`).
+      About 36 are covered by their company's Jibe site and skipped; Bank OZK's and VTG's portals
+      now lead to Jibe sites, which are added instead.
+- [ ] **Portals that lead elsewhere**: Atlassian's iCIMS portals now send visitors to
+      atlassian.com/company/careers (not a platform read here); find how that page lists jobs.
 - [x] **Workday**: about 37% of the lists' postings (about 1,340 company sites: about 640 from the
       new-grad lists, about 700 more from the internship list). Read through the headless browser
       when Workday refuses plain requests from GitHub's machines (since Nov 16), a few minutes per
       run, in turns (the rest of each run: about 240 sites, each about every 3 hours); your NVIDIA, Salesforce, Circle and Intel
       entries too.
-- [ ] **Workday, after the first days**: check in the run logs and `boards.md` that sites are read
-      on GitHub (not skipped as bot checks), how often each comes round, and how much `state.json`
-      grows (see "State size" below); adjust
-      `workday_minutes_per_run` to match (whatever it says, no Workday site is started after a
-      run's 24th minute, so runs end before the next one is due; the workflow's limit is 40).
+- [x] **Workday, after the first days** (checked Dec 2026): sites are read on GitHub through the
+      browser, about 430-480 a run of about 1,810 (each about every 2 hours), with few skipped.
 
 ## More companies
-- [ ] **Boards gone (404)**: 56 Greenhouse, Ashby and Lever boards no longer exist (Nov 19: 20, 19
-      and 17). Find where those companies moved and add their new boards.
+- [x] **Boards gone (404)** (Dec 2026): of about 150 companies whose boards answered "not found"
+      or couldn't be read, about 40 moved to boards not checked yet (added under `companies` in
+      `targets/startups.json`: Thoughtworks, MaintainX, Marqeta, LiveRamp, Harness, Spring Health
+      for Alma, SonarSource for Gitar...). About 30 are read again without that: Lever boards whose
+      names have capitals (Nomagic, CesiumAstro, Aprio...), Ashby boards with the posting API off
+      (Whatnot, EvenUp...). About 10 are gone for good.
+- [ ] **Platforms not read yet**: about 20 companies moved to platforms the monitor doesn't read
+      (Teamtailor, BambooHR, Pinpoint, Breezy, Kula, Avature, Darwinbox...): 3Pillar Global,
+      60 Decibels, AI Fund, Apera, Atlas Energy, Autoroboto, AvicenaTech, Buyers Edge, Everstream,
+      Fundamental Research Labs, Hankook, Latitude, Lindy, SHEIN, Sennos, Shyft, ThreatLocker,
+      Transcarent, Trio, eternal.ag. Worth a module only if a platform gathers several more.
+- [ ] **Workday sites that moved** (Dec 2026): Workday is moving companies to new data centers
+      (wd5 -> wd115 or wd504, wd1 -> wd115, wd3 -> wd116 or wd502), and the old address then answers
+      a server error. Of about 50 sites failing for weeks, about 25 had moved (added under
+      `companies`, or already read at the new address through the lists); some left Workday
+      (Dell for Oracle, ThoughtSpot and 23andMe for Rippling; Northrop Grumman for Eightfold, Gensler
+      for Avature, not read here); about 12 answer at the same address from elsewhere and fail on
+      GitHub for another reason, which `boards.md` now names for each site. Next: when a site
+      answers a server error, try its tenant and site on the other data centers through the browser
+      (a few a run) and follow it.
+- [ ] **iCIMS outage** (from Dec 17, 2026): every Jibe site and classic portal times out or shows
+      a maintenance page (status.icims.com too). A check now leaves a platform whose first 10
+      boards don't answer for the next check. Once iCIMS is back, confirm the sites read again:
+      each Jibe site catches up from before its last good read.
 - [ ] **All of Workable**: its hourly file (already read in full) has every Workable company, about
       5,300. Watch them all, with a block list of staffing and gig companies (about 2 real extra
       roles a day, about 10 junk ones before the block list).
@@ -47,8 +69,8 @@ Jobright aren't needed.
 - [x] **Rippling and Gem** (Nov 2026): about 180 Rippling boards the lists link, and Gem boards
       (Nuvo, Casap, 43North's companies, Albacore), read whole each hour (`boards/rippling.py`, `boards/gem.py`).
 - [ ] **Other job sites the lists link**: TikTok/ByteDance, Jobvite, BambooHR.
-- [ ] **Companies on job sites not read yet** (Nov 2026, from a list of companies to cover): iCIMS
-      classic portals (Bank OZK: see above), JazzHR (H2O.ai, SWJ Technology), Dayforce
+- [ ] **Companies on job sites not read yet** (Nov 2026, from a list of companies to cover):
+      JazzHR (H2O.ai, SWJ Technology), Dayforce
       (Interactive Brokers, Ultimus), Avature (Koch / Molex), SuccessFactors / Eightfold (NetApp),
       Recruitee (Aikido Security), Paylocity, UltiPro (Salk Institute), RippleHire (UST), and own
       sites (TCS, Mphasis, FullStack). JazzHR and Recruitee have public job APIs.
@@ -76,16 +98,13 @@ Jobright aren't needed.
       A posting that was emailed to you is never forgotten (about 1%), so a reopened one isn't
       emailed twice. The file is also written without indentation (22.6 MB -> 18.5 MB, same
       content), and each run logs its size ("Saved state.json: ... MB") so growth can be watched.
-- [ ] **Check the size after late January 2027**: nothing is forgotten before about Jan 19 (the
-      postings already closed all got the first day's date), so until then the boards still grow
-      about 0.13 MB a day; then they should level off at about 13-16 MB. If the whole file still
-      heads for 50 MB, in this order:
-      1. Workday sites: each keeps up to 100 postings not emailed plus 100 emailed, about 140
-         bytes each (long links): 49 MB if all ~1,770 sites filled both (about 25 MB likelier).
-         Store a short key (tenant + job number) instead of the whole link, or keep fewer.
-      2. Save the state compressed (state.json.gz: 18 MB -> about 3 MB). The workflow's save step
-         and the loader both change, with a fallback to read the old file once.
-      3. Split the state into several files (one per platform), each well under the limits.
+- [x] **Saved compressed** (Dec 2026): it reached 47 MB (Workday and Oracle records, about +1 MB
+      a day); the workflow now keeps `state.json.gz` on the branch (41 MB -> about 6 MB, growing
+      about 0.15 MB a day), loading an old plain `state.json` once.
+- [ ] **Check the size after late January 2027** (closed board postings are forgotten from about
+      Jan 19). If `state.json.gz` ever heads for 50 MB: store Workday postings by a short key
+      (tenant + job number) instead of the whole link, or keep fewer per site; or split the state
+      into one file per platform.
 - [ ] SmartRecruiters boards still keep up to 1,000 postings each (0.8 MB today): only their
       newest pages are read, so a posting missing there may still be open and isn't forgotten.
 
@@ -102,5 +121,8 @@ Jobright aren't needed.
       days); a warning that's often wrong gets ignored.
 
 ## Housekeeping
-- [ ] Delete the stale `state.json` on `main` (the state lives on the `monitor-state` branch).
-- [ ] Delete the old log of workflow run 37739926237.
+- [x] Deleted the stale `state.json` on `main` and the old log of workflow run 37739926237 (Dec 2026).
+- [x] Your entries (Dec 2026): xAI's Greenhouse board is gone; its roles are on SpaceX's board now
+      (already checked hourly among the company boards), so the xAI entry is removed. The Uber
+      University entry is removed: the all-US Uber entry lists the same roles, and Uber's Oracle
+      site is read among the boards too.
