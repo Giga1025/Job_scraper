@@ -351,9 +351,11 @@ response, a server error, a page that isn't the API's, a refusal) while none of 
 answered is taken as down for that check: its other boards wait for the next one, so an outage
 doesn't eat the run. One of its boards is still asked every 30 seconds, and if it answers, the
 rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
-check took 16 minutes, and Workday got no time. A board that answers "not found" doesn't count
-toward the 10: it's gone, but the platform is up. Nor does "too many requests": the platform is
-up, just asked too fast.
+check took 16 minutes, and Workday got no time. A board that answers "not found" counts neither
+way: it's gone, and says nothing of its platform (a Jibe site's "not found" can come from its
+company's own server; on December 22, 2026 one kept Jibe's outage from being seen, and a check
+waited out 23 minutes of timeouts). Nor does "too many requests" count toward the 10: the platform
+is up, just asked too fast.
 
 **Greenhouse** refuses a runner that asks too fast. Once the rule above stopped the Jibe sites'
 timeouts from slowing the check (December 21, 2026), its ~1,200 boards went out 5 to 8 a second
@@ -375,6 +377,9 @@ than the check has taken so far (a run reading a few new boards doesn't wait a m
   the first 10 boards asked again get none, the platform's other boards wait for the next check.
   A platform that answered once but times out everywhere else costs the run 10 more timeouts,
   not hundreds, and a Greenhouse still refusing costs 10 requests, not 1,200.
+- Nothing is asked again after a check that took over 10 minutes: one that slow waited out an
+  outage's timeouts, and the run needs the rest (Workday reads in what's left, and a run that
+  reaches GitHub's 40-minute limit is cut off before it saves anything).
 
 The log says why boards couldn't be read, by platform and answer (`Not read, by answer:
 Greenhouse 429 x19 (Retry-After: 60)`).

@@ -1553,6 +1553,7 @@ GREENHOUSE_PER_SECOND = 4.0
 # long after its platform's last such answer (never longer than the check has taken so far), unless its platform is
 # still taken as down; asking again, BOARD_OUTAGE_AFTER more with no answer take the platform as down (fetch_boards).
 BOARD_RETRY_PAUSE_SECONDS = 60
+BOARD_RETRY_WITHIN_MINUTES = 10  # (not after a check that took longer: it waited out an outage's timeouts)
 ICIMS_WORKERS = 16          # iCIMS portals (each on its own host, read page by page: up to 150 pages) get readers of their own, alongside the rest
 SMARTRECRUITERS_DELAY_SECONDS = 1.0
 SMARTRECRUITERS_MAX_PAGES = 3          # more than one page only while a full page is all from the last few days
@@ -1820,7 +1821,8 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
     other boards are "failed" without being asked, so an outage doesn't eat the run; one is still
     asked every BOARD_OUTAGE_PROBE_SECONDS, and if it answers, the platform's boards are read again
     (a few seconds of server errors at the start of a check don't skip a whole platform). "Too many
-    requests" isn't "no answer" there: the platform is up, asked too fast.
+    requests" isn't "no answer" there: the platform is up, asked too fast. Nor is "not found" either
+    way: a board gone says nothing of its platform.
 
     Then the boards that got no answer or a refusal ("too many requests" too), and those not asked
     while their platform was down, are asked once more, BOARD_RETRY_PAUSE_SECONDS after their
@@ -1828,8 +1830,9 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
     down: one whose readers left all its boards unasked at once (paced readers do) is asked once
     first, and is read if it answers. Asking again, the rule starts afresh, "too many requests"
     counting as no answer: a platform whose first BOARD_OUTAGE_AFTER boards asked again get none
-    is taken as down again, and the rest wait for the next check. Why boards couldn't be read is
-    logged, by platform and answer."""
+    is taken as down again, and the rest wait for the next check. Nothing is asked again after a
+    check that took over BOARD_RETRY_WITHIN_MINUTES (it waited out an outage's timeouts). Why boards
+    couldn't be read is logged, by platform and answer."""
     started = time.monotonic()
     throttled: set = set()
     lock = threading.Lock()
@@ -1877,6 +1880,9 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
         status = result[3]
         with lock:
             not_asked.pop(board["url"], None)
+            if result[0] == "missing":  # (a board gone says nothing of its platform: a Jibe site's "not found" can be its
+                why.pop(board["url"], None)  # company's own server; one answering it, Dec 22, 2026, kept Jibe's outage from
+                return result[:3]            # being seen, and the check waited out 23 minutes of its timeouts)
             if result[0] != "failed":
                 why.pop(board["url"], None)
                 answered.add(platform)
@@ -1964,11 +1970,13 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
         log.warning(f"  [boards] SmartRecruiters answered \"too many requests\" or refused; the rest of its "
                     f"boards wait for the next check.")
 
+    # A check that took this long waited out an outage's timeouts: nothing more, the run needs the rest (Workday's).
+    taken = (time.monotonic() - started) / 60
     # A platform still taken as down, not asked since (its paced readers left all its boards at once, with none left to
     # see if it's back: a few seconds of errors at the start of a check would skip Greenhouse for the hour): one of its
     # boards is asked now.
     probes = []
-    for platform in list(down):
+    for platform in [] if taken > BOARD_RETRY_WITHIN_MINUTES else list(down):
         if time.monotonic() - probed[platform] >= BOARD_OUTAGE_PROBE_SECONDS:
             board = next((b for u, b in not_asked.items() if _board_platform(u) == platform), None)
             if board:
@@ -1984,6 +1992,10 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
              and _board_platform(b["url"]) not in down and _board_platform(b["url"]) not in throttled
              and (b["url"] in not_asked or (b["url"] in why and to_ask_again(why[b["url"]])))]
     again.sort(key=lambda b: b["url"] not in not_asked)  # (those not asked yet first: the others had their turn)
+    if again and taken > BOARD_RETRY_WITHIN_MINUTES:
+        log.info(f"  [boards] {len(again)} board(s) got no answer or a refusal; not asked again: the check took "
+                 f"{taken:.0f} minutes (more than {BOARD_RETRY_WITHIN_MINUTES}), the run needs the rest.")
+        again = []
     if again:
         platforms = {_board_platform(b["url"]) for b in again}
         latest = max((last_refused[p] for p in platforms if p in last_refused), default=None)

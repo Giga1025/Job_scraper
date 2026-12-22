@@ -2899,6 +2899,53 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertEqual([results[b["url"]][0] for b in boards[:3]], ["ok"] * 3)
         self.assertTrue(all(s < 1 for s in slept), slept)
 
+    def test_a_board_not_found_doesnt_say_its_platform_is_up(self):
+        # (Dec 22, 2026: a Jibe site gone, "not found" from its company's own server, came before the 10th of the iCIMS
+        # sites waiting out their timeouts; taken as an answer, it kept Jibe from being taken as down, and the check
+        # waited out 23 minutes of timeouts)
+        self.patch(jm, "BOARD_WORKERS", 1)  # (one at a time: the order is the boards')
+        sites = [{"url": jm.jibe.api_url(f"careers.site{n:02}.com"), "name": f"Site {n:02}"} for n in range(15)]
+        asked = []
+
+        def get(url, params=None, headers=None, timeout=None):
+            host = jm.urlparse(url).netloc
+            asked.append(host)
+            if host == "careers.site00.com":
+                return FakeResponse("", 404)
+            raise jm.requests.ConnectionError("Connection timed out")
+        self.patch(jm.requests, "get", get)
+        with self.assertLogs(jm.log, level="WARNING") as logs:
+            results = jm.fetch_boards(sites, {})
+        self.assertEqual(results[sites[0]["url"]][0], "missing")
+        self.assertEqual({results[s["url"]][0] for s in sites[1:]}, {"failed"})
+        self.assertEqual(set(asked), {f"careers.site{n:02}.com" for n in range(1 + jm.BOARD_OUTAGE_AFTER)})
+        self.assertTrue(any("iCIMS (Jibe): the first 10 boards read this run got no answer" in m for m in logs.output))
+
+    def test_nothing_is_asked_again_after_a_check_that_took_long(self):
+        # (a check that slow waited out an outage's timeouts: asking again would leave Workday less still, and the run
+        # can hit its time limit before saving anything)
+        self.patch(jm, "BOARD_RETRY_WITHIN_MINUTES", 0)
+        boards = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(3)]
+        asked = []
+        self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: (
+            asked.append(url), FakeResponse("", 429) if asked.count(url) == 1 else FakeResponse(gh_board((1, "Software Engineer"))))[1])
+        with self.assertLogs(jm.log, level="INFO") as logs:
+            results = jm.fetch_boards(boards, {})
+        self.assertEqual({r[0] for r in results.values()}, {"failed"})
+        self.assertEqual(len(asked), 3)
+        self.assertTrue(any("3 board(s) got no answer or a refusal; not asked again: the check took" in m for m in logs.output))
+        # Nor is a platform still taken as down asked once more to see if it's back.
+        self.patch(jm, "GREENHOUSE_WORKERS", 1)
+        self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 0.05)
+        boards = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(15)]
+        slow = {"url": "https://api.ashbyhq.com/posting-api/job-board/slow", "name": "Slow"}
+        asked.clear()
+        self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: (
+            jm.time.sleep(0.15), FakeResponse(json.dumps({"jobs": []})))[1] if "ashbyhq" in url else (asked.append(url), FakeResponse("", 503))[1])
+        with self.assertLogs(jm.log, level="WARNING"):
+            jm.fetch_boards(boards + [slow], {})
+        self.assertEqual(len(asked), jm.BOARD_OUTAGE_AFTER)
+
     def test_a_platform_still_refusing_when_asked_again_is_left_for_the_next_check(self):
         # (asking again, "too many requests" counts as no answer: 10 more refusals and the rest wait, not 1,200 more)
         self.patch(jm, "GREENHOUSE_WORKERS", 1)  # (one at a time: the order is the boards')
