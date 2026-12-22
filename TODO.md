@@ -52,6 +52,11 @@ Jobright aren't needed.
       a maintenance page (status.icims.com too). A check now leaves a platform whose first 10
       boards don't answer for the next check. Once iCIMS is back, confirm the sites read again:
       each Jibe site catches up from before its last good read.
+- [ ] **A time limit for the board check**: it has none of its own. A platform with one board
+      answering and the rest waiting out timeouts (Jibe with one healthy site) still makes the
+      check take 20 minutes or more, leaving Workday nothing and nearing GitHub's 40-minute limit
+      (a run cut off saves nothing). Next: stop asking after about 12 minutes; what's left is
+      "failed", read next check.
 - [ ] **All of Workable**: its hourly file (already read in full) has every Workable company, about
       5,300. Watch them all, with a block list of staffing and gig companies (about 2 real extra
       roles a day, about 10 junk ones before the block list).
