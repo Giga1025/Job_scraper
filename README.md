@@ -352,7 +352,32 @@ answered is taken as down for that check: its other boards wait for the next one
 doesn't eat the run. One of its boards is still asked every 30 seconds, and if it answers, the
 rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
 check took 16 minutes, and Workday got no time. A board that answers "not found" doesn't count
-toward the 10: it's gone, but the platform is up.
+toward the 10: it's gone, but the platform is up. Nor does "too many requests": the platform is
+up, just asked too fast.
+
+**Greenhouse** refuses a runner that asks too fast. Once the rule above stopped the Jibe sites'
+timeouts from slowing the check (December 21, 2026), its ~1,200 boards went out 5 to 8 a second
+instead of 1.3, and 19 to 170 of them a check were refused, the rest of the check's in a block.
+Its boards now have 4 readers of their own, asking at most 4 boards a second: about 5 minutes
+for all of them, about as long as the check takes anyway.
+
+At the end of the check, a board that got no answer or a refusal ("too many requests" included)
+is asked once more, as are a platform's boards not asked while it was taken as down, the latter
+first. This happens 60 seconds after that platform's last such answer, and never waits longer
+than the check has taken so far (a run reading a few new boards doesn't wait a minute).
+
+- A platform still taken as down isn't asked again. Paced readers (Greenhouse, Lever,
+  SmartRecruiters, iCIMS portals) leave all of a down platform's boards at once, so none is left
+  to see whether it's back; one of its boards is asked first, and if it answers, the platform is
+  read after all. Otherwise a few seconds of Greenhouse errors at the start of a check would skip
+  all of it for the hour.
+- Asking again, the 10-board rule starts afresh, and "too many requests" counts as no answer: if
+  the first 10 boards asked again get none, the platform's other boards wait for the next check.
+  A platform that answered once but times out everywhere else costs the run 10 more timeouts,
+  not hundreds, and a Greenhouse still refusing costs 10 requests, not 1,200.
+
+The log says why boards couldn't be read, by platform and answer (`Not read, by answer:
+Greenhouse 429 x19 (Retry-After: 60)`).
 
 An **Ashby** board whose public posting API is off ("not found") while its page,
 `jobs.ashbyhq.com/<board>`, still lists jobs (Whatnot, EvenUp, Chainlink Labs and Cherry in
