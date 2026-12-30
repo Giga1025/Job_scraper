@@ -2777,12 +2777,22 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertEqual([results[s["url"]][0] for s in sites[jm.BOARD_OUTAGE_AFTER:]], ["ok"] * (25 - jm.BOARD_OUTAGE_AFTER))
         self.patch(jm, "BOARD_OUTAGE_PROBE_SECONDS", 3600)
         answering.clear()
-        # A board that answers before then: the platform is up, so each of its boards is asked.
+        # A board that answers before then: 10 more with no answer for each that answers. (Dec 30, 2026: the one Jibe
+        # site still up, asked early in a check's new order, kept Jibe's outage from being seen, and the check waited out
+        # 100 timeouts.)
         asked.clear()
         answering.add("careers.site0.com")
+        with self.assertLogs(jm.log, level="WARNING") as logs:
+            results = jm.fetch_boards(sites, {})
+        self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 1 + 2 * jm.BOARD_OUTAGE_AFTER)
+        self.assertEqual(results[sites[0]["url"]][0], "ok")
+        self.assertTrue(any("iCIMS (Jibe): 20 boards read this run got no answer and 1 answered (last: " in m for m in logs.output))
+        # Two that answer: 30 (here, more than there are), so each of its boards is asked.
+        asked.clear()
+        answering.add("careers.site1.com")
         results = jm.fetch_boards(sites, {})
         self.assertEqual(len({jm.urlparse(u).netloc for u in asked}), 25)
-        self.assertEqual(results[sites[0]["url"]][0], "ok")
+        self.assertEqual([results[s["url"]][0] for s in sites[:2]], ["ok", "ok"])
         # Nor does "not found" count as no answer (the board is gone, not the platform).
         asked.clear()
         answering.clear()

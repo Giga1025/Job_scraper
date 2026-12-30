@@ -346,10 +346,12 @@ yesterday isn't missed. Boards first checked before `catch_up_days` existed are 
 same way once. Each board is asked "anything changed since this version?" (its ETag), so an
 unchanged one answers with no data. A board that no longer exists is tried again a day later.
 The hour counts from when a check starts (it used to count from the run's end, so checks came
-every 90 minutes). A platform whose first 10 boards read in a check get no answer (no
-response, a server error, a page that isn't the API's, a refusal) while none of its boards
-answered is taken as down for that check: its other boards wait for the next one, so an outage
-doesn't eat the run. One of its boards is still asked every 30 seconds, and if it answers, the
+every 90 minutes). A platform 10 of whose boards read in a check get no answer (no response, a
+server error, a page that isn't the API's, a refusal), and 10 more for each of its boards that
+answered (10 with none answering, 20 with one), is taken as down for that check: its other
+boards wait for the next one, so an outage doesn't eat the run. (It used to be "the first 10,
+while none answered": on December 30, 2026 the one Jibe site still up was asked early in a
+check, so Jibe was never taken as down, and the check waited out 100 timeouts, 21 minutes.) One of its boards is still asked every 30 seconds, and if it answers, the
 rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
 check took 16 minutes, and Workday got no time. A board that answers "not found" counts neither
 way: it's gone, and says nothing of its platform (a Jibe site's "not found" can come from its
@@ -384,9 +386,9 @@ than the check has taken so far (a run reading a few new boards doesn't wait a m
   read after all. Otherwise a few seconds of Greenhouse errors at the start of a check would skip
   all of it for the hour.
 - Asking again, the 10-board rule starts afresh, and "too many requests" counts as no answer: if
-  the first 10 boards asked again get none, the platform's other boards wait for the next check.
-  A platform that answered once but times out everywhere else costs the run 10 more timeouts,
-  not hundreds, and a Greenhouse still refusing costs 10 requests, not 1,200.
+  the first 10 boards asked again get none (20 if one answers), the platform's other boards wait
+  for the next check. A platform that answered once but times out everywhere else costs the run
+  20 more timeouts, not hundreds, and a Greenhouse still refusing costs 10 requests, not 1,200.
 - Nothing is asked again after a check that took over 10 minutes: one that slow waited out an
   outage's timeouts, and the run needs the rest (Workday reads in what's left, and a run that
   reaches GitHub's 40-minute limit is cut off before it saves anything).
