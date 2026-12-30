@@ -2815,12 +2815,31 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
                          {**{name: "failed" for name in answers}, "gone": "missing", "fine": "ok"})
         # No connection, a timeout, a server error; not a refusal, a page that isn't the API's or a board gone.
         self.assertEqual(unreachable, {sites[name]["url"] for name in ("conn", "slow", "late", "busy")})
-        # And the boards not asked while their platform was taken as down.
+        # And the boards not asked while their platform was taken as down, if those asked mostly couldn't reach it.
         many = [{"url": jm.jibe.api_url(f"careers.site{n}.com"), "name": f"Site {n}"} for n in range(14)]
         unreachable = set()
         results = jm.fetch_boards(many, {}, unreachable)
         self.assertEqual(unreachable, {b["url"] for b in many})
         self.assertEqual(jm.fetch_boards(many[:1], {})[many[0]["url"]][0], "failed")  # (nothing asked for: nothing noted)
+        answers.update(site1=FakeResponse("", 403), site2=FakeResponse("<html>Sign in</html>"))  # (a few others: still down)
+        unreachable = set()
+        jm.fetch_boards(many, {}, unreachable)
+        self.assertEqual(unreachable, {b["url"] for b in many} - {many[1]["url"], many[2]["url"]})
+        # Not when it was taken as down for refusals, or pages that aren't its API's: those may be a change here.
+        for answer in (FakeResponse("", 403), FakeResponse("<html>Sign in</html>")):
+            self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None, answer=answer: answer)
+            unreachable = set()
+            results = jm.fetch_boards(many, {}, unreachable)
+            self.assertEqual({r[0] for r in results.values()}, {"failed"})
+            self.assertEqual(unreachable, set())
+        # Nor for "too many requests" (in the second pass, it counts toward taking Greenhouse as down).
+        greenhouse = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(14)]
+        self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: FakeResponse("", 429))
+        unreachable = set()
+        with self.assertLogs(jm.log, level="WARNING") as logs:
+            jm.fetch_boards(greenhouse, {}, unreachable)
+        self.assertTrue(any("the first 10 boards asked again got no answer (last: 429)" in m for m in logs.output))
+        self.assertEqual(unreachable, set())
 
     def test_the_boards_are_asked_in_a_new_order_each_check(self):
         # (iCIMS said it would bring its sites back in waves: while it's taken as down, other portals are tried each check)
@@ -3427,8 +3446,15 @@ class IcimsPortalTests(MonitorTestCase):
         info = next(iter(meta["known"].values()))
         jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("failed", None, None)})
         self.assertNotIn("read_at", info)
+        self.assertIn("failed_at", info)  # (its last check couldn't read it: not put first for its size, _run)
+        info["failed_at"] = "2026-12-20T00:00:00+00:00"
+        jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("failed", None, None)})
+        self.assertEqual(info["failed_at"], "2026-12-20T00:00:00+00:00")  # (since the first)
+        jm._note_portal_reads(meta["known"], {})
+        self.assertIn("failed_at", info)  # (not checked this run: as it was)
         jm._note_portal_reads(meta["known"], {ACME_PORTAL_API: ("ok", [], None)})
         self.assertIn("read_at", info)
+        self.assertNotIn("failed_at", info)
         self.assertEqual(rules()["_new_within_days"], 7.0)
         info["read_at"] = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat(timespec="seconds")
         self.assertAlmostEqual(rules()["_new_within_days"], 11.0, places=2)
@@ -4008,12 +4034,12 @@ class SourceAlarmTests(unittest.TestCase):
                 "jibe": {"ok": 0, "unchanged": 0, "missing": 2, "failed": 127, "unreachable": 123}}
         found = self.alarms(source_record(runs=[run_at(h, boards=down) for h in (3, 2, 1)]))
         self.assertEqual(found, [
-            "iCIMS: 353 of its 353 company boards got no answer at all (no connection, a timeout or a server error), and as "
-            "many in each of the last 3 checks: it looks down itself, an outage on its side rather than a change in how it's "
-            "read; its boards are read again once it answers",
-            "iCIMS (Jibe): 123 of its 129 company boards got no answer at all (no connection, a timeout or a server error), and "
-            "as many in each of the last 3 checks: it looks down itself, an outage on its side rather than a change in how "
-            "it's read; its boards are read again once it answers"])
+            "iCIMS: 353 of its 353 company boards got no answer (no connection, a timeout or a server error) or weren't asked "
+            "once it seemed down, and as many in each of the last 3 checks: it looks down itself, an outage on its side rather "
+            "than a change in how it's read; its boards are read again once it answers",
+            "iCIMS (Jibe): 123 of its 129 company boards got no answer (no connection, a timeout or a server error) or weren't "
+            "asked once it seemed down, and as many in each of the last 3 checks: it looks down itself, an outage on its side "
+            "rather than a change in how it's read; its boards are read again once it answers"])
         # Not when, in one of the checks, fewer than half got no answer at all (or it was noted before this was counted).
         mixed = {"icims": {**down["icims"], "unreachable": 100}}
         before = {"icims": {k: n for k, n in down["icims"].items() if k != "unreachable"}}
@@ -4500,11 +4526,12 @@ class BoardTests(MonitorTestCase):
         record = next(iter(self.saved_state()[jm.SOURCES_KEY].values()))
         self.assertEqual(record["runs"][-1]["boards"]["lever"], {"ok": 0, "unchanged": 0, "missing": 0, "failed": 12, "unreachable": 12})
         warning = next(line for line in logs.output if "[sources]" in line)
-        self.assertIn("Lever (12 of its 12 company boards got no answer at all (no connection, a timeout or a server error), "
-                      "and as many in each of the last 3 checks: it looks down itself", warning)
+        self.assertIn("Lever (12 of its 12 company boards got no answer (no connection, a timeout or a server error) or "
+                      "weren't asked once it seemed down, and as many in each of the last 3 checks: it looks down itself", warning)
 
-    def test_a_check_asks_the_boards_in_a_new_order_but_the_biggest_icims_portals_first(self):
-        # (a new order each check: _board_order; an iCIMS portal, read page by page, mustn't be left to the end)
+    def test_a_check_asks_the_boards_in_a_new_order_but_the_biggest_icims_portals_its_last_check_read_first(self):
+        # (a new order each check: _board_order; an iCIMS portal, read page by page, mustn't be left to the end; but one the
+        # last check couldn't read keeps its place in the new order: an outage is tried through other portals each check)
         self.patch(jm, "_board_order", lambda boards: list(reversed(boards)))
         asked = []
         real = jm.fetch_boards
@@ -4514,14 +4541,33 @@ class BoardTests(MonitorTestCase):
         companies += [{"name": name, "link": f"https://careers-{name.lower()}.icims.com/jobs/1234/software-engineer/job"}
                       for name in ("Big", "Small")]
         settings = {"companies": companies, "platforms": ["greenhouse", "icims"]}
+        big = jm.icims.api_url("careers-big.icims.com")
+        self.pages[big] = portal_page(*(portal_card(n, "Analyst", host="careers-big.icims.com") for n in (1, 2, 3)))
         self.run_boards(settings)
         self.assertEqual(asked[-1], ["Small", "Gamma", "Big", "Beta", "Alpha"])  # (no portal with postings recorded yet)
-        big = next(info["url"] for info in self.boards_meta()["known"].values() if info["name"] == "Big")
-        jm.save_state({big: [{"url": f"https://careers-big.icims.com/jobs/{n}/x/job", "title": "Analyst"} for n in range(3)]})
+        self.assertTrue(self.saved_state().get(big))
+        shuffled = ["Small", "Gamma", "Big", "Beta", "Alpha", "Acme"]  # (Acme: the board behind the feed's posting, found then)
+        big_first = ["Big", "Small", "Gamma", "Beta", "Alpha", "Acme"]
+        failed_at = lambda: "failed_at" in next(i for i in self.boards_meta()["known"].values() if i["name"] == "Big")
         self.age_board_check()
         self.run_boards(settings)
-        self.assertEqual(asked[-1], ["Big", "Small", "Gamma", "Beta", "Alpha", "Acme"])  # (first, whatever the order given;
-        # Acme: the board behind the feed's posting, found in the first run)
+        self.assertEqual(asked[-1], big_first)  # (its last check read it: first, whatever the order given)
+        del self.pages[big]  # (from now on it can't be read)
+        self.age_board_check()
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], big_first)
+        self.assertTrue(failed_at())
+        self.age_board_check()
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], shuffled)  # (its last check couldn't read it: its place in the new order)
+        self.pages[big] = portal_page(portal_card(4, "Analyst", host="careers-big.icims.com"))  # (back)
+        self.age_board_check()
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], shuffled)
+        self.assertFalse(failed_at())
+        self.age_board_check()
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], big_first)  # (read since: first again)
 
     def test_a_board_whose_check_fails_is_read_again_next_time(self):
         self.start((1, "New Grad Software Engineer"))

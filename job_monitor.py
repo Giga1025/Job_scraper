@@ -1857,7 +1857,9 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
     couldn't be read is logged, by platform and answer.
 
     unreachable, if given, gets the boards not read because their platform couldn't be reached: no connection, a
-    timeout or a server error (_unreachable), or not asked while it was taken as down (sources.alarms says so)."""
+    timeout or a server error (_unreachable); and those not asked while it was taken as down, if at least half of its
+    boards asked that failed couldn't reach it (not when it was refusing, or answering with pages that aren't its
+    API's: those may be a change in how it's read). sources.alarms says when a platform looks down itself."""
     started = time.monotonic()
     throttled: set = set()
     lock = threading.Lock()
@@ -2055,7 +2057,13 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
             f"{labels[p]} " + ", ".join(f"{answer} x{n}" for answer, n in counts.most_common())
             + (f" (Retry-After: {waits[p]})" if p in waits else "") for p, counts in sorted(by_answer.items())) + ".")
     if unreachable is not None:
-        unreachable.update(u for u, r in results.items() if r[0] == "failed" and (u in not_asked or _unreachable(why.get(u))))
+        asked_failed, cut_off = Counter(), Counter()  # platform -> its boards asked that failed; of those, that couldn't reach it
+        for url, status in why.items():
+            if results.get(url, ("failed",))[0] == "failed":
+                asked_failed[_board_platform(url)] += 1
+                cut_off[_board_platform(url)] += _unreachable(status)
+        unreachable.update(u for u, r in results.items() if r[0] == "failed" and (_unreachable(why.get(u)) or u in not_asked
+                           and 0 < asked_failed[_board_platform(u)] <= 2 * cut_off[_board_platform(u)]))
     return results
 
 
@@ -2219,12 +2227,18 @@ def _portal_skipped(info) -> bool:
 
 def _note_portal_reads(known: dict, fetched: dict):
     """When each iCIMS portal read this run was last read whole ("read_at": after an outage, what went up since
-    the day before is new, plan_boards)."""
+    the day before is new, plan_boards); and whether its check this run failed ("failed_at", until one reads it:
+    it isn't put first for its size then, _run)."""
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for info in known.values():
-        if isinstance(info, dict) and _board_platform(str(info.get("url") or "")) == "icims" \
-                and (fetched.get(info["url"]) or ("",))[0] == "ok" and urlparse(info["url"]).netloc.lower() not in icims.MOVED:
-            info["read_at"] = now
+        if isinstance(info, dict) and _board_platform(str(info.get("url") or "")) == "icims":
+            status = (fetched.get(info["url"]) or ("",))[0]
+            if status == "ok" and urlparse(info["url"]).netloc.lower() not in icims.MOVED:
+                info["read_at"] = now
+            if status in ("ok", "unchanged"):
+                info.pop("failed_at", None)
+            elif status == "failed":
+                info.setdefault("failed_at", now)
 
 
 def _note_moved_portals(known: dict, today: str):
@@ -3927,10 +3941,13 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         # (a Jibe site's ETag only once it's known to list newest first: boards/jibe.py, etag_ok)
         unverified = {i["url"] for i in board_meta["known"].values() if isinstance(i, dict)
                       and _board_platform(i.get("url", "")) == "jibe" and not jibe.etag_ok(i)}
-        # (in a new order each check, _board_order; but the iCIMS portals with the most postings recorded first: a big one,
-        # read page by page, mustn't be left to the end; and after an outage, those read since, back, show iCIMS is up)
+        # (in a new order each check, _board_order; but the iCIMS portals with the most postings recorded first, of those
+        # its last check read: a big one, read page by page, mustn't be left to the end; one the last check couldn't read
+        # keeps its place in the new order, so an outage is tried through other portals each check, and after it, those
+        # read since, back, go first and show iCIMS is up)
         to_fetch = _board_order(to_fetch)
-        to_fetch.sort(key=lambda b: -len(state.get(b["url"]) or []) if _board_platform(b["url"]) == "icims" else 0)
+        to_fetch.sort(key=lambda b: -len(state.get(b["url"]) or []) if _board_platform(b["url"]) == "icims"
+                      and not (board_meta["known"].get(b["_board_key"]) or {}).get("failed_at") else 0)
         fetched.update(fetch_boards(to_fetch, {u: e for u, e in board_meta["etags"].items()
                                                if u in state and u not in catching_up and u not in unverified},
                                     board_unreachable))

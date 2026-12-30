@@ -361,9 +361,10 @@ The boards are asked in a new random order each check, so the boards a platform 
 is tried through (its first 10, and the one asked every 30 seconds) are other ones each time.
 iCIMS said it would bring its sites back in waves after its December 2026 outage: whichever
 come back first are read within a check or two, not once the same first few in name order are
-back. (iCIMS portals still go biggest first, by the postings recorded: after an outage, those
-read since are asked first, and as they answer, iCIMS counts as up and all its portals are
-read.) SmartRecruiters, which stops a check at its first refusal, leaves other boards unread
+back. (iCIMS portals still go biggest first, by the postings recorded, if their last check read
+them: one it couldn't read keeps its place in the new order, so during an outage they all do,
+and after it, those read since go first; as they answer, iCIMS counts as up and all its portals
+are read.) SmartRecruiters, which stops a check at its first refusal, leaves other boards unread
 each time too.
 
 **Greenhouse** refuses a runner that asks too fast. Once the rule above stopped the Jibe sites'
@@ -862,11 +863,13 @@ look just like "no new jobs". So every email starts with a warning while one of 
 - **a job-board platform** (Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Oracle, iCIMS (Jibe),
   Rippling, Gem): half or
   more of its boards (10 or more) couldn't be read, or answered "not found" (an API that moved),
-  in 3 checks in a row. When half or more got no answer at all (no connection, a timeout or a
-  server error, or not asked while it was taken as down), the warning says the platform itself
-  looks down: an outage on its side (iCIMS's, from December 17, 2026, for its portals and its
-  Jibe sites alike), not a change in how it's read; nothing needs fixing here, and its boards are
-  read again once it answers;
+  in 3 checks in a row. When half or more got no answer (no connection, a timeout or a server
+  error), or weren't asked while it was taken as down for such answers, the warning says the
+  platform itself looks down: an outage on its side (iCIMS's, from December 17, 2026, for its
+  portals and its Jibe sites alike), not a change in how it's read; nothing needs fixing here,
+  and its boards are read again once it answers. (A platform taken as down for refusals, "too
+  many requests" or pages that aren't its API's keeps the first wording. Nor does Workable, read
+  from one shared file, get this one.)
 - **the company boards** weren't checked for 6 hours, or 3 times their `every_hours`;
 - **a new-grad list** added no posting for 3 days (it may have stopped updating, or moved), or a
   list used to find companies couldn't be read for 3 days.

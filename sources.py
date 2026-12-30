@@ -9,8 +9,8 @@ module watches is a whole source going quiet, which would otherwise look just li
 - a job-board platform (Greenhouse, Ashby, Lever...): at least BOARD_BAD_SHARE of its boards
   (BOARD_MIN or more) couldn't be read, or answered "not found" (an API that moved), in
   BOARD_BAD_CHECKS checks in a row; said to look down itself (an outage on its side, not a change
-  in how it's read) when as many of them couldn't reach it at all: no connection, a timeout, a
-  server error, or not asked while it was taken as down;
+  in how it's read) when as many of them couldn't reach it: no connection, a timeout, a server
+  error, or not asked while it was taken as down for such answers (job_monitor.fetch_boards);
 - the company boards not checked at all for BOARDS_LATE_HOURS (or 3 times their every_hours);
 - a new-grad list (a feed) with no new posting for FEED_QUIET_HOURS, or a list read only to find
   companies (find_companies_in) that couldn't be read for LIST_QUIET_HOURS.
@@ -189,9 +189,10 @@ def alarms(record: dict, now: datetime, boards_checked_at=None, boards_on: bool 
             name = PLATFORM_NAMES.get(platform, platform)
             gone = [c.get("unreachable", 0) for c in last]
             if all(g >= BOARD_BAD_SHARE * t for g, t in zip(gone, totals)):  # (iCIMS from Dec 17, 2026: its sites offline)
-                why = (f"{gone[-1]} of its {totals[-1]} company boards got no answer at all (no connection, a timeout or a "
-                       f"server error), and as many in each of the last {BOARD_BAD_CHECKS} checks: it looks down itself, an "
-                       f"outage on its side rather than a change in how it's read; its boards are read again once it answers")
+                why = (f"{gone[-1]} of its {totals[-1]} company boards got no answer (no connection, a timeout or a server "
+                       f"error) or weren't asked once it seemed down, and as many in each of the last {BOARD_BAD_CHECKS} checks: "
+                       f"it looks down itself, an outage on its side rather than a change in how it's read; its boards are "
+                       f"read again once it answers")
             else:
                 why = (f"{bad[-1]} of its {totals[-1]} company boards couldn't be read or answered \"not found\", "
                        f"and as many in each of the last {BOARD_BAD_CHECKS} checks")
