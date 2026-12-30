@@ -18,6 +18,7 @@ Requirements:
 import copy
 import json
 import hashlib
+import random
 import re
 import unicodedata
 import os
@@ -1808,8 +1809,29 @@ class _Pacer:
             self.sleep(at - now)
 
 
-def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
-    """Fetch these boards. Returns {url: (status, jobs, etag)}, status being "ok" (jobs is
+# (requests' errors for a server that couldn't be reached or didn't answer in time)
+_UNREACHABLE_ERRORS = {"ConnectionError", "ConnectTimeout", "ReadTimeout", "Timeout", "SSLError", "ProxyError",
+                       "ChunkedEncodingError"}
+
+
+def _unreachable(status) -> bool:
+    """Whether a board's answer says its platform couldn't be reached: no connection, a timeout, a server error.
+    Not a refusal, a page that isn't the API's or an error reading it: those may be a change in how it's read."""
+    return (isinstance(status, int) and status >= 500) or \
+        (isinstance(status, str) and status.startswith("error (") and status[len("error ("):-1] in _UNREACHABLE_ERRORS)
+
+
+def _board_order(boards: list[dict]) -> list[dict]:
+    """The boards to check in a new order each time (fetch_boards asks them in their order). A platform taken as
+    down is then asked through other boards each check (its first BOARD_OUTAGE_AFTER, and the one seeing if it's
+    back), so one whose sites come back a few at a time (iCIMS said, Dec 2026, it would bring its customers back
+    in waves) is read once any of them is asked, not once the same first few in name order are back; and
+    SmartRecruiters, refusing partway, leaves other boards unread each time."""
+    return random.sample(boards, len(boards))
+
+
+def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None) -> dict[str, tuple]:
+    """Fetch these boards, in their order. Returns {url: (status, jobs, etag)}, status being "ok" (jobs is
     the list), "unchanged" (304), "missing" (404) or "failed". Lever and SmartRecruiters boards
     are read by a few paced readers, Greenhouse boards by readers of their own asking at most
     GREENHOUSE_PER_SECOND a second, and iCIMS portals (many pages each) by readers of their own,
@@ -1832,7 +1854,10 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
     counting as no answer: a platform whose first BOARD_OUTAGE_AFTER boards asked again get none
     is taken as down again, and the rest wait for the next check. Nothing is asked again after a
     check that took over BOARD_RETRY_WITHIN_MINUTES (it waited out an outage's timeouts). Why boards
-    couldn't be read is logged, by platform and answer."""
+    couldn't be read is logged, by platform and answer.
+
+    unreachable, if given, gets the boards not read because their platform couldn't be reached: no connection, a
+    timeout or a server error (_unreachable), or not asked while it was taken as down (sources.alarms says so)."""
     started = time.monotonic()
     throttled: set = set()
     lock = threading.Lock()
@@ -2029,6 +2054,8 @@ def fetch_boards(boards: list[dict], etags: dict) -> dict[str, tuple]:
         log.info("  [boards] Not read, by answer: " + "; ".join(
             f"{labels[p]} " + ", ".join(f"{answer} x{n}" for answer, n in counts.most_common())
             + (f" (Retry-After: {waits[p]})" if p in waits else "") for p, counts in sorted(by_answer.items())) + ".")
+    if unreachable is not None:
+        unreachable.update(u for u, r in results.items() if r[0] == "failed" and (u in not_asked or _unreachable(why.get(u))))
     return results
 
 
@@ -3848,6 +3875,7 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         log.exception("  Could not load what's known about the iCIMS (Jibe) sites")
     loaded_board_meta = copy.deepcopy(board_meta)
     board_targets, boards_now, fetched = [], False, {}
+    board_unreachable: set = set()  # (boards not read because their platform couldn't be reached: sources.alarms)
     # (a full check counts from when it starts, not from the run's end once Workday is read: at the
     # run's end, the next run, 30 minutes on, would find the hour not up, and the check would come every 90)
     boards_started = datetime.now().isoformat(timespec="seconds")
@@ -3899,10 +3927,13 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         # (a Jibe site's ETag only once it's known to list newest first: boards/jibe.py, etag_ok)
         unverified = {i["url"] for i in board_meta["known"].values() if isinstance(i, dict)
                       and _board_platform(i.get("url", "")) == "jibe" and not jibe.etag_ok(i)}
-        # (the iCIMS portals with the most postings recorded first: a big one, read page by page, mustn't be left to the end)
+        # (in a new order each check, _board_order; but the iCIMS portals with the most postings recorded first: a big one,
+        # read page by page, mustn't be left to the end; and after an outage, those read since, back, show iCIMS is up)
+        to_fetch = _board_order(to_fetch)
         to_fetch.sort(key=lambda b: -len(state.get(b["url"]) or []) if _board_platform(b["url"]) == "icims" else 0)
         fetched.update(fetch_boards(to_fetch, {u: e for u, e in board_meta["etags"].items()
-                                               if u in state and u not in catching_up and u not in unverified}))
+                                               if u in state and u not in catching_up and u not in unverified},
+                                    board_unreachable))
         _RIPPLING_DATING.clear()
         try:
             jibe.learn(board_meta["known"], fetched)  # (a Jibe site read for the first time: its client and portals)
@@ -4095,7 +4126,8 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
     try:
         # (extra: a problem here mustn't stop the run or its email)
         source_record = _note_sources(state, loaded_state, this_config, targets, board_entries, board_meta, loaded_board_meta,
-                                      fetched, boards_now, boards_on, new_matches, new_left_out, entries_checked, problems, now)
+                                      fetched, boards_now, boards_on, new_matches, new_left_out, entries_checked, problems, now,
+                                      board_unreachable)
         found_alarms = sources.alarms(
             source_record, now, board_meta.get("checked_at"), boards_on and bool(board_entries),
             workday_on=_setting(entry, "workday_minutes_per_run", workday.MINUTES_PER_RUN, 0, workday.RUN_MINUTES) > 0
@@ -4192,9 +4224,11 @@ def _note_email_safely(record: dict | None, now: datetime, roles: int, left_out:
 
 def _note_sources(state: dict, loaded_state: dict, config_id: str, targets: list[dict], board_entries: list[dict],
                   board_meta: dict, loaded_board_meta: dict, fetched: dict, boards_now: bool, boards_on: bool,
-                  matches: list, left_out: list, entries: int, problems: list, now: datetime) -> dict:
+                  matches: list, left_out: list, entries: int, problems: list, now: datetime,
+                  unreachable: set | frozenset = frozenset()) -> dict:
     """This config's sources record (sources.py) with this run noted: the run's numbers, which
-    new-grad lists added postings, and when the lists used to find companies were last read."""
+    new-grad lists added postings, and when the lists used to find companies were last read.
+    unreachable: the boards not read because their platform couldn't be reached (fetch_boards)."""
     saved = state.get(SOURCES_KEY) if isinstance(state.get(SOURCES_KEY), dict) else {}
     record = sources.record_of(saved.get(config_id))
     feeds = [t for t in targets if t.get("mode") == "feed" and t.get("url") and t.get("enabled", True) is not False]
@@ -4211,8 +4245,8 @@ def _note_sources(state: dict, loaded_state: dict, config_id: str, targets: list
     for item in lists:
         sources.note_list(record, item["url"], item.get("name") or item["url"], (board_meta.get("list_read") or {}).get(item["url"]))
     sources.forget_gone(record, {f["url"] for f in feeds}, {i["url"] for i in lists})
-    counts = sources.board_counts({u: r for u, r in fetched.items() if _board_platform(u) != "workday"}, _board_platform) \
-        if boards_now and boards_on else None
+    counts = sources.board_counts({u: r for u, r in fetched.items() if _board_platform(u) != "workday"}, _board_platform,
+                                  unreachable) if boards_now and boards_on else None
     for url in (board_meta.get("missing") or {}) if counts is not None else ():
         # (a board that answered 404 lately isn't read for a day: still counted, as "not found", so a platform
         # whose every board answers 404, an API that moved, is warned about)

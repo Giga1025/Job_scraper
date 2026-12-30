@@ -56,6 +56,9 @@ def setUpModule():
     logging.getLogger().handlers = [logging.NullHandler()]
 
 
+REAL_BOARD_ORDER = jm._board_order  # (MonitorTestCase keeps the boards in name order: tests of the order use this)
+
+
 def target(name="Acme", url=URL, **extra):
     t = {"name": name, "url": url, "mode": "html", "link_selector": SELECTOR}
     t.update(extra)
@@ -139,6 +142,7 @@ class MonitorTestCase(unittest.TestCase):
         self.patch(jm, "STATE_PATH", self.tmp / "state.json")
         self.patch(jm, "GREENHOUSE_PER_SECOND", 0)      # (unpaced, and asked again at once: tests of these set them)
         self.patch(jm, "BOARD_RETRY_PAUSE_SECONDS", 0)
+        self.patch(jm, "_board_order", list)            # (the boards in name order, not a new one each check)
         self.patch(jm.requests, "get", self.fake_get)
         self.patch(jm.requests, "post", self.fake_post)
         self.patch(jm, "print_console_safe", lambda text: None)
@@ -2639,7 +2643,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
     def test_a_jibe_sites_etag_is_used_once_it_is_known_to_list_newest_first(self):
         etags_sent = []
         real = jm.fetch_boards
-        self.patch(jm, "fetch_boards", lambda boards, etags: (etags_sent.append(dict(etags)), real(boards, etags))[1])
+        self.patch(jm, "fetch_boards", lambda boards, etags, unreachable=None:
+                   (etags_sent.append(dict(etags)), real(boards, etags, unreachable))[1])
         row = simplify_row("Acme", "Software Engineer I", url=jibe_link(999))
         page = FakeResponse(jibe_api((1001, "Software Engineer", self.now, "US"), (1000, "Data Engineer", self.old, "US")))
         page.headers["ETag"] = 'W/"one"'
@@ -2784,6 +2789,47 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.patch(jm.requests, "get", lambda url, params=None, headers=None, timeout=None: (asked.append(url), FakeResponse("", 404))[1])
         self.assertEqual({r[0] for r in jm.fetch_boards(sites, {}).values()}, {"missing"})
         self.assertEqual(len(asked), 25)
+
+    def test_the_boards_that_couldnt_reach_their_platform_are_noted(self):
+        # (iCIMS from Dec 17, 2026: no connection to any of its sites, and the email said they "may have stopped working",
+        # as if something here had broken: sources.alarms now says when a platform looks down itself)
+        self.patch(jm, "BOARD_WORKERS", 1)
+        answers = {"conn": jm.requests.ConnectionError("Connection refused"), "slow": jm.requests.ConnectTimeout("timed out"),
+                   "late": jm.requests.ReadTimeout("read timed out"), "busy": FakeResponse("", 503),
+                   "refused": FakeResponse("", 403), "odd": FakeResponse("<html>Sign in</html>"),
+                   "gone": FakeResponse("", 404), "fine": None}
+
+        def get(url, params=None, headers=None, timeout=None):
+            host = jm.urlparse(url).netloc
+            answer = answers.get(host.split(".")[1], answers["conn"])
+            if answer is None:
+                return FakeResponse(jibe_api((1001, "Software Engineer", self.now, "US"), host=host))
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+        self.patch(jm.requests, "get", get)
+        sites = {name: {"url": jm.jibe.api_url(f"careers.{name}.com"), "name": name} for name in answers}
+        unreachable = set()
+        results = jm.fetch_boards(list(sites.values()), {}, unreachable)
+        self.assertEqual({name: results[b["url"]][0] for name, b in sites.items()},
+                         {**{name: "failed" for name in answers}, "gone": "missing", "fine": "ok"})
+        # No connection, a timeout, a server error; not a refusal, a page that isn't the API's or a board gone.
+        self.assertEqual(unreachable, {sites[name]["url"] for name in ("conn", "slow", "late", "busy")})
+        # And the boards not asked while their platform was taken as down.
+        many = [{"url": jm.jibe.api_url(f"careers.site{n}.com"), "name": f"Site {n}"} for n in range(14)]
+        unreachable = set()
+        results = jm.fetch_boards(many, {}, unreachable)
+        self.assertEqual(unreachable, {b["url"] for b in many})
+        self.assertEqual(jm.fetch_boards(many[:1], {})[many[0]["url"]][0], "failed")  # (nothing asked for: nothing noted)
+
+    def test_the_boards_are_asked_in_a_new_order_each_check(self):
+        # (iCIMS said it would bring its sites back in waves: while it's taken as down, other portals are tried each check)
+        boards = [{"url": f"https://api.lever.co/v0/postings/co{n}", "name": f"Co {n}"} for n in range(50)]
+        orders = [REAL_BOARD_ORDER(boards) for _ in range(5)]
+        for order in orders:
+            self.assertCountEqual(order, boards)  # (each board once)
+        self.assertGreater(len({tuple(b["name"] for b in order) for order in orders}), 1)
+        self.assertEqual([b["name"] for b in boards], [f"Co {n}" for n in range(50)])  # (the list given is left as it was)
 
     def test_boards_are_read_at_most_board_workers_at_a_time_whatever_the_paced_readers_do(self):
         # (the paced readers' threads, idle once iCIMS was taken as down, were lent to the rest: 24 boards at a time on
@@ -3956,6 +4002,34 @@ class SourceAlarmTests(unittest.TestCase):
         few = {"ashby": {"ok": 1, "unchanged": 0, "missing": 0, "failed": 5}}
         self.assertEqual(self.alarms(source_record(runs=[run_at(h, boards=few) for h in (3, 2, 1)])), [])
 
+    def test_a_platform_that_cant_be_reached_is_said_to_look_down_itself(self):
+        # (iCIMS from Dec 17, 2026: its sites offline; "may have stopped working" read as if something here had broken)
+        down = {"icims": {"ok": 0, "unchanged": 0, "missing": 0, "failed": 353, "unreachable": 353},
+                "jibe": {"ok": 0, "unchanged": 0, "missing": 2, "failed": 127, "unreachable": 123}}
+        found = self.alarms(source_record(runs=[run_at(h, boards=down) for h in (3, 2, 1)]))
+        self.assertEqual(found, [
+            "iCIMS: 353 of its 353 company boards got no answer at all (no connection, a timeout or a server error), and as "
+            "many in each of the last 3 checks: it looks down itself, an outage on its side rather than a change in how it's "
+            "read; its boards are read again once it answers",
+            "iCIMS (Jibe): 123 of its 129 company boards got no answer at all (no connection, a timeout or a server error), and "
+            "as many in each of the last 3 checks: it looks down itself, an outage on its side rather than a change in how "
+            "it's read; its boards are read again once it answers"])
+        # Not when, in one of the checks, fewer than half got no answer at all (or it was noted before this was counted).
+        mixed = {"icims": {**down["icims"], "unreachable": 100}}
+        before = {"icims": {k: n for k, n in down["icims"].items() if k != "unreachable"}}
+        for other in (mixed, before):
+            found = self.alarms(source_record(runs=[run_at(3, boards=other)] + [run_at(h, boards=down) for h in (2, 1)]))
+            self.assertEqual(found[0], "iCIMS: 353 of its 353 company boards couldn't be read or answered \"not found\", and "
+                                       "as many in each of the last 3 checks")
+        # The number is kept with the run's (when there is one) and through a saved record.
+        self.assertEqual(jm.sources.board_counts({"a": ("failed", None, None), "b": ("failed", None, None), "c": ("ok", [], None)},
+                                                 lambda url: "lever", {"a", "c"}), {"lever": {"failed": 2, "unreachable": 1, "ok": 1}})
+        record = jm.sources.record_of({"runs": [run_at(1, boards=down)]})
+        self.assertEqual(record["runs"][0]["boards"], down)
+        jm.sources.note_run(record, datetime.now(), boards={"lever": {"ok": 3, "failed": 1}, "icims": down["icims"]})
+        self.assertEqual(record["runs"][-1]["boards"], {"lever": {"ok": 3, "unchanged": 0, "missing": 0, "failed": 1},
+                                                        "icims": down["icims"]})
+
     def test_boards_not_checked_and_lists_gone_quiet(self):
         old = (datetime.now() - timedelta(hours=80)).isoformat(timespec="seconds")
         recent = (datetime.now() - timedelta(hours=5)).isoformat(timespec="seconds")
@@ -4414,6 +4488,40 @@ class BoardTests(MonitorTestCase):
         self.pages[GH_ACME] = gh_board()  # no openings now
         self.run_boards()
         self.assertNotIn(GH_ACME, self.saved_state().get(jm.HEALTH_KEY, {}))
+
+    def test_a_platform_that_cant_be_reached_is_warned_about_as_down_itself(self):
+        # (iCIMS from Dec 17, 2026: none of its sites answered, and the warning read as if something here had broken)
+        companies = [{"name": f"Co {n}", "link": f"https://jobs.lever.co/co{n}"} for n in range(12)]  # (no connection)
+        for _ in range(2):
+            self.run_boards({"companies": companies})
+            self.age_board_check()
+        with self.assertLogs(jm.log, "WARNING") as logs:
+            self.run_boards({"companies": companies})
+        record = next(iter(self.saved_state()[jm.SOURCES_KEY].values()))
+        self.assertEqual(record["runs"][-1]["boards"]["lever"], {"ok": 0, "unchanged": 0, "missing": 0, "failed": 12, "unreachable": 12})
+        warning = next(line for line in logs.output if "[sources]" in line)
+        self.assertIn("Lever (12 of its 12 company boards got no answer at all (no connection, a timeout or a server error), "
+                      "and as many in each of the last 3 checks: it looks down itself", warning)
+
+    def test_a_check_asks_the_boards_in_a_new_order_but_the_biggest_icims_portals_first(self):
+        # (a new order each check: _board_order; an iCIMS portal, read page by page, mustn't be left to the end)
+        self.patch(jm, "_board_order", lambda boards: list(reversed(boards)))
+        asked = []
+        real = jm.fetch_boards
+        self.patch(jm, "fetch_boards", lambda boards, etags, unreachable=None:
+                   (asked.append([b["name"] for b in boards]), real(boards, etags, unreachable))[1])
+        companies = [{"name": name, "link": f"https://job-boards.greenhouse.io/{name.lower()}"} for name in ("Alpha", "Beta", "Gamma")]
+        companies += [{"name": name, "link": f"https://careers-{name.lower()}.icims.com/jobs/1234/software-engineer/job"}
+                      for name in ("Big", "Small")]
+        settings = {"companies": companies, "platforms": ["greenhouse", "icims"]}
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], ["Small", "Gamma", "Big", "Beta", "Alpha"])  # (no portal with postings recorded yet)
+        big = next(info["url"] for info in self.boards_meta()["known"].values() if info["name"] == "Big")
+        jm.save_state({big: [{"url": f"https://careers-big.icims.com/jobs/{n}/x/job", "title": "Analyst"} for n in range(3)]})
+        self.age_board_check()
+        self.run_boards(settings)
+        self.assertEqual(asked[-1], ["Big", "Small", "Gamma", "Beta", "Alpha", "Acme"])  # (first, whatever the order given;
+        # Acme: the board behind the feed's posting, found in the first run)
 
     def test_a_board_whose_check_fails_is_read_again_next_time(self):
         self.start((1, "New Grad Software Engineer"))

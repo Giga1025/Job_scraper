@@ -8,7 +8,9 @@ module watches is a whole source going quiet, which would otherwise look just li
   browser, say, or the runs running out of time before Workday's turn; not while you've paused it);
 - a job-board platform (Greenhouse, Ashby, Lever...): at least BOARD_BAD_SHARE of its boards
   (BOARD_MIN or more) couldn't be read, or answered "not found" (an API that moved), in
-  BOARD_BAD_CHECKS checks in a row;
+  BOARD_BAD_CHECKS checks in a row; said to look down itself (an outage on its side, not a change
+  in how it's read) when as many of them couldn't reach it at all: no connection, a timeout, a
+  server error, or not asked while it was taken as down;
 - the company boards not checked at all for BOARDS_LATE_HOURS (or 3 times their every_hours);
 - a new-grad list (a feed) with no new posting for FEED_QUIET_HOURS, or a list read only to find
   companies (find_companies_in) that couldn't be read for LIST_QUIET_HOURS.
@@ -59,6 +61,15 @@ def _count(value) -> int:
         return 0
 
 
+def _board_count(c: dict) -> dict:
+    """A platform's numbers in one check: its boards read ("ok"), unchanged, not found ("missing") and not read
+    ("failed"); and, when some were, how many of those failed couldn't reach the platform ("unreachable")."""
+    out = {k: _count(c.get(k)) for k in ("ok", "unchanged", "missing", "failed")}
+    if _count(c.get("unreachable")):
+        out["unreachable"] = _count(c.get("unreachable"))
+    return out
+
+
 def _day(stamp) -> str:
     when = _when(stamp)
     return when.strftime("%b %d, %H:%M") if when else "a while"
@@ -75,8 +86,7 @@ def record_of(saved) -> dict:
         run = {"at": _when(r["at"]).isoformat(timespec="seconds"),
                **{k: _count(r.get(k)) for k in ("matches", "left_out", "entries", "failing")}}
         if isinstance(r.get("boards"), dict):
-            run["boards"] = {str(p): {k: _count(c.get(k)) for k in ("ok", "unchanged", "missing", "failed")}
-                             for p, c in r["boards"].items() if isinstance(c, dict)}
+            run["boards"] = {str(p): _board_count(c) for p, c in r["boards"].items() if isinstance(c, dict)}
         if isinstance(r.get("workday"), dict):
             run["workday"] = {**{k: _count(r["workday"].get(k)) for k in ("sites", "read", "skipped", "missing")},
                               "why": str(r["workday"].get("why") or "")[:300]}
@@ -102,14 +112,14 @@ def _prune(items: list[dict], now: datetime) -> list[dict]:
 
 def note_run(record: dict, now: datetime, boards: dict | None = None, workday: dict | None = None,
              matches: int = 0, left_out: int = 0, entries: int = 0, failing: int = 0):
-    """Note this run: boards ({platform: {"ok", "unchanged", "missing", "failed"}} when the company
-    boards were checked this run), workday (its run summary when Workday sites were read), how many
+    """Note this run: boards ({platform: {"ok", "unchanged", "missing", "failed", and "unreachable" if
+    any}} when the company boards were checked this run, board_counts), workday (its run summary when Workday sites were read), how many
     matches and left-out postings it found, and how many of your entries it checked and how many
     aren't working."""
     run = {"at": now.isoformat(timespec="seconds"), "matches": int(matches), "left_out": int(left_out),
            "entries": int(entries), "failing": int(failing)}
     if boards is not None:
-        run["boards"] = {p: {k: int(c.get(k, 0)) for k in ("ok", "unchanged", "missing", "failed")} for p, c in boards.items()}
+        run["boards"] = {p: _board_count(c) for p, c in boards.items()}
     if workday:
         run["workday"] = {**{k: _count(workday.get(k)) for k in ("sites", "read", "skipped", "missing")},
                           "why": str(workday.get("why") or "")[:300]}  # (why its reading stopped, if it did)
@@ -177,9 +187,15 @@ def alarms(record: dict, now: datetime, boards_checked_at=None, boards_on: bool 
         bad = [c.get("failed", 0) + c.get("missing", 0) for c in last]
         if all(t >= BOARD_MIN and b >= BOARD_BAD_SHARE * t for b, t in zip(bad, totals)):
             name = PLATFORM_NAMES.get(platform, platform)
-            out.append({"name": name, "since": None,
-                        "why": f"{bad[-1]} of its {totals[-1]} company boards couldn't be read or answered \"not found\", "
-                               f"and as many in each of the last {BOARD_BAD_CHECKS} checks"})
+            gone = [c.get("unreachable", 0) for c in last]
+            if all(g >= BOARD_BAD_SHARE * t for g, t in zip(gone, totals)):  # (iCIMS from Dec 17, 2026: its sites offline)
+                why = (f"{gone[-1]} of its {totals[-1]} company boards got no answer at all (no connection, a timeout or a "
+                       f"server error), and as many in each of the last {BOARD_BAD_CHECKS} checks: it looks down itself, an "
+                       f"outage on its side rather than a change in how it's read; its boards are read again once it answers")
+            else:
+                why = (f"{bad[-1]} of its {totals[-1]} company boards couldn't be read or answered \"not found\", "
+                       f"and as many in each of the last {BOARD_BAD_CHECKS} checks")
+            out.append({"name": name, "since": None, "why": why})
     checked = _when(boards_checked_at)
     try:
         every = max(float(every_hours), 0)
@@ -289,9 +305,13 @@ def summary(record: dict, now: datetime, facts: dict, found_alarms: list[dict], 
     return subject, plain, html
 
 
-def board_counts(fetched: dict, platform_of) -> dict:
-    """{platform: {"ok", "unchanged", "missing", "failed"}} from a board check's results."""
+def board_counts(fetched: dict, platform_of, unreachable=frozenset()) -> dict:
+    """{platform: {"ok", "unchanged", "missing", "failed", "unreachable"}} from a board check's results;
+    unreachable: the boards not read because their platform couldn't be reached (job_monitor.fetch_boards)."""
     out: dict[str, Counter] = {}
     for url, (status, _, _) in fetched.items():
-        out.setdefault(platform_of(url), Counter())[status if status in ("ok", "unchanged", "missing") else "failed"] += 1
+        counts = out.setdefault(platform_of(url), Counter())
+        counts[status if status in ("ok", "unchanged", "missing") else "failed"] += 1
+        if status not in ("ok", "unchanged", "missing") and url in unreachable:
+            counts["unreachable"] += 1
     return {p: dict(c) for p, c in out.items()}
