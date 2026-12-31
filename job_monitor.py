@@ -1545,6 +1545,11 @@ SMARTRECRUITERS_WORKERS = 2
 # "while none answered": one Jibe site still answering, Dec 30, 2026, asked early in a check's new order, kept Jibe's
 # outage from being seen, and the check waited out 100 timeouts, 21 minutes.)
 BOARD_OUTAGE_AFTER = 10
+# A no-answer counts by what it cost the check: a refusal whole; another, its seconds (with its platform's pace) over
+# this, at most 1. A timeout counts 1; an iCIMS portal refusing the connection in 0.3 s, 0.03: its ~350 dead portals
+# cost 10 seconds across its readers, so iCIMS isn't taken as down for them, which would leave unread the portals back
+# in a return in waves (still being read, seconds each, when 10 dead ones had already failed).
+BOARD_OUTAGE_COST_SECONDS = 10
 BOARD_OUTAGE_PROBE_SECONDS = 30  # (while a platform is taken as down, one of its boards is asked this often)
 # Greenhouse refuses a runner that asks too fast: once that rule stopped the Jibe sites' timeouts from slowing the
 # check (Dec 21, 2026), its ~1,200 boards went out 5 to 8 a second, not 1.3, and 19 to 170 of them a check were
@@ -1554,7 +1559,7 @@ GREENHOUSE_WORKERS = 4
 GREENHOUSE_PER_SECOND = 4.0
 # A board that got no answer or a refusal ("too many requests" too) is asked once more at the end of the check, this
 # long after its platform's last such answer (never longer than the check has taken so far), unless its platform is
-# still taken as down; asking again, BOARD_OUTAGE_AFTER more with no answer take the platform as down (fetch_boards).
+# still taken as down; asking again, the rule taking a platform as down starts afresh (fetch_boards).
 BOARD_RETRY_PAUSE_SECONDS = 60
 BOARD_RETRY_WITHIN_MINUTES = 10  # (not after a check that took longer: it waited out an outage's timeouts)
 ICIMS_WORKERS = 16          # iCIMS portals (each on its own host, read page by page: up to 150 pages) get readers of their own, alongside the rest
@@ -1825,10 +1830,10 @@ def _unreachable(status) -> bool:
 
 def _board_order(boards: list[dict]) -> list[dict]:
     """The boards to check in a new order each time (fetch_boards asks them in their order). A platform taken as
-    down is then asked through other boards each check (its first BOARD_OUTAGE_AFTER, and the one seeing if it's
-    back), so one whose sites come back a few at a time (iCIMS said, Dec 2026, it would bring its customers back
-    in waves) is read once any of them is asked, not once the same first few in name order are back; and
-    SmartRecruiters, refusing partway, leaves other boards unread each time."""
+    down is then asked through other boards each check (those asked before it was, and the one seeing if it's
+    back), so whichever of its sites come back first (iCIMS said, Dec 2026, it would bring its customers back in
+    waves) are tried soon, not once the same first few in name order are back; and SmartRecruiters, refusing
+    partway, leaves other boards unread each time."""
     return random.sample(boards, len(boards))
 
 
@@ -1843,11 +1848,14 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
     A platform BOARD_OUTAGE_AFTER of whose boards this run got no answer (no response, a server
     error, a page that isn't the API's, a refusal), and as many more for each that answered (10 with
     none answering, 20 with one: a site or two still up don't hide an outage), is taken as down: its
-    other boards are "failed" without being asked, so an outage doesn't eat the run; one is still
-    asked every BOARD_OUTAGE_PROBE_SECONDS, and if it answers, the platform's boards are read again
-    (a few seconds of server errors at the start of a check don't skip a whole platform). "Too many
-    requests" isn't "no answer" there: the platform is up, asked too fast. Nor is "not found" either
-    way: a board gone says nothing of its platform.
+    other boards are "failed" without being asked, so an outage doesn't eat the run. A no-answer counts
+    by what it cost (BOARD_OUTAGE_COST_SECONDS): a refusal whole, a timeout whole, a connection refused
+    at once next to nothing (asking the rest costs nothing either, and portals back in a return in
+    waves, slower to read, would be left). One is still asked every BOARD_OUTAGE_PROBE_SECONDS, and if
+    it answers, its boards are asked again, and BOARD_OUTAGE_AFTER more with no answer take it as down
+    again (a few seconds of server errors at the start of a check don't skip a whole platform). "Too
+    many requests" isn't "no answer" there: the platform is up, asked too fast. Nor is "not found"
+    either way: a board gone says nothing of its platform.
 
     Then the boards that got no answer or a refusal ("too many requests" too), and those not asked
     while their platform was down, are asked once more, BOARD_RETRY_PAUSE_SECONDS after their
@@ -1866,8 +1874,9 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
     started = time.monotonic()
     throttled: set = set()
     lock = threading.Lock()
-    unanswered: dict[str, int] = {}  # platform -> its boards that got no answer this run (pass)
-    answered = Counter()             # platform -> its boards that answered this run (pass)
+    unanswered: dict[str, float] = {}  # platform -> its boards that got no answer this run (pass), each by its cost
+    no_answers = Counter()             # platform -> those boards (logged)
+    answered = Counter()               # platform -> its boards that answered this run (pass)
     down: dict[str, int] = {}        # platforms taken as down this run -> their boards not asked
     probed: dict[str, float] = {}    # platforms taken as down -> when one of their boards was last let through to see
     why: dict[str, object] = {}      # board -> the answer it got, while it couldn't be read
@@ -1904,9 +1913,11 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
         platform = _board_platform(board["url"])
         if not asked_to and is_down(platform):
             return skip(board)
+        began = time.monotonic()
         if platform in pacers:
             pacers[platform].wait()
         result = read(board, platform)
+        cost = time.monotonic() - began + paced.get(platform, (0, 0))[1]  # (its wait for its pace, and its reader's after)
         status = result[3]
         with lock:
             not_asked.pop(board["url"], None)
@@ -1917,8 +1928,10 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
                 why.pop(board["url"], None)
                 answered[platform] += 1
                 if platform in down:
-                    log.info(f"  [boards] {_platform_label(board['url'])} answers again; its other boards are read.")
+                    log.info(f"  [boards] {_platform_label(board['url'])} answers again; its other boards are asked.")
                     del down[platform]
+                    # (10 more no-answers before it's taken as down again, not those that came in while it was)
+                    unanswered[platform] = min(unanswered.get(platform, 0), BOARD_OUTAGE_AFTER * answered[platform])
                 return result[:3]
             why[board["url"]] = status
             if to_ask_again(status):
@@ -1926,12 +1939,14 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
                 if result[4] is not None:
                     waits.setdefault(platform, result[4])
             if no_answer(status) or asking_again[0] and status == 429:
-                unanswered[platform] = unanswered.get(platform, 0) + 1
+                no_answers[platform] += 1
+                unanswered[platform] = unanswered.get(platform, 0) + (
+                    1 if status in (403, 429) or BOARD_OUTAGE_COST_SECONDS <= 0 else min(1.0, cost / BOARD_OUTAGE_COST_SECONDS))
                 if unanswered[platform] >= BOARD_OUTAGE_AFTER * (1 + answered[platform]) and platform not in down:
                     down[platform] = 0
                     probed[platform] = time.monotonic()
                     log.warning(f"  [boards] {_platform_label(board['url'])}: "
-                                + (f"{unanswered[platform]} boards " if answered[platform] else f"the first {unanswered[platform]} boards ")
+                                + (f"{no_answers[platform]} boards " if answered[platform] else f"the first {no_answers[platform]} boards ")
                                 + f"{'asked again' if asking_again[0] else 'read this run'} got no answer"
                                 + (f" and {answered[platform]} answered" if answered[platform] else "")
                                 + f" (last: {status}); taken as down, its other boards wait for the next check.")
@@ -2042,6 +2057,7 @@ def fetch_boards(boards: list[dict], etags: dict, unreachable: set | None = None
             for platform in platforms:
                 answered.pop(platform, None)
                 unanswered.pop(platform, None)
+                no_answers.pop(platform, None)
         read_all(again)
         read_now = sum(1 for b in again if results[b["url"]][0] != "failed")
         log.info(f"  [boards] Asked again: {read_now} of {len(again)} read.")
@@ -3949,7 +3965,7 @@ def _run(config_override: str | None, reader: "workday.Reader") -> bool:
         # (in a new order each check, _board_order; but the iCIMS portals with the most postings recorded first, of those
         # its last check read: a big one, read page by page, mustn't be left to the end; one the last check couldn't read
         # keeps its place in the new order, so an outage is tried through other portals each check, and after it, those
-        # read since, back, go first and show iCIMS is up)
+        # read since go first)
         to_fetch = _board_order(to_fetch)
         to_fetch.sort(key=lambda b: -len(state.get(b["url"]) or []) if _board_platform(b["url"]) == "icims"
                       and not (board_meta["known"].get(b["_board_key"]) or {}).get("failed_at") else 0)

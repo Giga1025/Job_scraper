@@ -351,8 +351,15 @@ server error, a page that isn't the API's, a refusal), and 10 more for each of i
 answered (10 with none answering, 20 with one), is taken as down for that check: its other
 boards wait for the next one, so an outage doesn't eat the run. (It used to be "the first 10,
 while none answered": on December 30, 2026 the one Jibe site still up was asked early in a
-check, so Jibe was never taken as down, and the check waited out 100 timeouts, 21 minutes.) One of its boards is still asked every 30 seconds, and if it answers, the
-rest are read after all (a few seconds of server errors don't skip a whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
+check, so Jibe was never taken as down, and the check waited out 100 timeouts, 21 minutes.)
+A no-answer counts by what it cost the check: a refusal or a timeout counts whole, a connection
+refused at once (0.3 s, as iCIMS's portals now) hardly at all, with a paced platform's pace
+(Greenhouse, Lever) counted in. Taking iCIMS as down for its dead portals would save 10 seconds,
+and in a return in waves it would leave the portals back unread: they take seconds to read, and
+10 dead ones fail before the first of them answers. One of a platform's boards is still asked
+every 30 seconds while it's taken as down, and if it answers, its other boards are asked again,
+and 10 more with no answer take it as down again (a few seconds of server errors don't skip a
+whole platform). In iCIMS's December 2026 outage each Jibe site waited out its timeout, the
 check took 16 minutes, and Workday got no time. A board that answers "not found" counts neither
 way: it's gone, and says nothing of its platform (a Jibe site's "not found" can come from its
 company's own server; on December 22, 2026 one kept Jibe's outage from being seen, and a check
@@ -360,14 +367,14 @@ waited out 23 minutes of timeouts). Nor does "too many requests" count toward th
 is up, just asked too fast.
 
 The boards are asked in a new random order each check, so the boards a platform taken as down
-is tried through (its first 10, and the one asked every 30 seconds) are other ones each time.
-iCIMS said it would bring its sites back in waves after its December 2026 outage: whichever
-come back first are read within a check or two, not once the same first few in name order are
-back. (iCIMS portals still go biggest first, by the postings recorded, if their last check read
-them: one it couldn't read keeps its place in the new order, so during an outage they all do,
-and after it, those read since go first; as they answer, iCIMS counts as up and all its portals
-are read.) SmartRecruiters, which stops a check at its first refusal, leaves other boards unread
-each time too.
+is tried through (those asked before it was, and the one asked every 30 seconds) are other ones
+each time, not the same first few in name order. iCIMS portals still go biggest first, by the
+postings recorded, if their last check read them; one it couldn't read keeps its place in the
+new order, so during an outage they all do, and after it, those read since go first. (While
+iCIMS's dead portals fail at once, as since December 17, 2026, none of that matters for iCIMS:
+it isn't taken as down, and every portal is asked every check, so whichever come back first in
+its return in waves are read in the next check.) SmartRecruiters, which stops a check at its
+first refusal, leaves other boards unread each time too.
 
 **Greenhouse** refuses a runner that asks too fast. Once the rule above stopped the Jibe sites'
 timeouts from slowing the check (December 21, 2026), its ~1,200 boards went out 5 to 8 a second
@@ -385,9 +392,9 @@ than the check has taken so far (a run reading a few new boards doesn't wait a m
   to see whether it's back; one of its boards is asked first, and if it answers, the platform is
   read after all. Otherwise a few seconds of Greenhouse errors at the start of a check would skip
   all of it for the hour.
-- Asking again, the 10-board rule starts afresh, and "too many requests" counts as no answer: if
-  the first 10 boards asked again get none (20 if one answers), the platform's other boards wait
-  for the next check. A platform that answered once but times out everywhere else costs the run
+- Asking again, the 10-board rule starts afresh, and "too many requests" counts as no answer (a
+  whole one: it's a refusal): if the first 10 boards asked again get none (20 if one answers), the
+  platform's other boards wait for the next check. A platform that answered once but times out everywhere else costs the run
   20 more timeouts, not hundreds, and a Greenhouse still refusing costs 10 requests, not 1,200.
 - Nothing is asked again after a check that took over 10 minutes: one that slow waited out an
   outage's timeouts, and the run needs the rest (Workday reads in what's left, and a run that
