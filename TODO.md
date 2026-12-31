@@ -51,7 +51,8 @@ Jobright aren't needed.
 - [ ] **iCIMS outage** (from Dec 17, 2026): every Jibe site and classic portal times out or shows
       a maintenance page (status.icims.com too). A check now leaves a platform whose boards don't
       answer for the next check (10 timeouts or refusals, and 10 more for each that answered; a
-      connection refused at once hardly counts, so every iCIMS portal is still asked each check).
+      connection refused at once hardly counts, so every iCIMS portal is still asked each check
+      while they fail in well under 0.8 s, as since Dec 17).
       Once iCIMS is back (it said from about Jan 2, in waves), confirm the sites read again: each
       Jibe site and portal catches up from before its last good read.
 - [ ] **A time limit for the board check**: it has none of its own. One healthy site no longer

@@ -2813,24 +2813,38 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
             asked.append(url)
             if how.get("answer") == "slow":
                 time.sleep(0.06)
-                raise jm.requests.ConnectTimeout("timed out")
+                return FakeResponse("", 503)
+            if how.get("answer") == "refused slowly":
+                time.sleep(0.02)
+                raise jm.requests.ConnectionError("Connection refused")
+            if how.get("answer") == "timeout":
+                raise jm.requests.ConnectTimeout("timed out")  # (at once here; a real one takes its 30 s)
             if how.get("answer"):
                 return how["answer"]
             raise jm.requests.ConnectionError("Connection refused")
         self.patch(jm.requests, "get", get)
         # Refused at once: each is asked (and once more), and the platform isn't taken as down.
+        hosts = lambda: {jm.urlparse(u).netloc for u in asked}  # (a site answering 503 is asked at two addresses)
         with self.assertNoLogs(jm.log, level="WARNING"):
             results = jm.fetch_boards(sites, {})
-        self.assertEqual(len(set(asked)), 25)
+        self.assertEqual(len(hosts()), 25)
         self.assertEqual({r[0] for r in results.values()}, {"failed"})
-        # Timeouts, and refusals however quick, count whole.
-        for answer in ("slow", FakeResponse("", 403)):
+        # One that cost as long as BOARD_OUTAGE_COST_SECONDS counts whole; a timeout or a refusal does however long.
+        for answer in ("slow", "timeout", FakeResponse("", 403)):
             asked.clear()
             how["answer"] = answer
             with self.assertLogs(jm.log, level="WARNING") as logs:
                 jm.fetch_boards(sites, {})
-            self.assertEqual(len(set(asked)), jm.BOARD_OUTAGE_AFTER, answer)
+            self.assertEqual(len(hosts()), jm.BOARD_OUTAGE_AFTER, answer)
             self.assertTrue(any("iCIMS (Jibe): the first 10 boards read this run got no answer" in m for m in logs.output))
+        # It's its share of the check's time: one of 4 readers refused in 0.02 s cost the check 0.005 s (counts 0.125).
+        self.patch(jm, "BOARD_WORKERS", 4)
+        how["answer"] = "refused slowly"
+        asked.clear()
+        with self.assertNoLogs(jm.log, level="WARNING"):
+            jm.fetch_boards(sites, {})
+        self.assertEqual(len(hosts()), 25)
+        self.patch(jm, "BOARD_WORKERS", 1)
         # On a paced platform, its pace counts: a Lever reader's wait after each board, Greenhouse's for its turn.
         how.clear()
         self.patch(jm, "LEVER_WORKERS", 1)
@@ -2875,7 +2889,8 @@ class JibeRipplingGemBoardTests(MonitorTestCase):
         self.assertIn("30 boards read this run got no answer and 1 answered", events[down_again])  # (all of them)
 
     def test_asking_again_one_answer_takes_10_more_refusals_before_the_platform_is_taken_as_down(self):
-        # (asking again, "too many requests" counts as no answer, and the ratio holds there too)
+        # (asking again, "too many requests" counts as no answer, a whole one however quick, and the ratio holds there too)
+        self.patch(jm, "BOARD_OUTAGE_COST_SECONDS", 60)
         self.patch(jm, "GREENHOUSE_WORKERS", 1)
         boards = [{"url": f"https://boards-api.greenhouse.io/v1/boards/gh{n}/jobs", "name": f"GH {n}"} for n in range(30)]
         calls = {}
