@@ -1,0 +1,1267 @@
+# Left out by your filters
+
+Postings from the last 7 days that your role filter left out, newest first, so a role with an unusual title isn't missed. Written by the job monitor; to change what is left out, edit `role_filter` in config_all.json.
+
+## 2027-01-02
+
+- [Senior Analyst, Financial Crime](https://paypal.eightfold.ai/careers/job/274923559076) · PayPal · *senior (Senior)*
+- [Manager, Pricing](https://paypal.eightfold.ai/careers/job/274923752671) · PayPal · *senior (Manager)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639103) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639113) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639114) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639838) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639843) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639107) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639841) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639109) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639110) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639839) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639836) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639840) · Amazon · *not engineering (Operations)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639844) · Amazon · *not engineering (Operations)*
+- [Senior Product Manager, ROW UPB SupplyChain](https://www.amazon.jobs/careers/jobs/10640539) · Amazon · *senior (Senior)*
+- [Business Relationship Manager - Remote](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819829) · JPMorgan Chase · Columbus, OH, United States · *senior (Manager)*
+- [Business Relationship Manager - Remote](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819834) · JPMorgan Chase · Houston, TX, United States · *senior (Manager)*
+- [Business Relationship Manager - Remote](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819837) · JPMorgan Chase · Tempe, AZ, United States · *senior (Manager)*
+- [Not-for-Profit Relationship Manager - Remote](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819841) · JPMorgan Chase · Tempe, AZ, United States · *senior (Manager)*
+- [Business Relationship Manager - Remote](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819844) · JPMorgan Chase · Tempe, AZ, United States · *senior (Manager)*
+- [Business Banking Virtual Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820671) · JPMorgan Chase · Columbus, OH, United States · *not engineering (Business Banking)*
+- [Creative Director, Block Remote New York, NY, US](https://block.xyz/careers/jobs/5522132008) · Square / Block · *senior (Director)*
+- [Sr. Category Sourcing Manager, Amazon Kuiper Manufacturing Enterprises LLC](https://www.amazon.jobs/careers/jobs/10640425) · Amazon · *senior (Sr)*
+
+## 2027-01-01
+
+- [Principal Engagement Manager, UKGI Public Sector Delivery Team](https://www.amazon.jobs/careers/jobs/10640536) · Amazon · *senior (Principal)*
+- [Program Manager, Leo Catalog Operations, Plans & Pricing](https://www.amazon.jobs/careers/jobs/10640535) · Amazon · *senior (Manager)*
+- [J.P. Morgan Wealth Management - Private Client Investment Associate- Temecula, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820253) · JPMorgan Chase · Temecula, CA, United States · *not tech (Investment Associate)*
+- [Front-End Engineer II - AMZ10608668](https://www.amazon.jobs/jobs/10639357/apply) · Amazon (via speedyapply New Grad SWE) · New York City, NY · *frontend (Front-End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808419) · Albertsons Companies (via speedyapply New Grad SWE) · Amarillo, TX · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808206) · Albertsons Companies (via speedyapply New Grad SWE) · Garland, TX · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808245) · Albertsons Companies (via speedyapply New Grad SWE) · Corvallis, OR · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808240) · Albertsons Companies (via speedyapply New Grad SWE) · Lewisville, TX · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808229) · Albertsons Companies (via speedyapply New Grad SWE) · Bloomington, IL · *frontend (Front End)*
+- [Front End Engineering Apprentice - 1st Shift](https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019) · TTM Technologies (via speedyapply New Grad SWE) · Santa Ana, CA · *internship (Apprentice)*
+- [Associate Frontend Developer - UI/UX](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695956a3-a537-4908-9857-a0919d7f283f&jobId=587416) · Rhoback (via speedyapply New Grad SWE) · Charlottesville, VA · *frontend (Frontend)*
+- [Cloud Hardware Engineer - AWS - Early Career - 2027](https://www.amazon.jobs/jobs/10627335/apply) · Amazon (via speedyapply New Grad SWE) · Seattle, WA · *old (posted 2026-12-11)*
+- [Hospitalist Coordinator - St Cloud Hospital](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232948) · CentraCare (via speedyapply New Grad SWE) · Saint Cloud, MN · *old (posted 2026-12-23)*
+- [SAP NS2 Digital Adoption Platform DevOps Specialist - Active TS SCI Polygraph](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168781259-sap-ns2-digital-adoption-platform-devops-specialist-active-ts-sci-polygraph-?oga=true) · SAP (via speedyapply New Grad SWE) · Herndon, VA · *old (posted 2026-12-23)*
+- [Job Developer](https://recruiting.ultipro.com/hou1012houw/JobBoard/1bf12d6d-83cc-400b-8c20-2210c9595a27/OpportunityDetail?opportunityId=793f954b-488d-422e-876e-ff3b9aa73aac) · Housing Works (via speedyapply New Grad SWE) · Brooklyn, NY · *old (posted 2026-12-19)*
+- [Software Applications Specialist](https://job-boards.greenhouse.io/pyramidhealthcare/jobs/5515260008) · Pyramid Healthcare (via speedyapply New Grad SWE) · Altoona, PA · *old (posted 2026-12-18)*
+- [Founding Software Engineer](https://job-boards.greenhouse.io/aspenai/jobs/4511666009) · Aspen AI (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-12-17)*
+- [Epic BI Developer](https://recruiting.ultipro.com/net1004/JobBoard/4854471e-f2ab-4bed-a3cd-3f7a1072bfef/OpportunityDetail?opportunityId=b418e90a-7226-45c7-ba5d-1aea2314d9f1) · Network Health (via speedyapply New Grad SWE) · Menasha, WI · *old (posted 2026-12-15)*
+- [Associate Developer - Information Technology](https://united.wd108.myworkdayjobs.com/en-US/direct_apply/job/HSC---Houston-Support-Center/Associate-Developer---Information-Technology_HSC00001092) · United Airlines (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-14)*
+- [Software Developer - Remote - Contract](https://app.dover.io/apply/job/aa77a0fe-1a5f-4406-a353-83cab5f88a97/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-12)*
+- [IT Application Developer I - TKF186](https://hcre.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/565) · Trail King (via speedyapply New Grad SWE) · West Fargo, ND · *old (posted 2026-12-10)*
+- [Clinical Dietitian - St. Cloud Hospital](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232814) · CentraCare (via speedyapply New Grad SWE) · Saint Cloud, MN · *old (posted 2026-12-09)*
+- [Software Engineer - Lvl 2 Top Secret](https://lockheedmartin.eightfold.ai/careers/job/996478410374) · Lockheed Martin (via speedyapply New Grad SWE) · King of Prussia, PA · *old (posted 2026-12-09)*
+- [IT Administrator/Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713204) · Techneaux Technology Services (via speedyapply New Grad SWE) · Lafayette, LA · *old (posted 2026-12-08)*
+- [BMS Software Validation Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b850b09a-85f3-45a3-9072-51b8e5da9e81&jobId=969011) · American Battery Solutions (via speedyapply New Grad SWE) · Lake Orion, MI · *old (posted 2026-12-02)*
+- [Junior Software Engineer](https://lemonedge.bamboohr.com/careers/117) · LemonEdge (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-13)*
+- [Pre-Vocational Specialist/Job Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4655a4bd-96f0-48e7-9dbc-1bf376b6de03&jobId=569195) · UCP Heartland (via speedyapply New Grad SWE) · St. Louis, MO · *old (posted 2026-11-04)*
+- [Software Dev QA Engineer - Early Career/NPI](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24851) · Fortinet (via speedyapply New Grad SWE) · Sunnyvale, CA · *old (posted 2026-11-02)*
+- [Junior Firmware Engineer - Quantum](https://recruiting.ultipro.com/pri1023pmpc/JobBoard/dfafc2d9-d71d-42e8-810a-be81d9719fbb/OpportunityDetail?opportunityId=e4ad7d1f-caa8-447d-bb60-efa507016a54) · Pride Mobility (via speedyapply New Grad SWE) · Duryea, PA · *old (posted 2026-10-29)*
+- [Applications Developer Associate](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427191) · Texas Children's Hospital (via speedyapply New Grad SWE) · Houston, TX · *old (posted 2026-10-26)*
+- [Jr. Software QA Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24747) · Fortinet (via speedyapply New Grad SWE) · Union City, CA · *old (posted 2026-10-22)*
+- [Embedded Software Engineer II](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/99124064) · Honeywell Aerospace (via speedyapply New Grad SWE) · Phoenix, AZ · *old (posted 2026-10-22)*
+- [Software Developer](https://recruiting.ultipro.com/par1035pptl/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=1f500b28-076a-44e0-acb0-9650b6fb3b50) · Park Place Technologies (via speedyapply New Grad SWE) · Highland Heights, OH · *old (posted 2026-10-16)*
+- [Junior AI/ML Engineer - Data & Cloud Platforms](https://ats.rippling.com/mod-op/jobs/79ce8baa-a88d-49cd-bdd1-3c2ff995300c) · Mod Op (via speedyapply New Grad SWE) · Dallas, TX · *old (posted 2026-09-29)*
+- [QA Software Development Engineer](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=3e134d78-62b9-480d-9ab3-95d23ae6c6f5) · Modern Woodmen (via speedyapply New Grad SWE) · Rock Island, IL · *old (posted 2026-09-22)*
+- [Software Integration Engineer - Automation & Robotics](https://apply.workable.com/exotec/j/1E60E9F220/) · Exotec (via speedyapply New Grad SWE) · Atlanta, GA · *old (posted 2026-09-17)*
+- [2028 - Americas - New York - Asset & Wealth Management - Quantitative Investing & Solutions - Summer Analyst](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189893) · Goldman Sachs (via speedyapply New Grad AI) · New York City, NY · *internship (Summer Analyst)*
+- [Enterprise AI Support Member](https://onetp.wd1.myworkdayjobs.com/en-US/teleperformance/job/TPUS-El-Paso-TX/Enterprise-AI-Support-Member_REQ-2026-70926) · Teleperformance (via speedyapply New Grad AI) · El Paso, TX · *not engineering (Support)*
+- [AI Solutions Engineer](https://recruiting.ultipro.com/fra1012frank/JobBoard/e51857cc-39da-44b8-a30e-839c982ff791/OpportunityDetail?opportunityId=74ab11f6-3838-423c-83ab-99e2fa4cc68c) · Franklin University (via speedyapply New Grad AI) · Columbus, OH · *not tech (Solutions Engineer)*
+- [Digital Practice Specialist I AI](https://recruiting2.ultipro.com/per1007pwill/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=0f2da479-046e-4418-b7f5-abb563394216) · Perkins&Will (via speedyapply New Grad AI) · Dallas, TX · *not engineering (Specialist)*
+- [Research Coordinator - Politics and Social Change Lab and AI for Public Benefit Lab](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/201845) · Stanford University (via speedyapply New Grad AI) · Stanford, CA · *not tech (Research Coordinator)*
+- [Sales and CRM Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=44ba4eac-33ea-4ed9-92c2-47ca8e3d30f8&jobId=547243) · Isolatek International (via speedyapply New Grad AI) · Stanhope, NJ · *not engineering (Sales)*
+- [Clinical Research Coordinator I - Windreich Department of AI & Human Health](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3043635) · Mount Sinai Health System (via speedyapply New Grad AI) · USA · *not tech (Clinical Research)*
+- [Research Data Scientist - Center for Autonomous Robotic Surgery](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22931) · Cedars-Sinai (via speedyapply New Grad AI) · Los Angeles, CA · *old (posted 2026-12-23)*
+- [Fixed Income Quantitative Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d3a096d4-df6e-4422-878d-9aa57e8e3693&jobId=12333) · Victory Capital (via speedyapply New Grad AI) · Boston, MA · *old (posted 2026-12-18)*
+- [Associate Data Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=879aaef6-c150-4180-85b4-c9e581e2cd78&jobId=674060) · Seed Company (via speedyapply New Grad AI) · Arlington, TX · *old (posted 2026-12-17)*
+- [SAP Business AI Platform Architect - Agentic AI](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166947211-sap-business-ai-platform-architect-agentic-ai?oga=true) · SAP (via speedyapply New Grad AI) · USA · *old (posted 2026-12-14)*
+- [SAP Business AI Platform Architect - Agentic AI](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166951243-sap-business-ai-platform-architect-agentic-ai?oga=true) · SAP (via speedyapply New Grad AI) · Houston, TX · *old (posted 2026-12-14)*
+- [SAP Business AI Platform Architect - Agentic AI](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166952179-sap-business-ai-platform-architect-agentic-ai?oga=true) · SAP (via speedyapply New Grad AI) · Bellevue, WA · *old (posted 2026-12-14)*
+- [SAP Business AI Platform Architect - Agentic AI](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166952045-sap-business-ai-platform-architect-agentic-ai?oga=true) · SAP (via speedyapply New Grad AI) · Chicago, IL · *old (posted 2026-12-14)*
+- [Agentic AI Engineer](https://accenture.wd103.myworkdayjobs.com/en-US/avanadecareers/job/Houston-1301-Fannin-Corp/Senior-Analyst--Agentic-AI-Engineer_R00377351) · Avanade (via speedyapply New Grad AI) · Houston, TX +4 · *old (posted 2026-12-03)*
+- [Applied Data Science and Analysis Engineer](https://ataengineering.applytojob.com/apply/RIFjcVHlCy/Applied-Data-Science-And-Analysis-Engineer) · ATA Engineering (via speedyapply New Grad AI) · USA · *old (posted 2026-12-01)*
+- [Machine Learning Engineer Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164465279-machine-learning-engineer-specialist?oga=true) · SAP (via speedyapply New Grad AI) · Palo Alto, CA · *old (posted 2026-12-01)*
+- [Postdoctoral Scientist - Meyer Lab - Neurodegeneration - Data Science - and Multi-Omics - i.e. Proteomics - Metabolomics](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22060) · Cedars-Sinai (via speedyapply New Grad AI) · West Hollywood, CA · *old (posted 2026-11-17)*
+- [Hematologist-Oncologist or Medical Oncologist - $675 -000 Total Opportunity - Up to $100K Sign-On - 4-Day Clinical Week - Regional Practice Autonomy](https://recruiting2.ultipro.com/sky1006lakes/JobBoard/9dcd58e9-9155-4226-9b21-f476fcd1d29b/OpportunityDetail?opportunityId=601cab8f-5255-49ac-a62a-b3a34df9a33f) · Sky Lakes Health System (via speedyapply New Grad AI) · Klamath Falls, OR · *old (posted 2026-11-05)*
+- [Research Scientist](https://recruiting.ultipro.com/ein1000eink/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=8cf80352-db60-4dab-8b2f-d2d30ba5d5d5) · E Ink (via speedyapply New Grad AI) · Fremont, CA · *old (posted 2026-10-14)*
+- [AI/ML Engineer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0d38460f-8bf3-4cc2-b8f3-c157e2ae07dd&jobId=618168) · Quzara (via speedyapply New Grad AI) · Remote - USA · *old (posted 2026-09-24)*
+- [DCO Tech 3, Data Center Operations](https://www.amazon.jobs/careers/jobs/10640531) · Amazon · *not engineering (Operations)*
+- [Principal, Strategy & Partnerships](https://www.amazon.jobs/careers/jobs/10640529) · Amazon · *senior (Principal)*
+- [MHLS Advisor \[S\]](https://www.amazon.jobs/careers/jobs/10640522) · Amazon · *not engineering (Advisor)*
+- [Sr Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817887) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Sr)*
+- [Technical Infrastructure Program Manager, Data Center Delivery](https://www.amazon.jobs/careers/jobs/10640210) · Amazon · *senior (Manager)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640516) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640515) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640514) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640513) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640512) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640511) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640517) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640497) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640498) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640496) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640494) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640495) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640493) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640492) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician - Storm](https://www.amazon.jobs/careers/jobs/10640491) · Amazon · *not tech (Technician)*
+- [Software Engineer New Grad](https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors) · NetJets (via SimplifyJobs New Grad) · Columbus, OH · *old (posted 2026-12-14)*
+- [HR Contact Center Associate with German and English – 12-months (fixed-term) contract](https://www.amazon.jobs/careers/jobs/10636009) · Amazon · *not engineering (HR)*
+- [Sr. PCBA Manufacturing Test Engineer, Amazon Leo](https://www.amazon.jobs/careers/jobs/10640434) · Amazon · *senior (Sr)*
+- [Entry Level & Senior Software Engineer, AI Software Platform (Onsite)](https://careers.qualcomm.com/careers/job/446718120116) · Qualcomm · *senior (Senior)*
+- [Staff Software Engineer, AI Software Core](https://careers.qualcomm.com/careers/job/446716194291) · Qualcomm · *senior (Staff)*
+- [Senior Software Engineer (Platform Test)](https://careers.qualcomm.com/careers/job/446721156799) · Qualcomm · *senior (Senior)*
+- [Senior Staff Software Engineer, AI Model Enablement & Software Tools](https://careers.qualcomm.com/careers/job/446721522276) · Qualcomm · *senior (Senior)*
+- [AI Systems Software Engineer – Senior Engineer/Lead Senior Engineer](https://careers.qualcomm.com/careers/job/446721694659) · Qualcomm · *senior (Senior)*
+- [AI Software Tools Engineer (Engineer to Senior Engineer Level)](https://careers.qualcomm.com/careers/job/446722585666) · Qualcomm · *senior (Senior)*
+- [Senior/Staff Software Engineer - LLM Inference Systems & Open-Source](https://careers.qualcomm.com/careers/job/446721473809) · Qualcomm · *senior (Senior)*
+- [Compliance Specialist, Product Compliance, AWS Global Trade & Product Compliance](https://www.amazon.jobs/careers/jobs/10640432) · Amazon · *not engineering (Compliance)*
+
+## 2026-12-31
+
+- [Executive Assistant, Amazon Leo - Direct to Device](https://www.amazon.jobs/careers/jobs/10640427) · Amazon · *not engineering (Executive Assistant)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Edwardsville, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820680) · JPMorgan Chase · Edwardsville, IL, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Central St Louis, MO (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820681) · JPMorgan Chase · St Louis, MO, United States; Brentwood, MO, United States; Richmond Heights, MO, United States; Clayton, MO, United States; Webster Groves, MO, United States; Saint Charles, MO, United States; Chesterfield, MO, United States; Town and Country, MO, United States; Kirkwood, MO, United States; Des Peres, MO, United States; Ellisville, MO, United States · *not engineering (Wealth)*
+- [Sr. Software Dev Engineer, Amazon Leo Networking Software](https://www.amazon.jobs/careers/jobs/10628345) · Amazon · *senior (Sr)*
+- [Software Development Manager, Software Defined Network Control Plane](https://www.amazon.jobs/careers/jobs/10629038) · Amazon · *senior (Manager)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Greater Minnesota (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820547) · JPMorgan Chase · Minneapolis, MN, United States; Edina, MN, United States; Eden Prairie, MN, United States; Richfield, MN, United States; Apple Valley, MN, United States; Eagan, MN, United States; Lakeville, MN, United States; Saint Louis Park, MN, United States; Bloomington, MN, United States; Saint Anthony, MN, United States; Minnetonka, MN, United States; Savage, MN, United States; Plymouth, MN, United States; Shakopee, MN, United States; Columbia Heights, MN, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Wichita, KS (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820657) · JPMorgan Chase · Wichita, KS, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Beverly Hills, CA (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820684) · JPMorgan Chase · Beverly Hills, CA, United States; Burbank, CA, United States; Hollywood, CA, United States; North Hollywood, CA, United States; West Hollywood, CA, United States; Los Angeles, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Pasadena, CA (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820601) · JPMorgan Chase · Pasadena, CA, United States; Arcadia, CA, United States; San Marino, CA, United States; La Canada, CA, United States; Sierra Madre, CA, United States; Los Angeles, CA, United States; Altadena, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Des Moines, IA (including Altoona, IA and surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820659) · JPMorgan Chase · Des Moines, IA, United States; Altoona, IA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Kansas City, MO (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820668) · JPMorgan Chase · Kansas City, MO, United States; Fairway, KS, United States; Mission, KS, United States; Shawnee, KS, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Manhattan and Topeka, KS (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820670) · JPMorgan Chase · Manhattan, KS, United States; Topeka, KS, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - St Louis, MO (Tesson Ferry Township area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820675) · JPMorgan Chase · St Louis, MO, United States; Saint Louis, MO, United States; Richmond Heights, MO, United States; Webster Groves, MO, United States; Brentwood, MO, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Eastern Suburbs of St Louis, MO (Including Illinois area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820677) · JPMorgan Chase · St Louis, MO, United States; O'Fallon, MO, United States; Webster Groves, MO, United States; Alton, IL, United States; Edwardsville, IL, United States; Jennings, MO, United States; Saint Louis, MO, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Glendale and Burbank, CA (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820598) · JPMorgan Chase · Glendale, CA, United States; Burbank, CA, United States; Montrose, CA, United States; Tujunga, CA, United States; La Crescenta, CA, United States; Toluca Lake, CA, United States · *not engineering (Wealth)*
+- [Vice President Process Manager - JPMorgan Private Client](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817514) · JPMorgan Chase · Columbus, OH, United States; New York, NY, United States · *senior (Vice President)*
+- [Relationship Banker - Hilltop - Saint Joseph, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804412) · JPMorgan Chase · Saint Joseph, MI, United States · *not engineering (Banker)*
+- [Group Director](https://morganstanley.eightfold.ai/careers/job/549802288555) · Morgan Stanley · *senior (Director)*
+- [Sr Finance Manager - Latam, International Emerging FP&A](https://www.amazon.jobs/careers/jobs/10640417) · Amazon · *senior (Sr)*
+- [Apple Pay eCommerce Merchant Manager](https://jobs.apple.com/en-us/details/200703422-0157/apple-pay-ecommerce-merchant-manager?team=SFTWR) · Apple · *senior (Manager)*
+- [GPO Category Manager - Opex Global Services, Opex Global Services](https://www.amazon.jobs/careers/jobs/10640407) · Amazon · *senior (Manager)*
+- [SOX Lead, Technical Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5514304008) · Anthropic · San Francisco, CA · *senior (Lead)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808154) · Albertsons Companies (via speedyapply New Grad SWE) · Roseville, CA · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808057) · Albertsons Companies (via speedyapply New Grad SWE) · Susanville, CA · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807980) · Albertsons Companies (via speedyapply New Grad SWE) · Las Vegas, NV · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808091) · Albertsons Companies (via speedyapply New Grad SWE) · Durant, OK · *frontend (Front End)*
+- [Front End Entry Level](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807870) · Albertsons Companies (via speedyapply New Grad SWE) · Chicago, IL · *frontend (Front End)*
+- [Analog & Embedded Hardware Design Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119) · Emerson (via speedyapply New Grad SWE) · Shakopee, MN · *not software (Analog)*
+- [Care Coordinator - Embedded - Takoma Park - MD](https://job-boards.greenhouse.io/ennoblecare/jobs/4738634006) · Ennoble Care (via speedyapply New Grad SWE) · Montgomery County, MD · *old (posted 2026-12-24)*
+- [Junior Software Developer/Cobol Developer](https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008) · CyberMedia Technologies (via speedyapply New Grad SWE) · Cleveland, OH · *old (posted 2026-12-22)*
+- [Avionics - Flight Software Engineer](https://recruiting.ultipro.com/ais1000aisi/JobBoard/b22b728d-47a6-4550-9005-01c83b9a527f/OpportunityDetail?opportunityId=3ed13abc-d6ae-41c3-ac82-08b2707c1e79) · a.i. solutions (via speedyapply New Grad SWE) · Kennedy Space Center, FL · *old (posted 2026-12-21)*
+- [Software Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550471-software-engineer?oga=true) · City of New York (via speedyapply New Grad SWE) · New York City, NY · *old (posted 2026-12-19)*
+- [Care Coordinator - Embedded @ Partnered-Dialysis Clinics](https://job-boards.greenhouse.io/ennoblecare/jobs/4737229006) · Ennoble Care (via speedyapply New Grad SWE) · Gulf Breeze, FL · *old (posted 2026-12-17)*
+- [Cloud Software Engineer 2 - FST - 159](https://jobs.jobvite.com/sagecor/job/ocJeBfwu) · SageCor Solutions (via speedyapply New Grad SWE) · Hanover, MD · *old (posted 2026-12-17)*
+- [Job Developer](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103872) · The Fedcap Group (via speedyapply New Grad SWE) · Staten Island, NY · *old (posted 2026-12-16)*
+- [Software Support Specialist](https://ats.rippling.com/fellers/jobs/32f5dfbf-85fb-4eb2-872c-97d33afc142f) · Fellers (via speedyapply New Grad SWE) · Remote - Tulsa, OK · *old (posted 2026-12-15)*
+- [Software Developer - Remote](https://app.dover.io/apply/job/b76abb0b-c85d-4880-ac97-9f48396e5f96/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-12)*
+- [Financial Database Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389856-financial-database-developer?oga=true) · City of New York (via speedyapply New Grad SWE) · Queens, NY · *old (posted 2026-12-11)*
+- [Care Coordinator - Embedded @ Partnered-Dialysis Clinics](https://job-boards.greenhouse.io/ennoblecare/jobs/4735605006) · Ennoble Care (via speedyapply New Grad SWE) · Jackson, MS · *old (posted 2026-12-11)*
+- [Sigma Developer](https://ats.rippling.com/verndale-llc/jobs/862b2514-78cf-4388-8467-ae45b1ac5f06) · Verndale (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-12-11)*
+- [Junior Software Engineer - Special Operations Mission Systems](https://www.ds2.com/jobs/?gh_jid=4535099009) · DS2 (via speedyapply New Grad SWE) · Niceville, FL · *old (posted 2026-12-08)*
+- [Associate Backend Engineer](https://job-boards.greenhouse.io/rushdownstudios/jobs/4537483009) · Rushdown (via speedyapply New Grad SWE) · Saratoga Springs, NY · *old (posted 2026-12-07)*
+- [Application Analyst and Developer - Epic Cadence and Referrals](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/125555) · HealthPartners (via speedyapply New Grad SWE) · Bloomington, MN · *old (posted 2026-11-30)*
+- [Android Engineer](https://jobs.ashbyhq.com/zerohomes/3d98e999-a446-4872-ab22-95d830f4a4e7) · Zero Homes (via speedyapply New Grad SWE) · Denver, CO · *old (posted 2026-11-20)*
+- [iOS Engineer](https://jobs.ashbyhq.com/zerohomes/0ec74d62-7896-40ae-9156-8e6c1adf7065) · Zero Homes (via speedyapply New Grad SWE) · Denver, CO · *old (posted 2026-11-20)*
+- [🌎 Full Stack Developer - Remote - Contract](https://app.dover.io/apply/job/472000ba-8c86-4445-b876-f65c0954d54e/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Developer Advocate - Lune](https://zenlayer.bamboohr.com/careers/440) · Zenlayer (via speedyapply New Grad SWE) · Diamond Bar, CA · *old (posted 2026-11-17)*
+- [Software Development Engineer - New Graduate](https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606) · Shield AI (via speedyapply New Grad SWE) · San Diego, CA +2 · *old (posted 2026-11-13)*
+- [Learning Content Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c4da4d30-6e6e-4dd4-9141-60a5db3b3321&jobId=572901) · Kaeser Compressors (via speedyapply New Grad SWE) · Fredericksburg, VA · *old (posted 2026-11-11)*
+- [Applied Software R&D Engineer](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41577) · Nokia (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-11)*
+- [System Software Engineering Scientist Associate](https://utaustin.wd1.myworkdayjobs.com/en-US/utstaff/job/PICKLE-RESEARCH-CAMPUS/System-Software-Engineering-Scientist-Associate_R_00049933) · The University of Texas at Austin (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-11)*
+- [Software Engineer - Behaviors & Planning](https://ats.rippling.com/overland-ai/jobs/3dc84190-da5b-46ba-822f-61a52a34c09c) · Overland AI (via speedyapply New Grad SWE) · Seattle, WA · *old (posted 2026-11-05)*
+- [Firmware Engineer I](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19646) · Resideo (via speedyapply New Grad SWE) · Golden Valley, MN · *old (posted 2026-11-03)*
+- [Job Developer](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103731) · The Fedcap Group (via speedyapply New Grad SWE) · New York City, NY · *old (posted 2026-11-03)*
+- [Robotics Software Engineer](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11862) · Oceaneering (via speedyapply New Grad SWE) · Houston, TX · *old (posted 2026-10-30)*
+- [Jr Web Application Developer](https://recruiting2.ultipro.com/lan1022ldtg/JobBoard/db537d2c-0865-44c5-8b39-90d0bdb6e34f/OpportunityDetail?opportunityId=5e5e68a4-88c5-4e9a-8961-c3167481f5a3) · Settlor (via speedyapply New Grad SWE) · Denver, CO · *old (posted 2026-10-20)*
+- [Software Engineer II - Mobile and Web](https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5671) · Yum! Brands (via speedyapply New Grad SWE) · Plano, TX · *old (posted 2026-10-16)*
+- [Junior Software Engineer](https://ascendanalytics.bamboohr.com/careers/42) · Ascend Analytics (via speedyapply New Grad SWE) · Boulder, CO · *old (posted 2026-10-15)*
+- [Software Engineer I](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11710) · Oceaneering (via speedyapply New Grad SWE) · Hanover, MD · *old (posted 2026-10-12)*
+- [Associate Product Developer](https://ats.rippling.com/therabody/jobs/8a22f233-6c46-41f8-8dea-c0d5184c4544) · Therabody (via speedyapply New Grad SWE) · Los Angeles, CA · *old (posted 2026-10-08)*
+- [Software Development Engineer I - Mobile](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260957) · General Motors Financial Company (via speedyapply New Grad SWE) · Irving, TX · *old (posted 2026-09-24)*
+- [Software Engineer Associate](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2616874) · SAIC (via speedyapply New Grad SWE) · Pensacola, FL · *old (posted 2026-09-16)*
+- [Software Engineer - Host and Network IO](https://jobs.ashbyhq.com/cerebras/e62f91e4-3079-45aa-87ff-b848b56c54e6) · Cerebras Systems (via speedyapply New Grad SWE) · Sunnyvale, CA +1 · *old (posted 2026-09-10)*
+- [Flight Control Software Engineer I - Onsite](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871018) · Raytheon (via speedyapply New Grad SWE) · Cedar Rapids, IA · *old (posted 2026-09-10)*
+- [us AI Training Data Contributor - College Students - Remote](https://app.dover.io/apply/job/006f34e2-c6a3-4969-8352-17b2b7f91b26/) · Xperteez Technology (via speedyapply New Grad AI) · USA · *not tech (AI Training)*
+- [AI Change Manager](https://providgeconsulting.bamboohr.com/careers/143) · Providge Consulting (via speedyapply New Grad AI) · New York City, NY · *senior (Manager)*
+- [Business Data Analyst - Finance](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013894) · Emerson (via speedyapply New Grad AI) · Marshalltown, IA +1 · *not engineering (Finance)*
+- [Research Scientist I; Medicinal Chemistry](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2005040) · Curia Global (via speedyapply New Grad AI) · Buffalo, NY · *not tech (Chemistry)*
+- [Core AI Specialist](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5577) · SCOR (via speedyapply New Grad AI) · Charlotte, NC · *not engineering (Specialist)*
+- [AI-Enabled Paralegal](https://jobs.ashbyhq.com/norm/ed61b593-b9fe-4d53-ac9f-45a605b6887d) · Norm Ai (via speedyapply New Grad AI) · New York City, NY · *not engineering (Paralegal)*
+- [AI Automation Workflow Specialist](https://jobs.ashbyhq.com/matter-health/33ae397f-2d2d-4ce6-b4e9-d818b19f03ab) · Matter Health (via speedyapply New Grad AI) · Nashville, TN +1 · *not engineering (Specialist)*
+- [ICQA Data Analyst](https://www.amazon.jobs/jobs/10635263/apply) · Amazon (via speedyapply New Grad AI) · Stone Mountain, GA · *old (posted 2026-12-22)*
+- [Associate - Cyber AI and Forensics - PA Residents Only](https://cignalllc.applytojob.com/apply/vaf55stk4D/Associate-Cyber-AI-And-Forensics-PA-Residents-Only) · Cignal (via speedyapply New Grad AI) · Reedsville, PA · *old (posted 2026-12-23)*
+- [Data Analyst - Data Analytics and Reporting](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting?oga=true) · City of New York (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-12-19)*
+- [Data Scientist](https://recruiting.ultipro.com/ber1011berry/JobBoard/7a00e943-6c8a-44a9-be1e-4cfad4d24809/OpportunityDetail?opportunityId=1ce25068-0827-4e2f-8748-3bfa610fda12) · BAL Immigration Law (via speedyapply New Grad AI) · Richardson, TX · *old (posted 2026-12-18)*
+- [Associate Data Scientist](https://insymetri.breezy.hr/p/7d137208623f-associate-data-scientist) · Insymetri (via speedyapply New Grad AI) · Orem, UT · *old (posted 2026-12-18)*
+- [Statistical Data Analyst](https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45015) · University of South Florida (via speedyapply New Grad AI) · Tampa, FL · *old (posted 2026-12-18)*
+- [Data Scientist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&jobId=523910) · CarParts.com (via speedyapply New Grad AI) · Long Beach, CA · *old (posted 2026-12-09)*
+- [AI Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&jobId=523913) · CarParts.com (via speedyapply New Grad AI) · Long Beach, CA · *old (posted 2026-12-09)*
+- [Research Scientist for Life Course Epidemiology - World Trade Center Health Registry](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333426-research-scientist-for-life-course-epidemiology-world-trade-center-health-registry?oga=true) · City of New York (via speedyapply New Grad AI) · Long Island City, NY · *old (posted 2026-12-09)*
+- [Data Engineer - Bureau of Data Technology & Strategy](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332916-data-engineer-bureau-of-data-technology-strategy?oga=true) · City of New York (via speedyapply New Grad AI) · Long Island City, NY · *old (posted 2026-12-09)*
+- [Research Scientist for Disaster Epidemiology - World Trade Center Health Registry](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333446-research-scientist-for-disaster-epidemiology-world-trade-center-health-registry?oga=true) · City of New York (via speedyapply New Grad AI) · Long Island City, NY · *old (posted 2026-12-09)*
+- [Data Scientist Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810053) · JPMorgan Chase (via speedyapply New Grad AI) · Plano, TX · *old (posted 2026-12-02)*
+- [Data Engineer](https://graybar.wd1.myworkdayjobs.com/en-US/careers/job/Corporate-Chesterfield-MO/Data-Engineer_R264635-2) · Graybar (via speedyapply New Grad AI) · Missouri, USA · *old (posted 2026-12-01)*
+- [Quantitative Trading & Research - United States - 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810432) · JPMorgan Chase (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-11-19)*
+- [AI Research Engineer - Multiomics and Imaging](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009068) · Vanderbilt University (via speedyapply New Grad AI) · Nashville, TN · *old (posted 2026-11-02)*
+- [Research Scientist or Postdoctoral Research Fellow - Pharmacology & Neuro Ops](https://hcps.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/588) · Creighton University (via speedyapply New Grad AI) · Omaha, NE · *old (posted 2026-10-22)*
+- [Embodied AI / VLA Research Engineer](https://jobs.ashbyhq.com/maxinsights/79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8) · Maxinsights (via speedyapply New Grad AI) · Santa Clara, CA · *old (posted 2026-10-07)*
+- [Jr Data Engineer](https://recruiting.ultipro.com/gen1035genfu/JobBoard/9ccf9681-5b6b-44d6-87dc-a0462f75a6e3/OpportunityDetail?opportunityId=3775007b-14db-4f91-b165-890bcd5f27fe) · Gen II Fund Services (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-09-30)*
+- [Data Science Associate](https://job-boards.greenhouse.io/onyxodds/jobs/4409822009) · Onyx Games (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-09-21)*
+- [Part Time (30 hour) Associate Banker - Winchester Rd (New Build) - Huntsville, AL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808866) · JPMorgan Chase · Huntsville, AL, United States · *not engineering (Associate Banker)*
+- [Private Wealth Management International Registered Client Service Associate - Bilingual: Spanish/English](https://morganstanley.eightfold.ai/careers/job/549802288299) · Morgan Stanley · *not engineering (Wealth)*
+- [Branch Administrator](https://morganstanley.eightfold.ai/careers/job/549802276664) · Morgan Stanley · *not engineering (Branch)*
+- [Resident Manager](https://morganstanley.eightfold.ai/careers/job/549800104907) · Morgan Stanley · *senior (Manager)*
+- [Senior Treasury Analyst, Regional Treasury Center APAC](https://www.amazon.jobs/careers/jobs/10640396) · Amazon · *senior (Senior)*
+- [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/careers/jobs/10640394) · Amazon · *internship (intern)*
+- [Sr. Software Development Engineer, Leo Autopilot](https://www.amazon.jobs/careers/jobs/10640393) · Amazon · *senior (Sr)*
+- [Legal Counsel III - AMZ10539790](https://www.amazon.jobs/careers/jobs/10640260) · Amazon · *not engineering (Legal)*
+- [Manager III, Plan/Dev - AMZ10563851](https://www.amazon.jobs/careers/jobs/10640259) · Amazon · *senior (Manager)*
+- [Industrial Designer III - AMZ10590867](https://www.amazon.jobs/careers/jobs/10640258) · Amazon · *not engineering (Designer)*
+- [Revenue Operations Manager](https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002) · Databricks · Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington · *senior (Manager)*
+- [Branch Operations Lead - Brooklyn North, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814474) · JPMorgan Chase · Brooklyn, NY, United States · *senior (Lead)*
+- [Relationship Banker - Townline and Lake - Mundelein, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820556) · JPMorgan Chase · Mundelein, IL, United States · *not engineering (Banker)*
+- [Relationship Banker - Frederick Branch - Frederick, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820644) · JPMorgan Chase · Frederick, CO, United States · *not engineering (Banker)*
+- [End User AI Change Lead](https://morganstanley.eightfold.ai/careers/job/549801759504) · Morgan Stanley · *senior (Lead)*
+- [Corporate Counsel, Amazon Supply Chain Services](https://www.amazon.jobs/careers/jobs/10637127) · Amazon · *not engineering (Counsel)*
+- [Technical Support III - QA Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210758571) · JPMorgan Chase · Tampa, FL, United States · *not tech (Technical Support)*
+- [Lead Data Scientist-Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820635) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Executive Protection Manager, Protective Services Operations](https://www.amazon.jobs/careers/jobs/10576477) · Amazon · *senior (Manager)*
+- [Process Assistant](https://www.amazon.jobs/careers/jobs/10640237) · Amazon · *not engineering (Assistant)*
+- [Process Assistant](https://www.amazon.jobs/careers/jobs/10640236) · Amazon · *not engineering (Assistant)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10640233) · Amazon · *senior (Sr)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Des Moines, IA (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760761) · JPMorgan Chase · Des Moines, IA, United States · *not engineering (Wealth)*
+- [Relationship Banker - Stevens Creek Branch - Cupertino, CA (Mandarin and English Bilingual Preferred)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820600) · JPMorgan Chase · Cupertino, CA, United States · *not engineering (Banker)*
+- [Regional Workplace Operations Manager](https://boards.greenhouse.io/robinhood/jobs/8521435?t=gh_src=&gh_jid=8521435) · Robinhood · New York, NY · *senior (Manager)*
+- [Branch Manager -South Broward Silver Lakes](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820111) · JPMorgan Chase · Pembroke Pines, FL, United States · *senior (Manager)*
+- [Analytics Business Partner Menlo Park, CA ⋅ Washington, DC ⋅ New York, NY ⋅ San Francisco, CA Data & Analytics Data Engineering Finance](https://www.metacareers.com/profile/job_details/1140029915668368) · Meta · *not tech (Partner)*
+- [Relationship Banker - Northeast Market (Humble/Kingwood TX Area) -Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819912) · JPMorgan Chase · Humble, TX, United States · *not engineering (Banker)*
+- [Branch Manager - Central South Market - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820575) · JPMorgan Chase · Chicago, IL, United States · *senior (Manager)*
+- [Program Manager II, Operations](https://www.amazon.jobs/careers/jobs/10640208) · Amazon · *senior (Manager)*
+- [Sr. Sales Operations Lead — Mid-Market & Customer Growth, Amazon Shipping](https://www.amazon.jobs/careers/jobs/10638167) · Amazon · *senior (Sr)*
+- [Principal Technical Program Manager, Amazon Leo Bus Software and Flight](https://www.amazon.jobs/careers/jobs/10640194) · Amazon · *senior (Principal)*
+- [J.P. Morgan Advisors Business Management - Vice President- Jersey City, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803972) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Vice President)*
+- [Senior Account Rep, CN MCCF DSR and Account management team](https://www.amazon.jobs/careers/jobs/10640180) · Amazon · *senior (Senior)*
+- [Private Client Banker - Magnolia Branch - Magnolia, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809487) · JPMorgan Chase · Seattle, WA, United States · *not engineering (Banker)*
+- [Private Client Banker - Gravelly Lake Drive Branch - Lakewood, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810502) · JPMorgan Chase · Lakewood, WA, United States · *not engineering (Banker)*
+- [Private Client Banker - Twin Lakes Branch - Federal Way, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814186) · JPMorgan Chase · Federal Way, WA, United States · *not engineering (Banker)*
+- [Marketing Strategy Senior Associate-Paid Channels](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818861) · JPMorgan Chase · Columbus, OH, United States · *senior (Senior)*
+- [2027 Registered Client Service Associate - Gilbert, AZ](https://morganstanley.eightfold.ai/careers/job/549802007512) · Morgan Stanley · *not engineering (Client Service)*
+- [2027 Registered Client Service Associate - Tampa, FL](https://morganstanley.eightfold.ai/careers/job/549802007503) · Morgan Stanley · *not engineering (Client Service)*
+- [Principal Risk Manager, Law Enforcement Engagement, Security Operations Group](https://www.amazon.jobs/careers/jobs/10635079) · Amazon · *senior (Principal)*
+- [Shift Assistant, DMX2](https://www.amazon.jobs/careers/jobs/10638801) · Amazon · *not engineering (Assistant)*
+- [Data Center Facility Operations Manager](https://www.amazon.jobs/careers/jobs/10639246) · Amazon · *senior (Manager)*
+- [J.P. Morgan Advisors - Client Service Manager - Dallas, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788212) · JPMorgan Chase · Dallas, TX, United States · *senior (Manager)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802168168) · Morgan Stanley · *not engineering (Client Service)*
+- [Sr. Solutions Architect, Amazon Leo](https://www.amazon.jobs/careers/jobs/10640169) · Amazon · *senior (Sr)*
+- [Account Executive, Digital Sales](https://www.fireblocks.com/careers/position?gh_jid=4739364006) · Fireblocks · New York · *not tech (Account Executive)*
+- [Retail Customer Service Account Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820293) · JPMorgan Chase · Houston, TX, United States · *not engineering (Customer Service)*
+- [Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802275151) · Morgan Stanley · *not engineering (Client Service)*
+- [Computer Science Research Fellow](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Computer-Science-Research-Fellow_RQ4085623) · Mass General Brigham (via SimplifyJobs New Grad) · Boston, MA · *old (posted 2026-11-06)*
+- [Data Center Project Manager I, Critical Projects Implementation](https://www.amazon.jobs/careers/jobs/10640167) · Amazon · *senior (Manager)*
+- [Designer Remote Bay Area, CA, US](https://block.xyz/careers/jobs/5507709008) · Square / Block · *not engineering (Designer)*
+- [Private Client Banker, SW Pittsburgh Market, Pittsburgh, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819989) · JPMorgan Chase · Pittsburgh, PA, United States · *not engineering (Banker)*
+- [Relationship Banker - North Louisiana Market - Shreveport, LA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820480) · JPMorgan Chase · Shreveport, LA, United States; Bossier City, LA, United States · *not engineering (Banker)*
+- [Part Time (30 Hours) Associate Banker, Boston, MA Area - Back Bay Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819810) · JPMorgan Chase · Boston, MA, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Selden, NY - Selden Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820278) · JPMorgan Chase · Selden, NY, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, West Windsor, NJ - West Windsor Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820335) · JPMorgan Chase · West Windsor, NJ, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Albany, NY - Albany Wolf Rd BranchRoad](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820406) · JPMorgan Chase · Albany, NY, United States · *not engineering (Associate Banker)*
+- [Investigation SME, Flex Investigations and Offboarding](https://www.amazon.jobs/careers/jobs/10611096) · Amazon · *not engineering (Investigations)*
+- [Prototyping Architect, PACE (London), PACE (Prototyping AI and Customer Engineering)](https://www.amazon.jobs/careers/jobs/10638507) · Amazon · *not tech (Customer Engineering)*
+- [Delivery Consultant, AI/ML, Professional Services](https://www.amazon.jobs/careers/jobs/10640162) · Amazon · *not engineering (Consultant)*
+- [Associate Banker, 30 Hours, Downtown Boston, MA Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781161) · JPMorgan Chase · Boston, MA, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 20 Hours, South Euclid, OH - Cedar and Warrensville Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819233) · JPMorgan Chase · South Euclid, OH, United States · *not engineering (Associate Banker)*
+- [Postdoctoral Research Fellowship - Medical Artificial Intelligence](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Research-Fellowship---Medical-Artificial-Intelligence_RQ4083804) · Mass General Brigham (via SimplifyJobs New Grad) · Boston, MA · *old (posted 2026-10-21)*
+- [Critical Facilities Technician, Data Center Engineering Operations](https://www.amazon.jobs/careers/jobs/10640161) · Amazon · *not tech (Facilities)*
+- [Critical Facilities Technician, Data Center Engineering Operations](https://www.amazon.jobs/careers/jobs/10640160) · Amazon · *not tech (Facilities)*
+- [Critical Facilities Technician, Data Center Engineering Operations](https://www.amazon.jobs/careers/jobs/10640159) · Amazon · *not tech (Facilities)*
+- [Loss Prevention Specialist, Security and Loss Prevention](https://www.amazon.jobs/careers/jobs/10637259) · Amazon · *not engineering (Specialist)*
+- [Front End Engineer II, Amazon Connect - Contact Control Panel](https://www.amazon.jobs/careers/jobs/10617932) · Amazon · *frontend (Front End)*
+- [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3) · Kraken · United States · *senior (Lead)*
+- [Part Time (30 Hours) Associate Banker, Brooklyn NY - Brighton East Branch, Bilingual Russian Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820151) · JPMorgan Chase · Brooklyn, NY, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Brooklyn NY - Kings Highway and E 17th Branch, Bilingual Russian Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820208) · JPMorgan Chase · Brooklyn, NY, United States · *not engineering (Associate Banker)*
+- [Graduate Area Manager:in - Raum Bremen](https://www.amazon.jobs/careers/jobs/10640145) · Amazon · *senior (Manager)*
+- [Graduate Area Manager - Hof, Bayern](https://www.amazon.jobs/careers/jobs/10640142) · Amazon · *senior (Manager)*
+- [Graduate Logistik Manager:in - Raum Oldenburg](https://www.amazon.jobs/careers/jobs/10640140) · Amazon · *senior (Manager)*
+- [Part Time (20 Hours) Associate Banker, Las Vegas, NV - Silverado Ranch and Maryland Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818609) · JPMorgan Chase · Las Vegas, NV, United States · *not engineering (Associate Banker)*
+- [Full Time (40 Hours) Associate Banker, Kingman, Arizona - Kingman and Stockton Hill Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818949) · JPMorgan Chase · Kingman, AZ, United States · *not engineering (Associate Banker)*
+- [Category Manager HRV Selection, Amazon Now](https://www.amazon.jobs/careers/jobs/10640136) · Amazon · *senior (Manager)*
+- [Prod Compliance Sr. Associate, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/careers/jobs/10639847) · Amazon · *senior (Sr)*
+- [Prod Compliance Sr. Associate, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/careers/jobs/10639848) · Amazon · *senior (Sr)*
+- [Prod Compliance Sr. Associate, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/careers/jobs/10639845) · Amazon · *senior (Sr)*
+- [Prod Compliance Sr. Associate, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/careers/jobs/10639849) · Amazon · *senior (Sr)*
+- [Senior Risk Manager, Regulatory Intelligence, Safety, & Compliance (RISC)](https://www.amazon.jobs/careers/jobs/10639953) · Amazon · *senior (Senior)*
+- [Risk Specialist, Inventory Trust](https://www.amazon.jobs/careers/jobs/10639945) · Amazon · *not engineering (Specialist)*
+- [Transportation Specialist - Transportation, NOC Outbound](https://www.amazon.jobs/careers/jobs/10639941) · Amazon · *not engineering (Specialist)*
+- [Transportation Specialist - Transportation, NOC Outbound](https://www.amazon.jobs/careers/jobs/10639926) · Amazon · *not engineering (Specialist)*
+- [Program Manager II, BAR](https://www.amazon.jobs/careers/jobs/10639902) · Amazon · *senior (Manager)*
+- [J.P. Morgan Wealth Management - Executive Director, Business Transformation Project Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812731) · JPMorgan Chase · New York, NY, United States · *senior (Director)*
+- [Digital Marketing Business Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814694) · JPMorgan Chase · Wilmington, DE, United States; Columbus, OH, United States · *not engineering (Marketing)*
+- [Customer Engagement Marketing Strategy Lead - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815683) · JPMorgan Chase · OH, United States · *senior (Lead)*
+- [Data Center Controls Technician, AWS Controls Engineering](https://www.amazon.jobs/careers/jobs/10639901) · Amazon · *not tech (Technician)*
+- [Silicon & Systems Engineer](https://www.amazon.jobs/careers/jobs/10639869) · Amazon · *not software (Silicon)*
+- [Associate Community Manager, Selling Partner Communities](https://www.amazon.jobs/careers/jobs/10639870) · Amazon · *senior (Manager)*
+- [Branch Manager - Firestone Branch - Firestone, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820300) · JPMorgan Chase · Firestone, CO, United States · *senior (Manager)*
+- [Relationship Banker - Southcenter Branch, Tukwila, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820557) · JPMorgan Chase · Tukwila, WA, United States · *not engineering (Banker)*
+- [Sr. Infrastructure Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921) · Salesforce · 5 Locations · *senior (Sr)*
+- [Senior Design Innovation Engineer, WWEI Design Innovation](https://www.amazon.jobs/careers/jobs/10639827) · Amazon · *senior (Senior)*
+- [Research Scientist Intern, Robotics Burlingame, CA AI Research Internship - PhD Artificial Intelligence Research Machine Learning](https://www.metacareers.com/profile/job_details/1471718241508516) · Meta · *internship (Intern)*
+- [Relationship Banker - Port Orchard Branch - Port Orchard, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820564) · JPMorgan Chase · Port Orchard, WA, United States · *not engineering (Banker)*
+- [Security Industry Specialist (SIS), Compliance Assessments (L5), Compliance Operations](https://www.amazon.jobs/careers/jobs/10639822) · Amazon · *not engineering (Specialist)*
+- [Sr. Product Manager - Tech, AWS Compliance & Security Assurance](https://www.amazon.jobs/careers/jobs/10639810) · Amazon · *senior (Sr)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639802) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, GSS - Design Production](https://www.amazon.jobs/careers/jobs/10639803) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639801) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639800) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639798) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639797) · Amazon · *not engineering (Design)*
+- [Visual Design Associate, Global Shared Services - Prime Video](https://www.amazon.jobs/careers/jobs/10639796) · Amazon · *not engineering (Design)*
+- [Sr. Business Development Manager, Strategic Vendor Acceleration (SVA)](https://www.amazon.jobs/careers/jobs/10639787) · Amazon · *senior (Sr)*
+- [Sr Mechatronics Tech (SMRT) - Rapid Response Team, OMHS Field Technical Support](https://www.amazon.jobs/careers/jobs/10639786) · Amazon · *senior (Sr)*
+- [Sr Mechatronics Tech (SMRT) - Rapid Response Team, OMHS Technical Support](https://www.amazon.jobs/careers/jobs/10639785) · Amazon · *senior (Sr)*
+- [Sr Mechatronics Tech (SMRT), OneMHS](https://www.amazon.jobs/careers/jobs/10639780) · Amazon · *senior (Sr)*
+- [Sr Mechatronics Tech (SMRT), OneMHS](https://www.amazon.jobs/careers/jobs/10639776) · Amazon · *senior (Sr)*
+- [Senior Production Planner, Amazon Manufacturing Services](https://www.amazon.jobs/careers/jobs/10639774) · Amazon · *senior (Senior)*
+- [Audit Manager, Internal Audit, World Wide Amazon Stores](https://www.amazon.jobs/careers/jobs/10639773) · Amazon · *senior (Manager)*
+- [Senior Associate, Customer Engagement Marketing](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818852) · JPMorgan Chase · Wilmington, DE, United States; New York, NY, United States · *senior (Senior)*
+- [Principal Account Executive, Professional Services](https://www.amazon.jobs/careers/jobs/10639258) · Amazon · *senior (Principal)*
+- [Sr Account Executive, Professional Services](https://www.amazon.jobs/careers/jobs/10639255) · Amazon · *senior (Sr)*
+- [ASICS Design Verification Engineer- (Multiple Levels)](https://careers.qualcomm.com/careers/job/446722993858) · Qualcomm · *not software (Design Verification)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10639762) · Amazon · *not engineering (Specialist)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639742) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639740) · Amazon · *senior (Senior)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639736) · Amazon · *not tech (Technician)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639735) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639734) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639730) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639728) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639725) · Amazon · *senior (Senior)*
+- [Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10639719) · Amazon · *senior (Senior)*
+- [Risk Manager, Selling Partner Services](https://www.amazon.jobs/careers/jobs/10639700) · Amazon · *senior (Manager)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - North Central San Diego, CA (area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820366) · JPMorgan Chase · San Diego, CA, United States; Ramona, CA, United States; Poway, CA, United States; Escondido, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - South San Diego, CA (area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820381) · JPMorgan Chase · San Diego, CA, United States; Alpine, CA, United States; Bonita, CA, United States; Chula Vista, CA, United States; El Cajon, CA, United States; Imperial Beach, CA, United States; Santee, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Northern San Diego, CA (area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820398) · JPMorgan Chase · Del Mar, CA, United States; San Marcos, CA, United States; Carlsbad, CA, United States; Encinitas, CA, United States; Escondido, CA, United States; Solana Beach, CA, United States; Vista, CA, United States; Oceanside, CA, United States; San Diego, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Corona / Chino Hill, CA (area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820417) · JPMorgan Chase · Chino Hills, CA, United States; Chino, CA, United States; Corona, CA, United States; Ontario, CA, United States; Eastvale, CA, United States; Riverside, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - East Inland Empire, CA (including surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820562) · JPMorgan Chase · Palm Springs, CA, United States; Loma Linda, CA, United States; Riverside, CA, United States; Redlands, CA, United States; San Bernardino, CA, United States; Yucaipa, CA, United States; Rancho Mirage, CA, United States; La Quinta, CA, United States; Calimesa, CA, United States; Beaumont, CA, United States; Palm Desert, CA, United States; Moreno Valley, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - North Inland Empire, CA (including the High Desert)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820572) · JPMorgan Chase · Rancho Cucamonga, CA, United States; Upland, CA, United States; Fontana, CA, United States; Glendora, CA, United States; La Verne, CA, United States; Ontario, CA, United States; Rialto, CA, United States; Claremont, CA, United States; Hesperia, CA, United States; Apple Valley, CA, United States; Victorville, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - East San Fernando Valley, CA (Studio City, Sherman Oaks, Van Nuys and Encino)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820585) · JPMorgan Chase · Sherman Oaks, CA, United States; Van Nuys, CA, United States; Studio City, CA, United States; Encino, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor- Central San Diego, CA (including La Jolla and La Mesa)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820374) · JPMorgan Chase · La Jolla, CA, United States; San Diego, CA, United States; La Mesa, CA, United States · *not engineering (Wealth)*
+- [Anti-money Laundering Risk – Enhanced Due Diligence (AML Risk Assistant Vice President)](https://morganstanley.eightfold.ai/careers/job/549802099205) · Morgan Stanley · *senior (Vice President)*
+- [Senior Staff Hardware Verification Engineer - Cork, Ireland](https://careers.qualcomm.com/careers/job/446721194763) · Qualcomm · *senior (Senior)*
+- [Temporary Student Support - Retail Strategy](https://jobs.wkkellogg.com/us/en/job/18406) · WK Kellogg Co (via SimplifyJobs New Grad) · Battle Creek, MI · *not engineering (Support)*
+- [Sr. Technical Program Manager, WW Sustainability](https://www.amazon.jobs/careers/jobs/10639693) · Amazon · *senior (Sr)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Temecula, CA (Temecula Valley and surrounding areas)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820389) · JPMorgan Chase · Temecula, CA, United States; Hemet, CA, United States; Fallbrook, CA, United States; Murrieta, CA, United States; Lake Elsinore, CA, United States; Menifee, CA, United States; Wildomar, CA, United States; Winchester, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Palmdale and Lancaster, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820588) · JPMorgan Chase · Palmdale, CA, United States; Lancaster, CA, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Northridge and Santa Clarita, CA (area)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820594) · JPMorgan Chase · Northridge, CA, United States; Chatsworth, CA, United States; Canyon Country, CA, United States; Granada Hills, CA, United States; Newhall, CA, United States; Porter Ranch, CA, United States; San Fernando, CA, United States; Santa Clarita, CA, United States; Stevenson Ranch, CA, United States; Valencia, CA, United States · *not engineering (Wealth)*
+- [Laboratory Data Processing Technician](https://jobs.battelle.org/us/en/job/76668) · Battelle (via SimplifyJobs New Grad) · Columbus, OH · *not tech (Technician)*
+
+## 2026-12-30
+
+- [Senior Product Manager, Channel Strategy & Analytics, Amazon Marketplace](https://www.amazon.jobs/careers/jobs/10636291) · Amazon · *senior (Senior)*
+- [Certified Pharmacy Technician, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639670) · Amazon · *not tech (Technician)*
+- [Software Engineer, Endpoint Networking (Technical Leadership) Bellevue, WA ⋅ Menlo Park, CA Software Engineering Infrastructure Network Engineering Engineering](https://www.metacareers.com/profile/job_details/1603944021501959) · Meta · *senior (Technical Leadership)*
+- [Global Security Head of Retail Menlo Park, CA Legal, Finance, Facilities & Admin Physical Security](https://www.metacareers.com/profile/job_details/1609995150178094) · Meta · *senior (Head of)*
+- [Customer Experience Representative, Trump Accounts](https://boards.greenhouse.io/robinhood/jobs/8522739?t=gh_src=&gh_jid=8522739) · Robinhood · Denver, CO · *not engineering (Representative)*
+- [Software Development Manager, Reliability and Integration Intelligence, Amazon Leo Direct to Device Software](https://www.amazon.jobs/careers/jobs/10637718) · Amazon · *senior (Manager)*
+- [ASIC Engineer, Foundry and IP Sunnyvale, CA ⋅ Austin, TX Facebook Infrastructure Data Center Design Engineering Hardware](https://www.metacareers.com/profile/job_details/2247983762446649) · Meta · *not software (ASIC)*
+- [Regional Quality Manager - Megasite Sarpy County, NE ⋅ Bowling Green, OH ⋅ Miami, Florida ⋅ Remote, US Data Center Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/1533953038154910) · Meta · *senior (Manager)*
+- [Director, Technical Program Management (Ranking AI) Sunnyvale, CA ⋅ Bellevue, WA ⋅ Menlo Park, CA Technical Program Management Program Management](https://www.metacareers.com/profile/job_details/2161686134610956) · Meta · *senior (Director)*
+- [Process Assistant, Global RAD Operations](https://www.amazon.jobs/careers/jobs/10639619) · Amazon · *not engineering (Assistant)*
+- [Delivery Station Customer Service Associate, DSL](https://www.amazon.jobs/careers/jobs/10639618) · Amazon · *not engineering (Customer Service)*
+- [Part Time (30 Hours) Associate Banker, Redondo Beach Blvd & Raymond Branch, Gardena, CA Bilingual Korean Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812348) · JPMorgan Chase · Gardena, CA, United States · *not engineering (Associate Banker)*
+- [DCEO Chief Engineer, ADC DCEO](https://www.amazon.jobs/careers/jobs/10639609) · Amazon · *senior (Chief)*
+- [Staff Pharmacist - Richardson, TX, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639610) · Amazon · *senior (Staff)*
+- [Sr Technical Program Manager, Content & Multimodal IR Runtime Services](https://www.amazon.jobs/careers/jobs/10637081) · Amazon · *senior (Sr)*
+- [Investment Banking - Capital Markets - Junior Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542) · JPMorgan Chase · New York, NY, United States · *not tech (Investment Banking)*
+- [Senior Product Delivery Associate- Loan IQ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792607) · JPMorgan Chase · Newark, DE, United States; Plano, TX, United States; Chicago, IL, United States · *senior (Senior)*
+- [Senior Product Support Associate- Digital Onboarding](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806778) · JPMorgan Chase · Plano, TX, United States · *senior (Senior)*
+- [Senior Technical Account Manager](https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1) · Snowflake · *senior (Senior)*
+- [Customer Success Manager, Contentful](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393) · Salesforce · Colorado - Denver · *senior (Manager)*
+- [Equipment Operations Engineer, Amazon Leo – Hardware Supply Chain, Machine Shop](https://www.amazon.jobs/careers/jobs/10639586) · Amazon · *not software (Hardware)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10639584) · Amazon · *not engineering (Specialist)*
+- [Staff Pharmacist - Elmwood, LA, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639581) · Amazon · *senior (Staff)*
+- [Data Center Technician, DCC Communities](https://www.amazon.jobs/careers/jobs/10624305) · Amazon · *not tech (Technician)*
+- [Relationship Banker, Wilkinsburg Branch, Wilkinsburg, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790049) · JPMorgan Chase · Wilkinsburg, PA, United States · *not engineering (Banker)*
+- [Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639568) · Amazon · *senior (Staff)*
+- [Overnight Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639567) · Amazon · *senior (Staff)*
+- [Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639569) · Amazon · *senior (Staff)*
+- [Data Center Facility Operations Manager](https://www.amazon.jobs/careers/jobs/10639245) · Amazon · *senior (Manager)*
+- [Research Scientist Intern, Central Applied Science (PhD) Menlo Park, CA ⋅ New York, NY Research](https://www.metacareers.com/profile/job_details/1582569213186235) · Meta · *internship (Intern)*
+- [Data Center Capacity & Network Manager Los Lunas, NM ⋅ Mesa, AZ ⋅ Goodyear, AZ ⋅ El Paso, TX Infrastructure Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/1465440579993286) · Meta · *senior (Manager)*
+- [Part Time (30 Hours) Associate Banker, Show Low, AZ - Show Low Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820212) · JPMorgan Chase · Show Low, AZ, United States · *not engineering (Associate Banker)*
+- [Part Time (30-Hours) Associate Banker, Stayton, OR - Stayton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820237) · JPMorgan Chase · Stayton, OR, United States · *not engineering (Associate Banker)*
+- [Part Time (20-Hours) Associate Banker, Silverton, OR - Silverton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820240) · JPMorgan Chase · Silverton, OR, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Show Low, AZ - Show Low Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820360) · JPMorgan Chase · Show Low, AZ, United States · *not engineering (Associate Banker)*
+- [Customer Success Manager, Senior Manager](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889) · Salesforce · New York - Remote · *senior (Manager)*
+- [Area Manager](https://www.amazon.jobs/careers/jobs/10639555) · Amazon · *senior (Manager)*
+- [Overnight Staff Pharmacist, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639553) · Amazon · *senior (Staff)*
+- [Technical Infrastructure Program Manager - Government Fiber Deployment, Government Fiber Deployment, Global Connectivity Infrastructure Development](https://www.amazon.jobs/careers/jobs/10639552) · Amazon · *senior (Manager)*
+- [Senior Vendor Manager, Wireless](https://www.amazon.jobs/careers/jobs/10639550) · Amazon · *senior (Senior)*
+- [AML Models Analytics Lead Menlo Park, CA Security Data & Analytics Artificial Intelligence Program Management Privacy](https://www.metacareers.com/profile/job_details/1556258143188105) · Meta · *senior (Lead)*
+- [Global Supply Manager, AI Infrastructure Bellevue, WA ⋅ Menlo Park, CA AI Infrastructure Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/2567900767053390) · Meta · *senior (Manager)*
+- [Network Development Manager Menlo Park, CA Infrastructure Engineering](https://www.metacareers.com/profile/job_details/1872280647276301) · Meta · *senior (Manager)*
+- [Mechanical Subject Matter Expert, Data Center Operations Ashburn, VA ⋅ Beaver Dam, WI ⋅ Rosemount, MN Data Center Data Center Operations](https://www.metacareers.com/profile/job_details/2781256275574469) · Meta · *not engineering (Expert)*
+- [AI Analytics Strategy And Execution-Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793569) · JPMorgan Chase · Columbus, OH, United States; Plano, TX, United States · *senior (Senior)*
+- [Branch Manager - Northeast PA Market Hire](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794617) · JPMorgan Chase · Doylestown, PA, United States · *senior (Manager)*
+- [Associate Banker, 30 Hours, Zachary, LA - Zachary Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818904) · JPMorgan Chase · Zachary, LA, United States · *not engineering (Associate Banker)*
+- [Data Product Owner Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819851) · JPMorgan Chase · Columbus, OH, United States · *senior (Lead)*
+- [Part Time (30 Hours) Associate Banker, Chandler, AZ - Chandler Heights and Arizona Ave Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820232) · JPMorgan Chase · Chandler, AZ, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - North Louisiana Market - Shreveport, LA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820485) · JPMorgan Chase · Shreveport, LA, United States · *not engineering (Banker)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802228506) · Morgan Stanley · *not engineering (Client Service)*
+- [Sr. Product Manager - Tech, SMGS Ops - Sales Planning & Policy](https://www.amazon.jobs/careers/jobs/10634486) · Amazon · *senior (Sr)*
+- [Aerospace Hardware Field Service Engineer, Prime Air](https://www.amazon.jobs/careers/jobs/10639543) · Amazon · *not tech (Field Service)*
+- [Procurement & Strategy Manager, GSCTP](https://www.amazon.jobs/careers/jobs/10639537) · Amazon · *senior (Manager)*
+- [Structural Design Engineer - FEA (Intern) Sunnyvale, CA ⋅ Redmond, WA ⋅ Seattle, WA AR/VR Facebook Reality Labs Internship - Engineering, Tech & Design Engineering Hardware](https://www.metacareers.com/profile/job_details/1763344164969127) · Meta · *internship (Intern)*
+- [Research Scientist Intern, Machine Learning for Robust 3D Perception (PhD) Redmond, WA AI Research Research](https://www.metacareers.com/profile/job_details/1482835147112669) · Meta · *internship (Intern)*
+- [JPM Senior Private Client Banker - Menlo Park Sand Hill Branch - Menlo Park, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808610) · JPMorgan Chase · Menlo Park, CA, United States · *senior (Senior)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802274304) · Morgan Stanley · *not engineering (Client Service)*
+- [AI Data Specialist - Maltese](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply) · RWS (via SimplifyJobs New Grad) · London, UK; Birkirkara, Malta; Sliema, Malta; SF; Detroit, MI; Brussels, Belgium; Rome, Metropolitan City of Rome Capital, Italy; Melbourne VIC, Australia; NYC; Berlin, Germany; Valletta, Malta · *not engineering (Specialist)*
+- [Staff Pharmacist - Part Time, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10639534) · Amazon · *senior (Staff)*
+- [Logistics Specialist](https://www.amazon.jobs/careers/jobs/10639529) · Amazon · *not engineering (Specialist)*
+- [Finance Manager, Strategy & Analytics, Amazon Ads](https://www.amazon.jobs/careers/jobs/10639528) · Amazon · *senior (Manager)*
+- [Senior Business Intelligence Engineer, Supply Chain BRAINS](https://www.amazon.jobs/careers/jobs/10639521) · Amazon · *senior (Senior)*
+- [Senior Corp BD Manager, Corporate Business Development](https://www.amazon.jobs/careers/jobs/10639514) · Amazon · *senior (Senior)*
+- [Senior Data Engineer, Ads AI Core Services](https://www.amazon.jobs/careers/jobs/10631559) · Amazon · *senior (Senior)*
+- [Technical Program Manager III - AMZ10646215](https://www.amazon.jobs/careers/jobs/10639517) · Amazon · *senior (Manager)*
+- [Manager III, Solutions Architect, GovTech Enterprise ISV](https://www.amazon.jobs/careers/jobs/10633786) · Amazon · *senior (Manager)*
+- [Controllers- Salt Lake City- Associate, Financial Accounting- 10327327 Salt Lake City · United States · Associate](https://higher.gs.com/roles/192374) · Goldman Sachs · *not engineering (Financial)*
+- [Lead Software Engineer - Java, Kafka, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802189) · JPMorgan Chase · Tampa, FL, United States; Chicago, IL, United States · *senior (Lead)*
+- [Associate Banker, 30 Hours, Charlotte, NC - Waverly Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818912) · JPMorgan Chase · Charlotte, NC, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 20 Hours, Charlotte, NC - Waverly Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818914) · JPMorgan Chase · Charlotte, NC, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 20 Hours, Orlando, FL - Florida Mall Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819117) · JPMorgan Chase · Orlando, FL, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - New Britain Town Center Branch - New Britain, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819670) · JPMorgan Chase · New Britain, PA, United States · *not engineering (Banker)*
+- [Branch Operations Lead - Aramingo Branch - Philadelphia, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819688) · JPMorgan Chase · Philadelphia, PA, United States · *senior (Lead)*
+- [Associate Banker, 30 Hours, Aiken, SC - Aiken Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819794) · JPMorgan Chase · Aiken, SC, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Westminster Mall Branch, Westminster, CA Bilingual Vietnamese Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820030) · JPMorgan Chase · Westminster, CA, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 20 Hours, Allentown, PA - Airport Shopping Center Branch (Bilingual Spanish and English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820221) · JPMorgan Chase · Allentown, PA, United States · *not engineering (Associate Banker)*
+- [Student Developer - College of IST Teaching Grant](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Student-Developer---College-of-IST-Teaching-Grant_REQ_0000084820) · Penn State (via speedyapply New Grad SWE) · USA · *not tech (Teaching)*
+- [Backend Engineer - Remote](https://app.dover.io/apply/job/0b4b6c21-7ee2-417b-8468-410c9523782d/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-12)*
+- [Full Stack Developer - Remote](https://app.dover.io/apply/job/f9736cb3-ddfc-4af9-bfa5-a7bc85920afa/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-12)*
+- [ATSU- AI Support Developer - Remote](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719758) · A.T. Still University (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-12-09)*
+- [Software Engineer - iOS](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265) · PayPal (via speedyapply New Grad SWE) · New York City, NY +1 · *old (posted 2026-12-08)*
+- [LIMS/LIS Software Engineer](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76137) · Quest Diagnostics (via speedyapply New Grad SWE) · Marlborough, MA · *old (posted 2026-12-08)*
+- [DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709431) · Bectran (via speedyapply New Grad SWE) · Schaumburg, IL · *old (posted 2026-12-04)*
+- [Application Developer/Analyst I](https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628) · Sub-Zero Group (via speedyapply New Grad SWE) · Madison, WI · *old (posted 2026-12-01)*
+- [Business Intelligence Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685640) · Carina Health Network (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-11-24)*
+- [AI Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595817) · IdeaTek (via speedyapply New Grad SWE) · Kansas, USA · *old (posted 2026-11-18)*
+- [Junior Software Engineer - Remote - Contract](https://app.dover.io/apply/job/b9401f42-3528-40b6-8427-20d812c23590/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [🌎 Software Developer - Remote - Contract](https://app.dover.io/apply/job/59dae21b-83a6-45d2-be59-87e3fb3a18bb/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [CNO Developer](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Annapolis-Junction-MD/CNO-Developer_R0253624-1) · Booz Allen (via speedyapply New Grad SWE) · Annapolis Junction, MD +3 · *old (posted 2026-11-17)*
+- [Junior Software Engineer](https://belaytechnologies.applytojob.com/apply/wpSqdvHAhW/Junior-Software-Engineer) · Belay Technologies (via speedyapply New Grad SWE) · Fort Meade, MD · *old (posted 2026-11-10)*
+- [Software Engineer - AI Solutions](https://apply.workable.com/datavisor-jobs/j/5F7109B03C/) · DataVisor (via speedyapply New Grad SWE) · Mountain View, CA · *old (posted 2026-09-09)*
+- [Client Data Analyst I](https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47134) · acosta (via speedyapply New Grad AI) · Bentonville, AR · *old (posted 2026-12-17)*
+- [Data Analyst](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74443) · Quest Diagnostics (via speedyapply New Grad AI) · Secaucus, NJ · *old (posted 2026-12-07)*
+- [Associate Commercial Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3117795) · Alexander Group (via speedyapply New Grad AI) · Atlanta, GA +3 · *old (posted 2026-11-17)*
+- [Research Assistant Positions - LLMs and AI for Data Analysis - Spring 2027](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Research-Assistant-Positions---LLMs-and-AI-for-Data-Analysis--Spring-2027-_REQ_0000084012-1) · Penn State (via speedyapply New Grad AI) · USA · *old (posted 2026-11-06)*
+- [Data Engineer I - Data Platform](https://recruiting2.ultipro.com/cra1009crwl/JobBoard/755fc3a5-077f-4395-ad9a-01ffdc6dea89/OpportunityDetail?opportunityId=347d0511-5476-432d-a330-60f788833376) · Crane Worldwide Logistics (via speedyapply New Grad AI) · Houston, TX · *old (posted 2026-10-01)*
+- [Research Computing Engineer - AI Infrastructure and HPC](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Research-Computing-Engineer--AI-Infrastructure-and-HPC-_REQ_0000081624-2) · Penn State (via speedyapply New Grad AI) · USA · *old (posted 2026-09-11)*
+- [Account Executive, Small Business: Non-Profit](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Account-Executive--Small-Business--Non-Profit_JR373972) · Salesforce · 2 Locations · *not tech (Account Executive)*
+- [Technical Program Manager III - AMZ10618391](https://www.amazon.jobs/careers/jobs/10639515) · Amazon · *senior (Manager)*
+- [Onsite Medical Representative](https://www.amazon.jobs/careers/jobs/10639510) · Amazon · *not engineering (Representative)*
+- [Solutions Architect III - AMZ10618406](https://www.amazon.jobs/careers/jobs/10639508) · Amazon · *not tech (Solutions Architect)*
+- [Sr. Software Development Manager, Amazon Leo](https://www.amazon.jobs/careers/jobs/10639494) · Amazon · *senior (Sr)*
+- [Rack Decom Manager I, Data Center Operations, Rack Decommissioning and Migration](https://www.amazon.jobs/careers/jobs/10628885) · Amazon · *senior (Manager)*
+- [Rack Migration Manager I, Data Center Operations, Rack Decommissioning and Migration](https://www.amazon.jobs/careers/jobs/10628879) · Amazon · *senior (Manager)*
+- [Facility Project Manager Newton County, GA ⋅ Forest City, NC ⋅ El Paso, TX ⋅ Rosemount, MN Legal, Finance, Facilities & Admin Facilities](https://www.metacareers.com/profile/job_details/964675182893333) · Meta · *senior (Manager)*
+- [Branch Manager - Northern CO Market - Loveland, CO and Surrounding Area](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812066) · JPMorgan Chase · Loveland, CO, United States; Fort Collins, CO, United States; Longmont, CO, United States · *senior (Manager)*
+- [Cobrand and Partner Product, Engagement and Retention - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814692) · JPMorgan Chase · New York, NY, United States; Wilmington, DE, United States · *senior (Vice President)*
+- [Associate Relationship Banker, East Ohio Street Branch, Pittsburgh, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817991) · JPMorgan Chase · Pittsburgh, PA, United States · *not engineering (Banker)*
+- [Part Time (30 Hours) Associate Banker, Mansfield, MA - Mansfield Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819600) · JPMorgan Chase · Mansfield, MA, United States; Canton, MA, United States; Walpole, MA, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - Levittown Town Center Branch - Levittown, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819668) · JPMorgan Chase · Levittown, PA, United States · *not engineering (Banker)*
+- [Relationship Banker - Sewell Mill Pond Village Branch - Sewell, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819671) · JPMorgan Chase · Sewell, NJ, United States · *not engineering (Banker)*
+- [Part Time (30 Hours) Associate Banker, Orleans Branch, Orleans, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819980) · JPMorgan Chase · Orleans, MA, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Bronx, NY - Bay Plaza Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820007) · JPMorgan Chase · Bronx, NY, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - 19th St. and Fritts Blvd (New Build) - Moore, OK](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820241) · JPMorgan Chase · Moore, OK, United States · *not engineering (Banker)*
+- [Private Client Banker - 19th St. and Fritts Blvd (New Build) - Moore, OK](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820242) · JPMorgan Chase · Moore, OK, United States · *not engineering (Banker)*
+- [Business Relationship Manager Senior - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820352) · JPMorgan Chase · Tucson, AZ, United States · *senior (Manager)*
+- [Business Relationship Manager Senior - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820356) · JPMorgan Chase · Scottsdale, AZ, United States · *senior (Manager)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Sioux Falls, SD](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820514) · JPMorgan Chase · Sioux Falls, SD, United States · *not engineering (Wealth)*
+- [Senior Mechatronics Test Engineer, Actuators, Hardware Verification & Validation](https://www.amazon.jobs/careers/jobs/10632738) · Amazon · *senior (Senior)*
+- [Senior Electrical Test Engineer, Hardware Verification & Validation](https://www.amazon.jobs/careers/jobs/10637108) · Amazon · *senior (Senior)*
+- [Sr. Quality Engineer Manager](https://www.amazon.jobs/careers/jobs/10639350) · Amazon · *senior (Sr)*
+- [Staff, Internal Audit](https://sofi.com/careers/job/8244206003?gh_jid=8244206003) · SoFi · Cottonwood Heights, Utah, Remote · *senior (Staff)*
+- [Asset & Wealth Management - New York - Senior Associate, Client Services - Operations – 10171471 New York · United States · Senior Associate](https://higher.gs.com/roles/192372) · Goldman Sachs · *senior (Senior)*
+- [Hiring Event - Part Time (30 Hours) Associate Banker, Glendale, AZ and Surrounding Areas, Bilingual English and Spanish Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801154) · JPMorgan Chase · Glendale, AZ, United States · *not engineering (Associate Banker)*
+- [Manager of Software Engineering- Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806728) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Manager)*
+- [Transactions Specialist II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818851) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Specialist)*
+- [Vice President, Product Manager – Business Banking-Client and Frontline Experience](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820459) · JPMorgan Chase · Columbus, OH, United States · *senior (Vice President)*
+- [Director, Infra Prod Mgmt & RE](https://morganstanley.eightfold.ai/careers/job/549798011143) · Morgan Stanley · *senior (Director)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10639343) · Amazon · *not engineering (Specialist)*
+- [Sr Manager, Product Mgmt - AMZ10587249](https://www.amazon.jobs/careers/jobs/10639339) · Amazon · *senior (Sr)*
+- [Risk Management - Business Operational and Technology Resiliency Risk Manager - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816749) · JPMorgan Chase · New York, NY, United States · *senior (Manager)*
+- [Director, Software Engineer](https://morganstanley.eightfold.ai/careers/job/549785625432) · Morgan Stanley · *senior (Director)*
+- [Named Account Executive, SLG](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Named-Account-Executive--SLG_JR371977) · Salesforce · Virginia - Mclean · *not tech (Account Executive)*
+- [Software Development Engineer, Selling Partner Trust](https://www.amazon.jobs/careers/jobs/10593525) · Amazon · *not tech (Partner)*
+- [Data Center Technician, ADC InfraOps DCO Tech](https://www.amazon.jobs/careers/jobs/10639310) · Amazon · *not tech (Technician)*
+- [PricingDirect Evaluator - Mortgage-Backed Securities - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576) · JPMorgan Chase · New York, NY, United States · *not engineering (Mortgage)*
+- [Team Lead \_AMZL](https://www.amazon.jobs/careers/jobs/10639299) · Amazon · *senior (Lead)*
+- [Client Service Associate (Bilingual – Chinese(Mandarin)/English)](https://morganstanley.eightfold.ai/careers/job/549802267795) · Morgan Stanley · *not engineering (Client Service)*
+- [UPS Battery Maintenance Technician](https://www.amazon.jobs/careers/jobs/10639295) · Amazon · *not tech (Maintenance)*
+- [FinOps Specialist, AWS Finance](https://www.amazon.jobs/careers/jobs/10633550) · Amazon · *not engineering (Specialist)*
+- [Amazon Logistics Sr. Program Manager, Amazon Logistics LM Growth & Expansion](https://www.amazon.jobs/careers/jobs/10639288) · Amazon · *senior (Sr)*
+- [VRMO Mgr II - Investigations, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10639282) · Amazon · *not engineering (Investigations)*
+- [Program Manager, II](https://www.amazon.jobs/careers/jobs/10639287) · Amazon · *senior (Manager)*
+- [Senior Mechatronics & Robotics Technician, CAE3 RME](https://www.amazon.jobs/careers/jobs/10639273) · Amazon · *senior (Senior)*
+- [Real Estate Development Manager - Colo, Data Center Supply Solutions](https://www.amazon.jobs/careers/jobs/10639270) · Amazon · *senior (Manager)*
+- [Lead Software Engineer – Python Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775950) · JPMorgan Chase · Columbus, OH, United States · *senior (Lead)*
+- [Sr Lead Software Engineer - Python Engineering](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784683) · JPMorgan Chase · Columbus, OH, United States · *senior (Sr)*
+- [Vice President - Market Data](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793972) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Sr Lead Software Engineer – Java & Trading Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804042) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Sr)*
+- [Lead Infrastructure Engineer - Network Perimeter Risk Remediation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810905) · JPMorgan Chase · Columbus, OH, United States; Plano, TX, United States; Jersey City, NJ, United States · *senior (Lead)*
+- [Private Client Banker - Green Bay Main - Green Bay, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817071) · JPMorgan Chase · Green Bay, WI, United States · *not engineering (Banker)*
+- [Associate Banker, 40 Hours, Houma, LA - Bayou Black Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819362) · JPMorgan Chase · Houma, LA, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Orange, TX - Orange Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820032) · JPMorgan Chase · Beaumont, TX, United States · *not engineering (Associate Banker)*
+- [Senior Corporate Counsel, Corporate & Securities](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1) · Salesforce · California - San Francisco · *senior (Senior)*
+- [REWS Data Insights Manager](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222) · Salesforce · 2 Locations · *senior (Manager)*
+- [Operations Manager, Night Shift, AMZL](https://www.amazon.jobs/careers/jobs/10639268) · Amazon · *senior (Manager)*
+- [Operations Manager, Amazon Last Mile](https://www.amazon.jobs/careers/jobs/10639269) · Amazon · *senior (Manager)*
+- [Finance and Business Operations Manager, Facebook Menlo Park, CA Legal, Finance, Facilities & Admin Analytics Finance Operations IT](https://www.metacareers.com/profile/job_details/2372364560183020) · Meta · *senior (Manager)*
+- [Lead Software Engineer - SRE Cloud Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803426) · JPMorgan Chase · Columbus, OH, United States; Jersey City, NJ, United States · *senior (Lead)*
+- [Relationship Banker - Pleasure Ridge Branch - Louisville, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818475) · JPMorgan Chase · Louisville, KY, United States · *not engineering (Banker)*
+- [Responsable Contrôle d’Inventaire et Audit Qualité - H/F, EU Quality](https://www.amazon.jobs/careers/jobs/10639250) · Amazon · *not engineering (Audit)*
+- [Account Manager, Pick up and Returns (PARP)](https://www.amazon.jobs/careers/jobs/10636371) · Amazon · *senior (Manager)*
+- [Senior Delivery Consultant - Migrations, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10637924) · Amazon · *senior (Senior)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - South Elgin, IL and Surrounding areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820327) · JPMorgan Chase · South Elgin, IL, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - Streamwood, IL and Surrounding areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820349) · JPMorgan Chase · Streamwood, IL, United States; Hoffman Estates, IL, United States · *not engineering (Wealth)*
+- [J.P. Morgan Wealth Management – Private Client Advisor - St Charles Randall, IL and Surrounding areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820354) · JPMorgan Chase · Saint Charles, IL, United States · *not engineering (Wealth)*
+- [Senior Consultant Migrations, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10637922) · Amazon · *senior (Senior)*
+- [Labour Relations Manager, Global Corporate Employee Relations (GCER)](https://www.amazon.jobs/careers/jobs/10633376) · Amazon · *senior (Manager)*
+- [Associate Banker, 30 Hours, San Joaquin East Area - Multiple locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782285) · JPMorgan Chase · Modesto, CA, United States; Lathrop, CA, United States; Manteca, CA, United States; Riverbank, CA, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - Lakeland South - Lakeland, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820324) · JPMorgan Chase · Lakeland, FL, United States · *not engineering (Banker)*
+- [Branch Operations Lead - West Wauwatosa - Wauwatosa, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820421) · JPMorgan Chase · Wauwatosa, WI, United States · *senior (Lead)*
+- [Graduate Area Manager - Erfurt](https://www.amazon.jobs/careers/jobs/10639236) · Amazon · *senior (Manager)*
+- [Technical Program Manager III, Technical Due Diligence, Amazon Leo Ground Infrastructure Services](https://www.amazon.jobs/careers/jobs/10639235) · Amazon · *senior (Manager)*
+- [Account Executive, Creator Ad Partnerships](https://www.amazon.jobs/careers/jobs/10639229) · Amazon · *not tech (Account Executive)*
+- [Graduate Area Manager:in - Leipzig](https://www.amazon.jobs/careers/jobs/10639225) · Amazon · *senior (Manager)*
+- [Graduate Logistik Manager:in - Leipzig](https://www.amazon.jobs/careers/jobs/10639224) · Amazon · *senior (Manager)*
+- [Graduate Logistik Manager:in - Westpfalz (Kaiserslautern, Zweibrücken, Ramstein)](https://www.amazon.jobs/careers/jobs/10639223) · Amazon · *senior (Manager)*
+- [US-Technical Specialist](https://jobs.apple.com/en-us/details/200703325-2427/us-technical-specialist?team=APPST) · Apple · *not engineering (Specialist)*
+- [US-Technical Specialist](https://jobs.apple.com/en-us/details/200703326-3126/us-technical-specialist?team=APPST) · Apple · *not engineering (Specialist)*
+- [US-Genius Admin](https://jobs.apple.com/en-us/details/200703327-2499/us-genius-admin?team=APPST) · Apple · *not engineering (Genius)*
+- [Site EHS Manager III](https://www.amazon.jobs/careers/jobs/10639195) · Amazon · *senior (Manager)*
+- [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/careers/jobs/10639186) · Amazon · *not engineering (Consultant)*
+- [Staff Cryptography Engineer](https://sofi.com/careers/job/8244919003?gh_jid=8244919003) · SoFi · WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; NY - New York City; TX - Frisco · *senior (Staff)*
+- [Corporate Treasury- Salt Lake City- Associate, Settlements- 10317583 Salt Lake City · United States · Associate](https://higher.gs.com/roles/192353) · Goldman Sachs · *not engineering (Treasury)*
+- [Asset & Wealth Management - Cohoes - Associate, Client Services - Operations – 8942096. New York · United States · Associate](https://higher.gs.com/roles/192350) · Goldman Sachs · *not engineering (Wealth)*
+- [Senior Controls System Engineer](https://www.amazon.jobs/careers/jobs/10639176) · Amazon · *senior (Senior)*
+- [Senior Controls System Engineer](https://www.amazon.jobs/careers/jobs/10639175) · Amazon · *senior (Senior)*
+- [Senior Controls System Engineer](https://www.amazon.jobs/careers/jobs/10639172) · Amazon · *senior (Senior)*
+- [J.P. Morgan Wealth Management - Private Client Advisor - Sun Prairie, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816813) · JPMorgan Chase · Sun Prairie, WI, United States · *not engineering (Wealth)*
+- [Senior Startups Account Executive](https://boards.greenhouse.io/cloudflare/jobs/8498766?gh_jid=8498766) · Cloudflare · Hybrid · *senior (Senior)*
+- [Data Center Project Manager, Critical Projects Implementation](https://www.amazon.jobs/careers/jobs/10638421) · Amazon · *senior (Manager)*
+- [Branch Operations Lead - Amelia Island, Nassau County, Florida](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819492) · JPMorgan Chase · Fernandina Beach, FL, United States · *senior (Lead)*
+- [Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware](https://www.amazon.jobs/careers/jobs/10639143) · Amazon · *internship (Intern)*
+- [Teamleiter Instandhaltung (m/w/d), Reliability and Maintenance Engineering (RME)](https://www.amazon.jobs/careers/jobs/10639140) · Amazon · *not tech (Maintenance)*
+- [Sr. DC Project Engineer](https://www.amazon.jobs/careers/jobs/10639135) · Amazon · *senior (Sr)*
+- [Graduate Area Manager - Nahe Augsburg, MUC3](https://www.amazon.jobs/careers/jobs/10639128) · Amazon · *senior (Manager)*
+- [Graduate Logistik Manager:in - Graben](https://www.amazon.jobs/careers/jobs/10639127) · Amazon · *senior (Manager)*
+- [Part Time (20 Hour) Associate Banker - (New Build) Burlington Branch - Burlington, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820201) · JPMorgan Chase · Burlington, NC, United States · *not engineering (Associate Banker)*
+- [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/careers/jobs/10639106) · Amazon · *not engineering (Operations)*
+- [Tax, EMEA VAT, Vice President, London London · United Kingdom · Vice President](https://higher.gs.com/roles/181886) · Goldman Sachs · *senior (Vice President)*
+- [GIS Specialist - Agriculture, Project Based](https://job-boards.greenhouse.io/innodatainc/jobs/4560658009) · Innodata (via SimplifyJobs New Grad) · Remote in USA · *not engineering (Specialist)*
+- [Associate Banker, 30 Hours, Falls Church, VA - West Falls Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819459) · JPMorgan Chase · Falls Church, VA, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 20 Hours, Uniontown, OH - Green Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819789) · JPMorgan Chase · Uniontown, OH, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Bethesda, Maryland - Shops at Sumner Place Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819975) · JPMorgan Chase · Bethesda, MD, United States · *not engineering (Associate Banker)*
+- [Transportation Specialist, ROW IB](https://www.amazon.jobs/careers/jobs/10629197) · Amazon · *not engineering (Specialist)*
+- [Delivery Station Customer Service Associate - Tempo determinato 6 mesi](https://www.amazon.jobs/careers/jobs/10639084) · Amazon · *not engineering (Customer Service)*
+- [Program Manager, Last Mile Retrofits (FTC), AMZL Launch & Expansion](https://www.amazon.jobs/careers/jobs/10639083) · Amazon · *senior (Manager)*
+- [Advocacy Operations Associate](https://www.amazon.jobs/careers/jobs/10638145) · Amazon · *not engineering (Operations)*
+- [Senior Delivery Consultant - Application Modernization, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10637921) · Amazon · *senior (Senior)*
+- [Associate Banker, 30 Hours, Bethesda, Maryland - Bethesda Ave and Woodmont Ave Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819856) · JPMorgan Chase · Bethesda, MD, United States · *not engineering (Associate Banker)*
+- [Project Engineering Manager, AMZL Field Engineering](https://www.amazon.jobs/careers/jobs/10639082) · Amazon · *senior (Manager)*
+- [Senior Delivery Consultant, Storage, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10635795) · Amazon · *senior (Senior)*
+- [Delivery Consultant, Storage, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10637926) · Amazon · *not engineering (Consultant)*
+- [Delivery Consultant - Storage, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10637925) · Amazon · *not engineering (Consultant)*
+- [Marketing Manager, Lifecycle Marketing](https://www.amazon.jobs/careers/jobs/10639079) · Amazon · *senior (Manager)*
+- [Senior Manager, Human Resources Country Head, People Experience and Technologyh (HR)](https://www.amazon.jobs/careers/jobs/10639078) · Amazon · *senior (Senior)*
+- [Delivery Practice Manager, AWS Professional Services, AWSI](https://www.amazon.jobs/careers/jobs/10637627) · Amazon · *senior (Manager)*
+- [Solutions Architect II, Prototyping team](https://www.amazon.jobs/careers/jobs/10639068) · Amazon · *not tech (Solutions Architect)*
+- [Global Banking and Markets, Transaction Banking, Operations - Global Client Servicing, Analyst, Singapore Singapore · Singapore · Analyst](https://higher.gs.com/roles/192021) · Goldman Sachs · *not engineering (Operations)*
+- [Virtual Banker II - Garage - Plano, TX or Columbus, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797636) · JPMorgan Chase · Columbus, OH, United States; Plano, TX, United States · *not engineering (Banker)*
+- [Platform Customer Engineer SMB, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/137245359217746630-platform-customer-engineer-smb-google-cloud?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Customer Engineer)*
+- [Team Lead, GSF Distribution Network](https://www.amazon.jobs/careers/jobs/10637630) · Amazon · *senior (Lead)*
+- [Sr. Data Engineer - Services Special Projects](https://jobs.apple.com/en-us/details/200703294-0836/sr-data-engineer-services-special-projects?team=SFTWR) · Apple · *senior (Sr)*
+- [Associate Banker, 30 Hours, Owensboro, KY - Frederica Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817971) · JPMorgan Chase · Owensboro, KY, United States · *not engineering (Associate Banker)*
+- [Seller Lifecycle & Category Marketing Lead, Amazon Global Selling Taiwan](https://www.amazon.jobs/careers/jobs/10639055) · Amazon · *senior (Lead)*
+- [Senior Program Manager Fleet, JP Fleet (ROW GFP)](https://www.amazon.jobs/careers/jobs/10639049) · Amazon · *senior (Senior)*
+- [Global Banking & Markets - TxB Policy & Quality Assurance - Vice President - Bengaluru Bengaluru · India · Vice President](https://higher.gs.com/roles/192023) · Goldman Sachs · *senior (Vice President)*
+- [Associate Relationship Banker - Pickerington North - Pickerington, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819196) · JPMorgan Chase · Pickerington, OH, United States · *not engineering (Banker)*
+- [VRMO Mgr II - Investigations, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10639047) · Amazon · *not engineering (Investigations)*
+- [VRMO Mgr II - Investigations, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10639046) · Amazon · *not engineering (Investigations)*
+- [VRMO Mgr II - Investigations, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10639045) · Amazon · *not engineering (Investigations)*
+- [VRMO Risk Manager II, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10639044) · Amazon · *senior (Manager)*
+- [Senior Product Manager, Amazon Now](https://www.amazon.jobs/careers/jobs/10639043) · Amazon · *senior (Senior)*
+- [Sr. Sys Dev Engineer, NOVA](https://www.amazon.jobs/careers/jobs/10639042) · Amazon · *senior (Sr)*
+- [Site Leader](https://www.amazon.jobs/careers/jobs/10639041) · Amazon · *senior (Leader)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10639032) · Amazon · *not engineering (Specialist)*
+- [AI Tutor – Humanities](https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002) · SpaceX (via SimplifyJobs New Grad) · Remote in USA · *not tech (Tutor)*
+- [Sr.SDE](https://www.amazon.jobs/careers/jobs/10639027) · Amazon · *senior (Sr)*
+- [Corporate Counsel, AWS Legal](https://www.amazon.jobs/careers/jobs/10639026) · Amazon · *not engineering (Counsel)*
+- [Sr. Technical Program Manager, Account Integrity](https://www.amazon.jobs/careers/jobs/10639025) · Amazon · *senior (Sr)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639023) · Amazon · *not tech (Technician)*
+- [HRBP, Ads Ranking AI Relevance Sunnyvale, CA ⋅ Bellevue, WA ⋅ Menlo Park, CA People & Recruiting HR](https://www.metacareers.com/profile/job_details/1406063418333628) · Meta · *not tech (HRBP)*
+- [Global Banking & Markets, Single Stock Exotic Trading, Associate/Vice President, Hong Kong Hong Kong · Vice President](https://higher.gs.com/roles/191970) · Goldman Sachs · *senior (Vice President)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639018) · Amazon · *not tech (Technician)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639017) · Amazon · *not tech (Technician)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639016) · Amazon · *not tech (Technician)*
+- [Senior Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639014) · Amazon · *senior (Senior)*
+- [Manufacturing Quality Engineer Menlo Park, CA ⋅ Remote, US Data Center Engineering](https://www.metacareers.com/profile/job_details/2620015085187521) · Meta · *not software (Quality Engineer)*
+- [Leadership Sourcer, Infrastructure Menlo Park, CA ⋅ Remote, US People & Recruiting Recruiting](https://www.metacareers.com/profile/job_details/1849177283023720) · Meta · *not tech (Sourcer)*
+- [Mechatronics & Robotics Technician, MQJ1 RME](https://www.amazon.jobs/careers/jobs/10639012) · Amazon · *not tech (Technician)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639011) · Amazon · *not tech (Technician)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639010) · Amazon · *not tech (Technician)*
+- [Mechatronics & Robotics Technician](https://www.amazon.jobs/careers/jobs/10639008) · Amazon · *not tech (Technician)*
+- [Technical Program Manager, Field Services](https://www.amazon.jobs/careers/jobs/10639007) · Amazon · *senior (Manager)*
+- [Certified Pharmacy Technician, Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10638982) · Amazon · *not tech (Technician)*
+- [Technical Accounting Manager, M&A Menlo Park, CA ⋅ Remote, US Technical Program Management Technical Account Management](https://www.metacareers.com/profile/job_details/2695412760880172) · Meta · *senior (Manager)*
+- [Software Engineering Manager Menlo Park, CA Software Engineering Engineering](https://www.metacareers.com/profile/job_details/1724264749229109) · Meta · *senior (Manager)*
+- [Business Operations Manager, Instagram and Threads San Francisco, CA Legal, Finance, Facilities & Admin Finance](https://www.metacareers.com/profile/job_details/1848745856375883) · Meta · *senior (Manager)*
+- [Program Manager, Security Risk Program Bellevue, WA ⋅ Menlo Park, CA AR/VR Artificial Intelligence Data & Analytics Security Technical Program Management Privacy Operations Technical Security](https://www.metacareers.com/profile/job_details/1054311670943904) · Meta · *senior (Manager)*
+- [Infrastructure Accounting Manager Austin, TX ⋅ Menlo Park, CA Global Operations Finance](https://www.metacareers.com/profile/job_details/1065192952780304) · Meta · *senior (Manager)*
+- [Client Engagement Marketing Analytics, Associate](https://morganstanley.eightfold.ai/careers/job/549801840231) · Morgan Stanley · *not engineering (Marketing)*
+- [Research Scientist Intern, Ads Recommendations (PhD) Menlo Park, CA ⋅ New York, NY AI Research Artificial Intelligence Research Machine Learning](https://www.metacareers.com/profile/job_details/1691709792593561) · Meta · *internship (Intern)*
+- [Reality Labs Accountant Menlo Park, CA Legal, Finance, Facilities & Admin Finance](https://www.metacareers.com/profile/job_details/1697496568544506) · Meta · *not tech (Facilities)*
+- [Senior Data Scientist, Finance & Strategy](https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673) · Robinhood · Menlo Park, CA · *senior (Senior)*
+- [Associate Banker, 30 Hours, Irvine Area - Multiple locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782118) · JPMorgan Chase · Irvine, CA, United States; Foothill Ranch, CA, United States; Laguna Hills, CA, United States; Lake Forest, CA, United States; Mission Viejo, CA, United States · *not engineering (Associate Banker)*
+- [Associate Relationship Banker- Southeast Valley- Chandler, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820239) · JPMorgan Chase · Chandler, AZ, United States; Gilbert, AZ, United States; Mesa, AZ, United States; Queen Creek, AZ, United States; Phoenix, AZ, United States · *not engineering (Banker)*
+
+## 2026-12-29
+
+- [Product Marketing Manager, Threads New York, NY Product Management Product Marketing Management](https://www.metacareers.com/profile/job_details/4668118953405347) · Meta · *senior (Manager)*
+- [Deal Operations, AMER](https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca) · OpenAI · New York City · *not engineering (Deal)*
+- [Sr. Strategic Core Account Executive - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002) · Databricks · Dallas, Texas; New Jersey; New York · *senior (Sr)*
+- [AI Specialist](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT) · Bealls (via SimplifyJobs New Grad) · Bradenton, FL · *not engineering (Specialist)*
+- [Drone SW Technical Program Manager - DO-178C, Prime Air, Drone Guidance Navigation and Controls](https://www.amazon.jobs/careers/jobs/10638945) · Amazon · *senior (Manager)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633258) · Amazon · *not engineering (Coordinator)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633260) · Amazon · *not engineering (Coordinator)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633266) · Amazon · *not engineering (Coordinator)*
+- [GWS Strategic Program Manager New York, NY Product Management Program Management](https://www.metacareers.com/profile/job_details/1195614939707570) · Meta · *senior (Manager)*
+- [Cobrand Engagement and Loyalty Product Manager, Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814693) · JPMorgan Chase · New York, NY, United States; Wilmington, DE, United States · *senior (Manager)*
+- [Associate Banker Part Time (30 Hours) - New Build - Niceville - Niceville, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820169) · JPMorgan Chase · Niceville, FL, United States · *not engineering (Associate Banker)*
+- [Geo Core Account Executive- Sports Vertical](https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002) · Databricks · United States · *not tech (Account Executive)*
+- [Risk Specialist - FP, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10638937) · Amazon · *not engineering (Specialist)*
+- [Risk Specialist - FP, Fraud Prevention](https://www.amazon.jobs/careers/jobs/10638936) · Amazon · *not engineering (Specialist)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633267) · Amazon · *not engineering (Coordinator)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633268) · Amazon · *not engineering (Coordinator)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10633273) · Amazon · *not engineering (Coordinator)*
+- [Risk Management Coordinator Seasonal, Books Risk Management \[A\]](https://www.amazon.jobs/careers/jobs/10622867) · Amazon · *not engineering (Coordinator)*
+- [Relationship Banker - Peninsula Market - Daly City, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819653) · JPMorgan Chase · Daly City, CA, United States · *not engineering (Banker)*
+- [Private Client Banker - Mt Diablo Blvd and Dewing Ave Branch - Lafayette, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819934) · JPMorgan Chase · Lafayette, CA, United States · *not engineering (Banker)*
+- [Software Engineer II/Senior Software Engineer - CTJ - TS/SCI](https://apply.careers.microsoft.com/careers/job/1970393557139028) · Microsoft — US Entry Level · *senior (Senior)*
+- [Software Engineer II(s) + Senior Software Engineer(s)](https://apply.careers.microsoft.com/careers/job/1970393557053367) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Software Engineer - XBOX](https://apply.careers.microsoft.com/careers/job/1970393557072536) · Microsoft — US Entry Level · *senior (Senior)*
+- [Principal Software Engineer(s) + Senior Software Engineer(s)](https://apply.careers.microsoft.com/careers/job/1970393557053368) · Microsoft — US Entry Level · *senior (Principal)*
+- [Data Center Technician III, Deployment Support](https://www.google.com/about/careers/applications/jobs/results/100928696310735558-data-center-technician-iii-deployment-support?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Technician)*
+- [Senior Systems Development Engineer, RSCI Collaborative Services](https://www.amazon.jobs/careers/jobs/10638922) · Amazon · *senior (Senior)*
+- [Supply Chain Manager, Amazon Robotics](https://www.amazon.jobs/careers/jobs/10638915) · Amazon · *senior (Manager)*
+- [Economist III - AMZ10564142](https://www.amazon.jobs/careers/jobs/10638913) · Amazon · *not engineering (Economist)*
+- [Strategic Sourcing Manager Austin, TX Business Development & Partnerships Product Management Business Development Partnerships Program Management](https://www.metacareers.com/profile/job_details/1194968439890955) · Meta · *senior (Manager)*
+- [Regional Growth Lead, Xoom – Asia](https://paypal.eightfold.ai/careers/job/274924348630) · PayPal · *senior (Lead)*
+- [Head of Growth, Xoom](https://paypal.eightfold.ai/careers/job/274924348629) · PayPal · *senior (Head of)*
+- [Senior Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557145090) · Microsoft — US Entry Level · *senior (Senior)*
+- [Data Center Cluster Operations Leader, AMER MLZs](https://www.amazon.jobs/careers/jobs/10634246) · Amazon · *senior (Leader)*
+- [Data Center Chief Engineer, Black Pearl](https://www.amazon.jobs/careers/jobs/10621575) · Amazon · *senior (Chief)*
+- [Technical Program Manager II - AMZ10564121](https://www.amazon.jobs/careers/jobs/10638901) · Amazon · *senior (Manager)*
+- [Network Strategy & Data Analytics Lead Denver, CO ⋅ Austin, TX ⋅ Menlo Park, CA ⋅ Seattle, WA ⋅ New York, NY Infrastructure Network Engineering](https://www.metacareers.com/profile/job_details/1007889151685275) · Meta · *senior (Lead)*
+- [Product Marketing Manager San Francisco, CA Product Management Product Marketing Management](https://www.metacareers.com/profile/job_details/1875491673760340) · Meta · *senior (Manager)*
+- [Senior Security Engineer, Insider Trust](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) · Robinhood · US, Remote · *senior (Senior)*
+- [Associate Banker, 30 Hours, Yuba City, CA - Marketplace Harter Rd](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814656) · JPMorgan Chase · Yuba City, CA, United States · *not engineering (Associate Banker)*
+- [Business Development, re:Cycle Reverse Logistics](https://www.amazon.jobs/careers/jobs/10617300) · Amazon · *not tech (Business Development)*
+- [Onsite Medical Representative](https://www.amazon.jobs/careers/jobs/10638897) · Amazon · *not engineering (Representative)*
+- [Supply Chain Manager, Carrier Compliance, Amazon Inbound Transportation](https://www.amazon.jobs/careers/jobs/10638894) · Amazon · *senior (Manager)*
+- [Manager III, Enterprise Account Engineering, Global Financial Services, Enterprise Support](https://www.amazon.jobs/careers/jobs/10621547) · Amazon · *senior (Manager)*
+- [Scaled Enablement Manager New York, NY Business Development & Partnerships Business Development](https://www.metacareers.com/profile/job_details/1200936749081467) · Meta · *senior (Manager)*
+- [Tax - Salt Lake City - Associate, Tax Processing - 10288397 Salt Lake City · United States · Associate](https://higher.gs.com/roles/192321) · Goldman Sachs · *not engineering (Tax)*
+- [Associate Banker, 30 Hours, Fort Worth, TX Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782938) · JPMorgan Chase · Fort Worth, TX, United States · *not engineering (Associate Banker)*
+- [Credit Card Customer Service Account Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811383) · JPMorgan Chase · Heathrow, FL, United States · *not engineering (Customer Service)*
+- [Part Time (20 Hours) Associate Banker, Richland Hills , TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816695) · JPMorgan Chase · Richland Hills, TX, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Richardson, TX - Richardson Square Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820236) · JPMorgan Chase · Richardson, TX, United States · *not engineering (Associate Banker)*
+- [Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) \| US CITIZENSHIP REQUIRED](https://careers.qualcomm.com/careers/job/446723037891) · Qualcomm · *internship (Internship)*
+- [Technical Support Engineer, Associate](https://careers.qualcomm.com/careers/job/446721831795) · Qualcomm · *not tech (Technical Support)*
+- [Sr Staff, Product and Test Engineer](https://careers.qualcomm.com/careers/job/446718907045) · Qualcomm · *senior (Sr)*
+- [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) · Salesforce · 3 Locations · *internship (Intern)*
+- [Economist III - AMZ10618399](https://www.amazon.jobs/careers/jobs/10638886) · Amazon · *not engineering (Economist)*
+- [Manager III, Data Science - AMZ10593770](https://www.amazon.jobs/careers/jobs/10638883) · Amazon · *senior (Manager)*
+- [QA Engineering Lead Menlo Park, CA ⋅ Remote, US Software Engineering Engineering](https://www.metacareers.com/profile/job_details/1157975877104664) · Meta · *senior (Lead)*
+- [US-Technical Specialist](https://jobs.apple.com/en-us/details/200703255-2216/us-technical-specialist?team=APPST) · Apple · *not engineering (Specialist)*
+- [SAP Technical Program Manager, Amazon Leo](https://www.amazon.jobs/careers/jobs/10638878) · Amazon · *senior (Manager)*
+- [Sales Operations III - AMZ10563941](https://www.amazon.jobs/careers/jobs/10638875) · Amazon · *not tech (Sales)*
+- [EHS Specialist, WHS](https://www.amazon.jobs/careers/jobs/10638874) · Amazon · *not engineering (Specialist)*
+- [Case Mgr (WC) (S), DLS Workers' Compensation, DLS](https://www.amazon.jobs/careers/jobs/10638869) · Amazon · *not engineering (Workers)*
+- [Campaign Operations Associate \[S\], GSS Campaign Operations](https://www.amazon.jobs/careers/jobs/10638868) · Amazon · *not engineering (Operations)*
+- [Onsite Medical Representative](https://www.amazon.jobs/careers/jobs/10638866) · Amazon · *not engineering (Representative)*
+- [Associate Banker, 30 Hours, West Valley, AZ South Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781323) · JPMorgan Chase · Phoenix, AZ, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Tulsa, OK Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782412) · JPMorgan Chase · Tulsa, OK, United States; Broken Arrow, OK, United States · *not engineering (Associate Banker)*
+- [Associate Banker, 30 Hours, Fairfax, VA - Greenbriar Town Center Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819571) · JPMorgan Chase · Fairfax, VA, United States · *not engineering (Associate Banker)*
+- [Relationship Banker - Peninsula Market - San Mateo, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819689) · JPMorgan Chase · San Mateo, CA, United States · *not engineering (Banker)*
+- [Global Security - Consumer Security - Risk Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820037) · JPMorgan Chase · Albany, NY, United States; Columbus, OH, United States · *not engineering (Operations)*
+- [Relationship Banker - Chicago North Shore Market - Highland Park, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820285) · JPMorgan Chase · Highland Park, IL, United States · *not engineering (Banker)*
+- [Informatics Solution Engineer](https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) · QuidelOrtho (via SimplifyJobs New Grad) · Texas · *not tech (Solution Engineer)*
+- [Senior Forward Deployed Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887) · Salesforce · California - San Francisco · *senior (Senior)*
+- [ASIC Characterization Engineer, Silicon Operations](https://www.amazon.jobs/careers/jobs/10638842) · Amazon · *not software (ASIC)*
+- [Senior Hardware Development Engineer, Satellite Gateway: Analog and Power Design](https://www.amazon.jobs/careers/jobs/10638839) · Amazon · *senior (Senior)*
+- [Senior Operations Manager](https://www.amazon.jobs/careers/jobs/10638829) · Amazon · *senior (Senior)*
+- [Network Loss Manager, Network Loss & Reverse Logistics](https://www.amazon.jobs/careers/jobs/10638827) · Amazon · *senior (Manager)*
+- [Branch Operations Lead, New Build Pace, Pace, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819285) · JPMorgan Chase · Pace, FL, United States · *senior (Lead)*
+- [Associate Banker, 30 Hours, Kingston, NY - Kingston Plaza Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819698) · JPMorgan Chase · Kingston, NY, United States · *not engineering (Associate Banker)*
+- [Associate Banker Part Time (30 Hours)- Attleboro/Canton/ Walpole Area, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819988) · JPMorgan Chase · South Attleboro, MA, United States; Canton, MA, United States; Walpole, MA, United States · *not engineering (Associate Banker)*
+- [Associate Banker Part Time (30 Hours)- Brockton/ Bridgewater/ Stoughton Area, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819993) · JPMorgan Chase · Brockton, MA, United States; Stoughton, MA, United States; Bridgewater, MA, United States · *not engineering (Associate Banker)*
+- [Network GIS Assistant 1](https://www.governmentjobs.com/careers/seattle/jobs/5589579-0) · City of Seattle (via SimplifyJobs New Grad) · Seattle, WA · *old (posted 2026-12-22)*
+- [Frontend Engineer - Contract](https://app.dover.io/apply/job/c6e35290-fb37-4596-a8a4-efe11e1a8dd2/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *frontend (Frontend)*
+- [Retail Department Coordinator](https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external/job/Indianapolis-IN-46227/Front-End-Supervisor_REQ165650) · TJX (via speedyapply New Grad SWE) · Indianapolis, IN · *not engineering (Coordinator)*
+- [Full Stack Developer - Contract](https://app.dover.io/apply/job/52ff4b7f-1133-4f80-81bb-e46729ec23f1/) · Xperteez Technology (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-22)*
+- [Part-Time Programmer / Application Developer - Levels I - II - III](https://tritechenterprise.applytojob.com/apply/QNxUqfyGQu/PartTime-Programmer-Application-Developer-Levels-I-II-III) · TriTech Enterprise Systems (via speedyapply New Grad SWE) · USA · *old (posted 2026-12-15)*
+- [Associate Salesforce Developer](https://www.comeet.com/jobs/i4DM/85.006/associate-salesforce-developer/97.579) · i4DM (via speedyapply New Grad SWE) · Remote - USA · *old (posted 2026-11-20)*
+- [Software Engineer](https://app.dover.io/apply/job/252c8289-f930-47ac-8adf-8d07782e7b09/) · DeepReel (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Backend Engineer](https://app.dover.io/apply/job/d3045511-8f4f-45fd-bafb-f41fd8f6a44b/) · Gaya AI (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [DevOps & Automation Engineer](https://app.dover.io/apply/job/03a7defb-046b-491e-a943-6774233ed68b/) · ITGoals (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Mobile Full-Stack Developer](https://app.dover.io/apply/job/bd6d3d4b-14b1-4378-b973-0af3a01e5c69/) · ITGoals (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [QA and DevOps Engineer](https://app.dover.io/apply/job/b5a0f8e0-9892-4e96-ba29-0dc49636f825/) · KloudMate (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Cloud Architect](https://app.dover.io/apply/job/9491b558-9ba1-47ba-988f-b412f38aeae1/) · MedTourEasy (via speedyapply New Grad SWE) · USA +4 · *old (posted 2026-11-18)*
+- [Junior Software Engineer](https://app.dover.io/apply/job/d5d25aa1-f116-4edb-9d7d-c7bafd275150/) · Mimi Dental Clinic (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Junior Software Engineer - Remote - Global - Full-Time](https://app.dover.io/apply/job/52f862a9-5a5a-48b7-aabd-680524a42f51/) · MixRank (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Volunteer Web Developer Associate](https://app.dover.io/apply/job/3f07df25-dc1e-4861-a267-f5e7e377f1b3/) · National Cyber & Forensics Alliance (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Junior Software Engineer - QA & Automation](https://app.dover.io/apply/job/eb8d0194-6ef0-43d5-9bb1-66e23d8faa06/) · Ngo Consulting Partners (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-18)*
+- [Engineering Applications Software Engineer l](https://citjpl.wd5.myworkdayjobs.com/en-US/jobs/job/JPL-Campus/Engineering-Applications-Software-Engineer-l_R6226) · Jet Propulsion Laboratory (via speedyapply New Grad SWE) · USA · *old (posted 2026-11-02)*
+- [Full Stack Web Developer - WI](https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI) · Foxconn Industrial Internet - FII (via speedyapply New Grad SWE) · Wisconsin, USA · *old (posted 2026-10-15)*
+- [Software Engineer 1](https://jobs.ashbyhq.com/kepora/e5637d01-1fd1-4fbe-979d-72a2d0fbd0c3) · Kepora (via speedyapply New Grad SWE) · Annapolis Junction, MD · *old (posted 2026-09-22)*
+- [Underwriting Data Analyst](https://job-boards.greenhouse.io/judihealth/jobs/5509805008) · Judi Health (via speedyapply New Grad AI) · Charlotte, NC +2 · *not engineering (Underwriting)*
+- [Microsoft AI Business Solutions Operations Implementation Consultant](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Microsoft-AI-Business-Solutions-Implementation-Consultant_R-52746) · Crowe (via speedyapply New Grad AI) · Chicago, IL +15 · *not engineering (Operations)*
+- [2026 AI Enablement Trainer](https://bitovi.applytojob.com/apply/UQadOYUNDL/2026-AI-Enablement-Trainer) · Bitovi (via speedyapply New Grad AI) · USA · *not engineering (Trainer)*
+- [Junior Machine Learning Engineer - Remote](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) · Xperteez Technology (via speedyapply New Grad AI) · USA · *old (posted 2026-12-17)*
+- [Analyst - Data Analytics](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Detroit-MI/Analyst---Data-Analytics_R2601340-1) · Ally Bank (via speedyapply New Grad AI) · Detroit, MI +1 · *old (posted 2026-11-30)*
+- [Data Scientist](https://app.dover.io/apply/job/106f5f19-65f2-4524-955f-75f2405fba48/) · MedTourEasy (via speedyapply New Grad AI) · USA +4 · *old (posted 2026-11-18)*
+- [Big Data Analyst](https://app.dover.io/apply/job/2ffd88dc-b743-4746-8a17-41c62918efb0/) · MedTourEasy (via speedyapply New Grad AI) · USA +4 · *old (posted 2026-11-18)*
+- [Quantitative Analyst](https://app.dover.io/apply/job/061b3c96-479a-4b09-b323-6f4e3226743f/) · MedTourEasy (via speedyapply New Grad AI) · USA +4 · *old (posted 2026-11-18)*
+- [Machine Learning Engineer](https://app.dover.io/apply/job/926aa209-0f66-40de-aff2-677a4040e9ff/) · MedTourEasy (via speedyapply New Grad AI) · USA +4 · *old (posted 2026-11-18)*
+- [Junior Data Scientist - Remote - Contract](https://app.dover.io/apply/job/c68ec7e8-b507-4858-8086-cc2616d3207f/) · Xperteez Technology (via speedyapply New Grad AI) · USA · *old (posted 2026-11-18)*
+- [🌍 Junior Machine Learning Engineer - Remote- Contract](https://app.dover.io/apply/job/b0cb887b-de0b-464d-9916-ffae837a7116/) · Xperteez Technology (via speedyapply New Grad AI) · USA · *old (posted 2026-11-18)*
+- [GULF Program Data Analyst 2](https://lsu.wd1.myworkdayjobs.com/en-US/lsu/job/0313-William-B-Hatcher-Hall/GULF-Program-Data-Analyst-2_R00122256) · LSU - Louisiana State University (via speedyapply New Grad AI) · USA · *old (posted 2026-11-17)*
+- [Data Scientist I](https://jobs.lever.co/pingwind/6929b4ea-eb16-47be-b83d-8ea5a02a7864) · PingWind (via speedyapply New Grad AI) · Remote - USA · *old (posted 2026-09-29)*
+- [AMZL Sr Program Manager, AMZL LM Growth & Expansion](https://www.amazon.jobs/careers/jobs/10638826) · Amazon · *senior (Sr)*
+- [On The Road (OTR) Manager – Amazon Logistics, DRJ5 Operations](https://www.amazon.jobs/careers/jobs/10638825) · Amazon · *senior (Manager)*
+- [Digital Content Associate, Kindle SGX Ops](https://www.amazon.jobs/careers/jobs/10638818) · Amazon · *not engineering (Content)*
+- [Finance Manager, AMXL FP&A](https://www.amazon.jobs/careers/jobs/10638816) · Amazon · *senior (Manager)*
+- [Construction Quality Manager](https://apply.careers.microsoft.com/careers/job/1970393557138415) · Microsoft — US Entry Level · *senior (Manager)*
+- [Sr Technical Program Manager](https://apply.careers.microsoft.com/careers/job/1970393557114565) · Microsoft — US Entry Level · *senior (Sr)*
+- [Critical Environment Technician Manager (Night Shift)](https://apply.careers.microsoft.com/careers/job/1970393557139070) · Microsoft — US Entry Level · *senior (Manager)*
+- [VRMO Risk Manager II, In Person Investigations](https://www.amazon.jobs/careers/jobs/10623115) · Amazon · *senior (Manager)*
+- [Delivery Station Customer Service Associate](https://www.amazon.jobs/careers/jobs/10638806) · Amazon · *not engineering (Customer Service)*
+- [Senior Financial Analyst, NACF](https://www.amazon.jobs/careers/jobs/10638804) · Amazon · *senior (Senior)*
+- [Shift Assistant, DMX2](https://www.amazon.jobs/careers/jobs/10638800) · Amazon · *not engineering (Assistant)*
+- [Senior Branded Content Creative Strategist & Producer, Branded Content Studio](https://www.amazon.jobs/careers/jobs/10638792) · Amazon · *senior (Senior)*
+- [Head of Xoom Servicing, Product](https://paypal.eightfold.ai/careers/job/274923559021) · PayPal · *senior (Head of)*
+- [Sr. Manager, Product Management](https://paypal.eightfold.ai/careers/job/274922421580) · PayPal · *senior (Sr)*
+- [Sr Staff Backend Engineer - Venmo Identity](https://paypal.eightfold.ai/careers/job/274919637289) · PayPal · *senior (Sr)*
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820302) · JPMorgan Chase · East Windsor, NJ, United States · *senior (Manager)*
+- [Marketing Intern, AUTA](https://www.amazon.jobs/careers/jobs/10638669) · Amazon · *internship (Intern)*
+- [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://www.amazon.jobs/careers/jobs/10638667) · Amazon · *not software (ASIC)*
+- [Business Ops ASIC Program Manager, Amazon LEO, Silicon Operations](https://www.amazon.jobs/careers/jobs/10638663) · Amazon · *senior (Manager)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10638662) · Amazon · *not engineering (Specialist)*
+- [Senior Maintenance Manager, R2L RME Refrigeration](https://www.amazon.jobs/careers/jobs/10638661) · Amazon · *senior (Senior)*
+- [EHS Specialist, WHS Workplace Health and Safety](https://www.amazon.jobs/careers/jobs/10638660) · Amazon · *not engineering (Specialist)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10638658) · Amazon · *not engineering (Specialist)*
+- [Program Manager, Strategic Support](https://stripe.com/jobs/search?gh_jid=8486682) · Stripe · AMER · *senior (Manager)*
+- [Technology Support Lead - Incident Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813193) · JPMorgan Chase · Houston, TX, United States · *senior (Lead)*
+- [Associate Banker, 30 Hours, Muskegon, MI - Roosevelt Park Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819890) · JPMorgan Chase · Muskegon, MI, United States · *not engineering (Associate Banker)*
+- [Community Specialist, Channel Retail](https://jobs.apple.com/en-us/details/200703159-4017/community-specialist-channel-retail?team=SLDEV) · Apple · *not engineering (Specialist)*
+- [Investment Analyst, Strategy & Markets](https://www.amazon.jobs/careers/jobs/10638630) · Amazon · *not tech (Investment Analyst)*
+- [Network Install Technician, Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10638114) · Amazon · *not tech (Technician)*
+- [Network Deployment Lead, DCC Communities](https://www.amazon.jobs/careers/jobs/10638622) · Amazon · *senior (Lead)*
+- [Regulatory Non-Financial Reporting Manager Los Angeles, CA ⋅ Austin, TX ⋅ Atlanta, GA ⋅ Menlo Park, CA ⋅ Seattle, WA ⋅ +5 more Legal, Finance, Facilities & Admin Legal](https://www.metacareers.com/profile/job_details/1445092670383137) · Meta · *senior (Manager)*
+- [Branch Manager - North Tarrant Market - TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809447) · JPMorgan Chase · North Richland Hills, TX, United States · *senior (Manager)*
+- [Private Client Banker - Keller Pkwy, Keller, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810609) · JPMorgan Chase · Keller, TX, United States · *not engineering (Banker)*
+- [Assistant Branch Manager - Sagamore - Lafayette, IN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810774) · JPMorgan Chase · Lafayette, IN, United States · *senior (Manager)*
+- [Transactions Specialist I / Data Entry / 1st Shift](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818571) · JPMorgan Chase · Van Buren Twp, MI, United States · *not engineering (Specialist)*
+- [Associate Banker, 20 Hours, Chicago, IL - Lincoln Park North Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819658) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Associate Banker)*
+- [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) · Roblox · San Mateo, CA, United States · *senior (Senior)*
+- [Director, Revenue Strategy](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Director--Revenue-Strategy_JR373721) · Salesforce · 2 Locations · *senior (Director)*
+- [Analista de Customer Service, Delivery Station Customer Support](https://www.amazon.jobs/careers/jobs/10638612) · Amazon · *not engineering (Customer Service)*
+- [Senior. Chief Engineer](https://www.amazon.jobs/careers/jobs/10638607) · Amazon · *senior (Senior)*
+- [Senior Chief Engineer](https://www.amazon.jobs/careers/jobs/10638606) · Amazon · *senior (Senior)*
+- [Corporate Planning & Management – Global Procurement – Associate, Third-Party Continuous Monitoring Operations & Threat Analyst Dallas · United States · Associate](https://higher.gs.com/roles/191832) · Goldman Sachs · *not engineering (Procurement)*
+- [Auto Commercial Banking Relationship Manager (Alabama)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819833) · JPMorgan Chase · Birmingham, AL, United States · *senior (Manager)*
+- [Community Specialist, Channel Retail](https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV) · Apple · *not engineering (Specialist)*
+- [Technical Infrastructure Program Manager, AWS Battery Team](https://www.amazon.jobs/careers/jobs/10638597) · Amazon · *senior (Manager)*
+- [Commercial Loan Servicing Representative IV](https://sofi.com/careers/job/8243973003?gh_jid=8243973003) · SoFi · United States · *not engineering (Loan)*
+- [Corporate Planning & Management – Global Procurement – Vice President, Software Supply Chain Security Dallas · United States · Vice President](https://higher.gs.com/roles/191828) · Goldman Sachs · *senior (Vice President)*
+- [Corporate Planning & Management – Global Procurement – Vice President, Third-Party Continuous Monitoring SME & Risk Methodology Lead Dallas · United States · Vice President](https://higher.gs.com/roles/191830) · Goldman Sachs · *senior (Vice President)*
+- [Corporate Planning & Management – Global Procurement – Vice President, Third-Party Risk Assessment & Remediation Lead Dallas · United States · Vice President](https://higher.gs.com/roles/191831) · Goldman Sachs · *senior (Vice President)*
+- [Associate Relationship Banker - Riverside and Royal Crest Branch - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817612) · JPMorgan Chase · Austin, TX, United States · *not engineering (Banker)*
+- [Qualified Senior Solution Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Remote/Qualified-Solution-Engineer_JR343815) · Salesforce · California - Remote · *senior (Senior)*
+- [Qualified Business Development Rep](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Qualified-Business-Development-Rep_JR373289) · Salesforce · California - San Francisco · *not tech (Business Development)*
+- [Associate Product Designer, Slack (Early Career)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696) · Salesforce · 2 Locations · *not engineering (Designer)*
+- [Site EHS Manager III](https://www.amazon.jobs/careers/jobs/10638580) · Amazon · *senior (Manager)*
+- [Executive Protection Operations Lead Washington, DC Security Physical Security](https://www.metacareers.com/profile/job_details/1690759166182053) · Meta · *senior (Lead)*
+- [Corporate Planning & Management-Dallas-Vice President- Product Management (TPRM) Dallas · United States · Vice President](https://higher.gs.com/roles/191833) · Goldman Sachs · *senior (Vice President)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802192428) · Morgan Stanley · *not engineering (Client Service)*
+- [Site EHS Manager III](https://www.amazon.jobs/careers/jobs/10638509) · Amazon · *senior (Manager)*
+- [Site EHS Manager III](https://www.amazon.jobs/careers/jobs/10638508) · Amazon · *senior (Manager)*
+- [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/careers/jobs/10638506) · Amazon · *internship (Intern)*
+- [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/careers/jobs/10638505) · Amazon · *internship (Intern)*
+- [Transportation Program Manager, ZA Transportation](https://www.amazon.jobs/careers/jobs/10638501) · Amazon · *senior (Manager)*
+- [UTR ICQA Manager EG, Amazon Now - ICQA](https://www.amazon.jobs/careers/jobs/10638499) · Amazon · *senior (Manager)*
+- [Banker Associate - Commercial Bank - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819446) · JPMorgan Chase · Melville, NY, United States · *not engineering (Banker)*
+- [Tech Risk Officer (Enterprise Computing) - Vice-president / Alpharetta, GA (hybrid)](https://morganstanley.eightfold.ai/careers/job/549801999816) · Morgan Stanley · *senior (Vice-president)*
+- [DLS Case Manager with French and English – 12-month (fixed-term) contract, Disability and Leave Services Team](https://www.amazon.jobs/careers/jobs/10638486) · Amazon · *senior (Manager)*
+- [Project Manager, AWS Controls Engineering](https://www.amazon.jobs/careers/jobs/10638483) · Amazon · *senior (Manager)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638482) · Amazon · *senior (Sr)*
+- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802231483) · Morgan Stanley · *not engineering (Client Service)*
+- [Community Specialist, Channel Retail](https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV) · Apple · *not engineering (Specialist)*
+- [Robotic Deployment Engineer, Robotics Delivery & Packaging Innovation](https://www.amazon.jobs/careers/jobs/10638477) · Amazon · *not software (Packaging)*
+- [Data Center Operations Technician](https://www.amazon.jobs/careers/jobs/10637611) · Amazon · *not tech (Technician)*
+- [Data Center Operations Technician](https://www.amazon.jobs/careers/jobs/10637610) · Amazon · *not tech (Technician)*
+- [Data Center Operations Technician](https://www.amazon.jobs/careers/jobs/10637609) · Amazon · *not tech (Technician)*
+- [Data Center Operations Technician](https://www.amazon.jobs/careers/jobs/10637608) · Amazon · *not tech (Technician)*
+- [Data Center Operations Technician](https://www.amazon.jobs/careers/jobs/10637607) · Amazon · *not tech (Technician)*
+- [Data Center Technician](https://www.amazon.jobs/careers/jobs/10638460) · Amazon · *not tech (Technician)*
+- [Data Center Technician](https://www.amazon.jobs/careers/jobs/10638459) · Amazon · *not tech (Technician)*
+- [External Reporting Controller - CCAR FR Y-14A Reporting – Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210753385) · JPMorgan Chase · Brooklyn, NY, United States · *senior (Senior)*
+- [External Reporting Controller, Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764545) · JPMorgan Chase · Newark, DE, United States · *not engineering (Controller)*
+- [Finance Control Manager – Corporate Accounting](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786605) · JPMorgan Chase · Columbus, OH, United States · *senior (Manager)*
+- [Pillar 3 Regulatory Capital Disclosures and RWA Reporting & Analysis - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788865) · JPMorgan Chase · Brooklyn, NY, United States; Newark, DE, United States · *senior (Vice President)*
+- [Valuation Controller - Vice President – Rates](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792260) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Valuation Controller - Associate – Rates](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792265) · JPMorgan Chase · New York, NY, United States · *not engineering (Controller)*
+- [Executive Director- Change Management Lead- Consumer & Community Bank](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810185) · JPMorgan Chase · OH, United States · *senior (Director)*
+- [Chief of Staff](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Chief-of-Staff_JR373886) · Salesforce · New York - New York · *senior (Chief)*
+- [Commercial Sourcing Manager, Mechanical and Modular Categories Austin, TX ⋅ Menlo Park, CA ⋅ Seattle, WA Data Center Data Center Operations](https://www.metacareers.com/profile/job_details/1521757099831386) · Meta · *senior (Manager)*
+- [Relationship Banker- Southeast Valley- Phoenix, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820123) · JPMorgan Chase · Phoenix, AZ, United States; Chandler, AZ, United States; Queen Creek, AZ, United States; Gilbert, AZ, United States; Mesa, AZ, United States · *not engineering (Banker)*
+- [Branch Operations Lead- Moline Branch - Moline, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820149) · JPMorgan Chase · Moline, IL, United States · *senior (Lead)*
+- [Deal Desk Analyst](https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893) · Datadog · New York, New York, USA · *not engineering (Deal)*
+- [Sr. Delivery Practice Manager, AI/ML and Data, AWSI ProServe](https://www.amazon.jobs/careers/jobs/10638438) · Amazon · *senior (Sr)*
+- [Sr. Delivery Practice Manager, Migration and Modernization, AWSI ProServe](https://www.amazon.jobs/careers/jobs/10638436) · Amazon · *senior (Sr)*
+- [Loss Prevention Specialist, Security and Loss Prevention](https://www.amazon.jobs/careers/jobs/10638388) · Amazon · *not engineering (Specialist)*
+- [Delivery Consultant - AI/ML, Professional Services - AWS Industries](https://www.amazon.jobs/careers/jobs/10637920) · Amazon · *not engineering (Consultant)*
+- [Sr Forward Deployed Engineer, AWS Forward Deployed Engineering](https://www.amazon.jobs/careers/jobs/10638424) · Amazon · *senior (Sr)*
+- [Senior Category Manager, External Fulfillment Procurement ZA, 3PL External Fulfillment Procurement](https://www.amazon.jobs/careers/jobs/10638422) · Amazon · *senior (Senior)*
+- [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/38c3c584-a906-496a-baad-18001788a44a) · Snowflake · *senior (Senior)*
+- [Area Manager](https://www.amazon.jobs/careers/jobs/10638408) · Amazon · *senior (Manager)*
+- [Senior Program Manager, Workplace Support GREF](https://www.amazon.jobs/careers/jobs/10637229) · Amazon · *senior (Senior)*
+- [J.P. Morgan Wealth Management - Private Client Investment Associate - Wilmette, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820193) · JPMorgan Chase · Wilmette, IL, United States · *not tech (Investment Associate)*
+- [Change Management Manager, BR Ops - FC Region 2](https://www.amazon.jobs/careers/jobs/10638400) · Amazon · *senior (Manager)*
+- [Associate Relationship Banker - Nashboro Village - Nashville, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820152) · JPMorgan Chase · Nashville, TN, United States · *not engineering (Banker)*
+- [Relationship Banker - Nolensville - Nolensville, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820161) · JPMorgan Chase · Nolensville, TN, United States · *not engineering (Banker)*
+- [Branch Manager - Tyrone at 13th - Saint Petersburg, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820164) · JPMorgan Chase · Saint Petersburg, FL, United States · *senior (Manager)*
+- [Branch Operations Lead - Chapel Hill University Place - Chapel Hill, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820177) · JPMorgan Chase · Chapel Hill, NC, United States · *senior (Lead)*
+- [Senior Engagement Manager](https://www.amazon.jobs/careers/jobs/10635965) · Amazon · *senior (Senior)*
+- [Branch Manager - Harbison Center - Columbia, SC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820117) · JPMorgan Chase · Columbia, SC, United States · *senior (Manager)*
+- [Relationship Banker - Raleigh Durham East Area - Raleigh, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820143) · JPMorgan Chase · Raleigh, NC, United States · *not engineering (Banker)*
+- [Oryon CPU Post-Silicon Hardware Validation & Debug Engineer (Senior/Lead/Staff)](https://careers.qualcomm.com/careers/job/446721035541) · Qualcomm · *senior (Senior)*
+- [Senior Modem Hardware Design Verification Engineer (AI Driven Next Gen Modem Hardware Development)](https://careers.qualcomm.com/careers/job/446722006366) · Qualcomm · *senior (Senior)*
+- [Operations Supervisor](https://www.amazon.jobs/careers/jobs/10638397) · Amazon · *not engineering (Operations)*
+- [Seller Support Associate - English & Arabic, Seller Partner Support](https://www.amazon.jobs/careers/jobs/10638396) · Amazon · *not tech (Partner)*
+- [Investigation Specialist Sr, Suspicious Activity Monitoring](https://www.amazon.jobs/careers/jobs/10637927) · Amazon · *senior (Sr)*
+- [Investigation Specialist Sr, Suspicious Activity Monitoring](https://www.amazon.jobs/careers/jobs/10637929) · Amazon · *senior (Sr)*
+- [Investigation Specialist Sr, Suspicious Activity Monitoring](https://www.amazon.jobs/careers/jobs/10637923) · Amazon · *senior (Sr)*
+- [Investigation Specialist Sr, Suspicious Activity Monitoring](https://www.amazon.jobs/careers/jobs/10637930) · Amazon · *senior (Sr)*
+- [WFM Scheduling Program Manager](https://www.amazon.jobs/careers/jobs/10636662) · Amazon · *senior (Manager)*
+- [Senior Manager, Account Management, ES AMZL On-The-Road](https://www.amazon.jobs/careers/jobs/10638391) · Amazon · *senior (Senior)*
+- [Economic Research Associate](https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642) · American Bankers Association (via SimplifyJobs New Grad) · Washington, DC · *old (posted 2026-12-15)*
+- [Sr Research Manager, Measurement Science & Analytics, Amazon MGM Studios Research Operations & Innovation](https://www.amazon.jobs/careers/jobs/10638386) · Amazon · *senior (Sr)*
+- [Senior Manager, Analog IP Design, Analog IP Design](https://www.amazon.jobs/careers/jobs/10638361) · Amazon · *senior (Senior)*
+- [UTR ICQA (inventory Control Quality Assurance) Manager SA, Amazon Now](https://www.amazon.jobs/careers/jobs/10638360) · Amazon · *senior (Manager)*
+- [Platform Customer Engineer Startups, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/137245359217746630-platform-customer-engineer-startups-google-cloud?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Customer Engineer)*
+- [Data Center Facilities Technician I, Electrical](https://www.google.com/about/careers/applications/jobs/results/106428247314440902-data-center-facilities-technician-i-electrical?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/careers/jobs/10638348) · Amazon · *senior (Senior)*
+- [HR Assistant II, L3](https://www.amazon.jobs/careers/jobs/10632851) · Amazon · *not engineering (HR)*
+- [HR Assistant II, L3](https://www.amazon.jobs/careers/jobs/10632840) · Amazon · *not engineering (HR)*
+- [Technical Program Manager - Robotics Safety, RIVR](https://www.amazon.jobs/careers/jobs/10629296) · Amazon · *senior (Manager)*
+- [Data Center Facilities Technician, Mechanical](https://www.google.com/about/careers/applications/jobs/results/117309220541342406-data-center-facilities-technician-mechanical?location=United+States&target_level=EARLY&sort_by=date) · Google / Alphabet · *not tech (Facilities)*
+- [Manager I, MLD Ops, GO-AI](https://www.amazon.jobs/careers/jobs/10638352) · Amazon · *senior (Manager)*
+- [Manager - Relay Operations, MX Relay Ops](https://www.amazon.jobs/careers/jobs/10638350) · Amazon · *senior (Manager)*
+- [Data Center Engineering Operations Technician - AWS Owned DC, DCEO](https://www.amazon.jobs/careers/jobs/10638347) · Amazon · *not tech (Technician)*
+- [Team Lead, Quick Commerce F F Center-VAR](https://www.amazon.jobs/careers/jobs/10638346) · Amazon · *senior (Lead)*
+- [Sr PM, Ops Safety Training, WHS Safety Learning and Design](https://www.amazon.jobs/careers/jobs/10638342) · Amazon · *senior (Sr)*
+- [Maintenance Technician](https://www.amazon.jobs/careers/jobs/10638340) · Amazon · *not tech (Maintenance)*
+- [Environment Project Manager, EAP](https://www.amazon.jobs/careers/jobs/10638339) · Amazon · *senior (Manager)*
+- [Multi-Site Environmental Specialist, EAP](https://www.amazon.jobs/careers/jobs/10638338) · Amazon · *not engineering (Specialist)*
+- [Program Manager, Workplace Health and Safety](https://www.amazon.jobs/careers/jobs/10638337) · Amazon · *senior (Manager)*
+- [Sr. Compliance Assurance Mgr, Governance and External Affairs](https://www.amazon.jobs/careers/jobs/10638336) · Amazon · *senior (Sr)*
+- [Senior Regional EHS Manager](https://www.amazon.jobs/careers/jobs/10638335) · Amazon · *senior (Senior)*
+- [Data Center Technician](https://www.amazon.jobs/careers/jobs/10578317) · Amazon · *not tech (Technician)*
+- [Environmental Licensing & Compliance Manager, Environmental Assurance and Protection (EAP)](https://www.amazon.jobs/careers/jobs/10638333) · Amazon · *senior (Manager)*
+- [Regional Environmental Manager, Environmental Assurance & Protection](https://www.amazon.jobs/careers/jobs/10638331) · Amazon · *senior (Manager)*
+- [Regional Environmental Manager, Environmental Assurance & Protection](https://www.amazon.jobs/careers/jobs/10638330) · Amazon · *senior (Manager)*
+- [Regional Environmental Manager, Environmental Assurance & Protection](https://www.amazon.jobs/careers/jobs/10638329) · Amazon · *senior (Manager)*
+- [Regional Environmental Manager, Environmental Assurance & Protection](https://www.amazon.jobs/careers/jobs/10638328) · Amazon · *senior (Manager)*
+- [Regional Environmental Manager, Environmental Assurance & Protection](https://www.amazon.jobs/careers/jobs/10638327) · Amazon · *senior (Manager)*
+- [J.P. Morgan Wealth Management - Vice President, Liquidity & Banking Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807008) · JPMorgan Chase · San Francisco, CA, United States; Los Angeles, CA, United States; Irvine, CA, United States; Chicago, IL, United States · *senior (Vice President)*
+- [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/careers/jobs/10638318) · Amazon · *not engineering (Specialist)*
+- [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/careers/jobs/10638317) · Amazon · *not engineering (Specialist)*
+- [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) · Snowflake · *senior (Manager)*
+- [Relationship Banker, New Build Havendale Rd Branch, Polk County, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819449) · JPMorgan Chase · Winter Haven, FL, United States · *not engineering (Banker)*
+- [Relationship Banker - (New Build) Hwy 72 and Shields - Huntsville, AL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820107) · JPMorgan Chase · Huntsville, AL, United States · *not engineering (Banker)*
+- [Asset & Wealth Management, Wealth Management Operations – Trade Management and Settlement, Analyst, Singapore Singapore · Singapore · Senior Analyst](https://higher.gs.com/roles/191951) · Goldman Sachs · *not engineering (Wealth)*
+- [Datacenter Network Cable Install Technician, Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10638300) · Amazon · *not tech (Technician)*
+- [Enterprise AI/Business Analyst - Data & Analytics-Business Consulting](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134) · Infosys (via SimplifyJobs New Grad) · Houston, TX; Dallas, TX; Charlotte, NC; Atlanta, GA · *not engineering (Consulting)*
+- [Healthcare Tech Consultant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574) · Infosys (via SimplifyJobs New Grad) · Tempe, AZ · *not engineering (Consultant)*
+- [Geographic Information System Technician 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307439) · BAE Systems (via SimplifyJobs New Grad) · Utah · *not tech (Technician)*
+- [Art Director Menlo Park, CA ⋅ Remote, US Creative Design](https://www.metacareers.com/profile/job_details/1206110849029302) · Meta · *senior (Director)*
+- [Tech Academy Training Specialist, NA RME Technician Academy](https://www.amazon.jobs/careers/jobs/10638292) · Amazon · *not tech (Technician)*
+- [Non-Destructive Testing Technician](https://www.amazon.jobs/careers/jobs/10638287) · Amazon · *not tech (Technician)*
+- [Branch Manager - Southern CO Market - Colorado Springs, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819193) · JPMorgan Chase · Colorado Springs, CO, United States · *senior (Manager)*
+- [Associate Relationship Banker- Idaho- Eagle, ID and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819195) · JPMorgan Chase · Eagle, ID, United States · *not engineering (Banker)*
+- [Associate Relationship Banker - Southern CO - Colorado Springs, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819268) · JPMorgan Chase · Colorado Springs, CO, United States · *not engineering (Banker)*
+- [Private Client Banker - Southern CO Market - Colorado Springs, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819271) · JPMorgan Chase · Colorado Springs, CO, United States · *not engineering (Banker)*
+- [Principal Data Center Design Engineer](https://boards.greenhouse.io/cloudflare/jobs/8518255?gh_jid=8518255) · Cloudflare · Hybrid · *senior (Principal)*
+- [Principal Product Designer, 3rd Party Connections - Productivity](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Product-Designer--3rd-Party-Connections---Productivity_JR373318) · Salesforce · 2 Locations · *senior (Principal)*
+- [Relationship Banker - Frederick Branch - Frederick, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818890) · JPMorgan Chase · Frederick, CO, United States · *not engineering (Banker)*
+- [Account Management Senior Associate (Hunter)](https://jobs.intuit.com/job/frisco/account-management-senior-associate-hunter/27595/104729650304) · Intuit (TurboTax / QuickBooks) · Frisco, Texas · *senior (Senior)*
+- [Tax Analyst III - AMZ10590874](https://www.amazon.jobs/careers/jobs/10638280) · Amazon · *not engineering (Tax)*
+- [Senior Applied Science Manager, Returns and ReCommerce Economics Intelligence](https://www.amazon.jobs/careers/jobs/10638279) · Amazon · *senior (Senior)*
+- [WHS Specialist](https://www.amazon.jobs/careers/jobs/10638275) · Amazon · *not engineering (Specialist)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10638274) · Amazon · *not engineering (Specialist)*
+- [Area Manager](https://www.amazon.jobs/careers/jobs/10638272) · Amazon · *senior (Manager)*
+- [Area Manager](https://www.amazon.jobs/careers/jobs/10638271) · Amazon · *senior (Manager)*
+- [Private Client Banker - Ft. Collins South Branch - Ft. Collins, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818925) · JPMorgan Chase · Fort Collins, CO, United States · *not engineering (Banker)*
+- [Branch Operations Lead - McIntyre Pkwy and 64th Branch - Golden, CO and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819507) · JPMorgan Chase · Golden, CO, United States; Arvada, CO, United States; Wheat Ridge, CO, United States; Westminster, CO, United States · *senior (Lead)*
+- [Branch Manager - Metro North Market - Westminster, CO and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819497) · JPMorgan Chase · Westminster, CO, United States; Golden, CO, United States; Arvada, CO, United States; Wheat Ridge, CO, United States · *senior (Manager)*
+- [Staff Hardware System Design Engineer](https://careers.qualcomm.com/careers/job/446722058567) · Qualcomm · *senior (Staff)*
+- [Senior Staff OR Staff Hardware Design & PCB Layout Engineer](https://careers.qualcomm.com/careers/job/446722320261) · Qualcomm · *senior (Senior)*
+- [Senior Modem HW Design Verification Engineer (AI Driven Next Gen Modem Hardware Development)](https://careers.qualcomm.com/careers/job/446722201344) · Qualcomm · *senior (Senior)*
+- [Senior Staff Modem Hardware Design Verification Engineer (AI Driven Next Gen Modem Hardware Development)](https://careers.qualcomm.com/careers/job/446722201352) · Qualcomm · *senior (Senior)*
+- [Senior Staff Hardware System Design Engineer](https://careers.qualcomm.com/careers/job/446722320301) · Qualcomm · *senior (Senior)*
+
+## 2026-12-28
+
+- [Onsite Medical Representative](https://www.amazon.jobs/careers/jobs/10638266) · Amazon · *not engineering (Representative)*
+- [Google Dialogflow Developer 1](https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq) · AAA Northeast (via SimplifyJobs New Grad) · Providence, RI · *old (posted 2026-11-17)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638262) · Amazon · *senior (Sr)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638261) · Amazon · *senior (Sr)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638260) · Amazon · *senior (Sr)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638259) · Amazon · *senior (Sr)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638258) · Amazon · *senior (Sr)*
+- [Sr. Operations Manager](https://www.amazon.jobs/careers/jobs/10638253) · Amazon · *senior (Sr)*
+- [Sr. Executive Assistant](https://jobs.ashbyhq.com/kraken.com/a33dda18-b348-4689-8fd0-2f51596c1e9f) · Kraken · United States · *senior (Sr)*
+- [Executive Director, Chase Auto High Net Worth Concierge](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792122) · JPMorgan Chase · Columbus, OH, United States; Plano, TX, United States; Houston, TX, United States · *senior (Director)*
+- [Business Relationship Manager II - Assistant Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820138) · JPMorgan Chase · Livermore, CA, United States · *senior (Manager)*
+- [3PL Carrier Execution Manager, 3PL Transportation](https://www.amazon.jobs/careers/jobs/10637155) · Amazon · *senior (Manager)*
+- [Principal Applied Scientist, Amazon Customer Service](https://www.amazon.jobs/careers/jobs/10638236) · Amazon · *senior (Principal)*
+- [Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development](https://www.amazon.jobs/careers/jobs/10638234) · Amazon · *senior (Manager)*
+- [Senior Product Manager - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557136399) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Product Manager / Product Manager](https://apply.careers.microsoft.com/careers/job/1970393556928915) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Product Manager, Excel Copilot](https://apply.careers.microsoft.com/careers/job/1970393557043771) · Microsoft — US Entry Level · *senior (Senior)*
+- [Principal Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557131495) · Microsoft — US Entry Level · *senior (Principal)*
+- [Principal Product Manager - CoreAI (Enterprise Security and Governance)](https://apply.careers.microsoft.com/careers/job/1970393557022454) · Microsoft — US Entry Level · *senior (Principal)*
+- [Senior Product Manager, Python and Java Developer Experiences](https://apply.careers.microsoft.com/careers/job/1970393556960250) · Microsoft — US Entry Level · *senior (Senior)*
+- [Senior Product Manager](https://apply.careers.microsoft.com/careers/job/1970393557114596) · Microsoft — US Entry Level · *senior (Senior)*
+- [Principal Product Manager - Monetization Product, Privacy](https://apply.careers.microsoft.com/careers/job/1970393557048145) · Microsoft — US Entry Level · *senior (Principal)*
+- [Prime Air Sr. Maintenance Technician , Corporate Operations, Prime Air](https://www.amazon.jobs/careers/jobs/10638232) · Amazon · *senior (Sr)*
+- [Junior Software Engineer](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1) · Leidos (via speedyapply New Grad SWE) · Clarksburg, WV · *old (posted 2026-11-30)*
+- [Tax Innovation - Software Engineering - Experienced Associate](https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/NY-New-York/Tax-Innovation---Software-Engineering---Experienced-Associate_774467WD) · PwC (via speedyapply New Grad SWE) · New York City, NY +3 · *old (posted 2026-11-16)*
+- [Software Engineer II - Onsite - El Segundo](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Software-Engineer--II---Onsite--El-Segundo-_01877034) · Raytheon (via speedyapply New Grad SWE) · El Segundo, CA · *old (posted 2026-09-22)*
+- [Pega Developer](https://careers-softtechconsulting.icims.com/jobs/3448/pega-developer/job) · Soft Tech Consulting (via speedyapply New Grad SWE) · District of Columbia, USA · *old (posted 2026-09-08)*
+- [2028 Blackstone Investment Data Science Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/en-US/blackstone_campus_careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788) · Blackstone (via speedyapply New Grad AI) · New York City, NY · *internship (Summer Analyst)*
+- [Audience Data Analyst - Opinion](https://dowjones.wd1.myworkdayjobs.com/en-US/dow_jones_career/job/NYC---1211-Ave-of-the-Americas/Audience-Data-Analyst--Opinion_Job_Req_56415) · Dow Jones (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-11-10)*
+- [San Francisco - Tax LLM - Associate - Summer/Fall 2027](https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/CA-San-Francisco/San-Francisco---Tax-LLM---Associate---Summer-Fall-2027_5292689EIB-1) · PwC (via speedyapply New Grad AI) · San Francisco, CA · *old (posted 2026-10-13)*
+- [AI Engineer - Analyst - Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/en-US/blackstone_careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) · Blackstone (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-09-02)*
+- [Senior Software Development Engineer, Kinesis Data Streams](https://www.amazon.jobs/careers/jobs/10627420) · Amazon · *senior (Senior)*
+- [Associate Corporate Counsel, Corporate & Securities, COSMOS- CSU](https://www.amazon.jobs/careers/jobs/10634402) · Amazon · *not engineering (Counsel)*
+- [Associate Banker (30 Hours) - West Hundred Rd Branch - Chester, VA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808466) · JPMorgan Chase · Chesterfield, VA, United States · *not engineering (Associate Banker)*
+- [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) · Salesforce · 4 Locations · *senior (Staff)*
+- [Community Specialist, Channel Retail](https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV) · Apple · *not engineering (Specialist)*
+- [Area Manager - Newark, CA](https://www.amazon.jobs/careers/jobs/10638201) · Amazon · *senior (Manager)*
+- [Area Maintenance Manager](https://www.amazon.jobs/careers/jobs/10638199) · Amazon · *senior (Manager)*
+- [Infra Delivery Install Technician, Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10638194) · Amazon · *not tech (Technician)*
+- [Product Marketing Manager, Growth & Market Expansion Los Angeles, CA ⋅ Seattle, WA ⋅ Burlingame, CA ⋅ New York, NY AR/VR Product Marketing Management](https://www.metacareers.com/profile/job_details/2503995206787248) · Meta · *senior (Manager)*
+- [Monetization & Business Economics Manager Los Angeles, CA ⋅ Seattle, WA ⋅ Burlingame, CA ⋅ New York, NY AR/VR Product Marketing Management](https://www.metacareers.com/profile/job_details/1099237849230868) · Meta · *senior (Manager)*
+- [Preconstruction Manager Menlo Park, CA Infrastructure Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/2393605391403407) · Meta · *senior (Manager)*
+- [Director, Student Lending Credit Risk](https://sofi.com/careers/job/8244022003?gh_jid=8244022003) · SoFi · United States · *senior (Director)*
+- [AWM, GS Ayco Workplace Advisory Solutions, Relationship Manager, Vice President - Chicago Chicago · United States · Vice President](https://higher.gs.com/roles/179117) · Goldman Sachs · *senior (Manager)*
+- [Program/Project Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803536) · JPMorgan Chase · Chicago, IL, United States; Columbus, OH, United States · *senior (Manager)*
+- [JPMorgan Wealth Management – Self-Directed Investing Growth Strategy & Execution - Executive Director, Enterprise Initiatives](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819641) · JPMorgan Chase · New York, NY, United States · *senior (Director)*
+- [JPMorgan Wealth Management – Growth Strategy & Execution - Vice President, Enterprise Initiatives](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819718) · JPMorgan Chase · New York, NY, United States · *senior (Vice President)*
+- [Product Manager II](https://apply.careers.microsoft.com/careers/job/1970393557145088) · Microsoft — US Entry Level · *senior (Manager)*
+- [Data Center Technician, DCC Communities](https://www.amazon.jobs/careers/jobs/10634277) · Amazon · *not tech (Technician)*
+- [Infra Delivery Install Technician, Infrastructure Delivery](https://www.amazon.jobs/careers/jobs/10638182) · Amazon · *not tech (Technician)*
+- [Sr. Cloud Technical Account Manager - Financial Services, ES - SI - Financial Services](https://www.amazon.jobs/careers/jobs/10638181) · Amazon · *senior (Sr)*
+- [Senior Construction Manager, Quick Commerce, Quick Commerce](https://www.amazon.jobs/careers/jobs/10638180) · Amazon · *senior (Senior)*
+- [Sr. Product Manager, DSP Global Offers, LATAM, DSP Global Offers](https://www.amazon.jobs/careers/jobs/10638170) · Amazon · *senior (Sr)*
+- [Principal, Regulatory Affairs, Medical Devices Burlingame, CA AR/VR Facebook Reality Labs Product Management Business Development Engineering Hardware Product Strategy Program Management](https://www.metacareers.com/profile/job_details/1567974541826977) · Meta · *senior (Principal)*
+- [Credit Strategy Manager](https://paypal.eightfold.ai/careers/job/274923957961) · PayPal · *senior (Manager)*
+- [Sr Credit Strategy Manager](https://paypal.eightfold.ai/careers/job/274923957958) · PayPal · *senior (Sr)*
+- [GBM - Quantitative Rates Trading Strat, VP - New York New York · United States · Vice President](https://higher.gs.com/roles/180880) · Goldman Sachs · *senior (VP)*
+- [Associate Relationship Banker - Downtown LA Market - Los Angeles, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819715) · JPMorgan Chase · Los Angeles, CA, United States · *not engineering (Banker)*
+- [U.S. Private Bank - Investment Professional](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819854) · JPMorgan Chase · Las Vegas, NV, United States · *not engineering (Private Bank)*
+- [LiDAR Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756988) · Westwood (via SimplifyJobs New Grad) · Charlotte, NC · *not tech (Technician)*
+- [LiDAR Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757669) · Westwood (via SimplifyJobs New Grad) · Scottsdale, AZ · *not tech (Technician)*
+- [Data Center Operations Site Manager, ADC InfraOps DCO, ADC InfraOps DCO](https://www.amazon.jobs/careers/jobs/10637629) · Amazon · *senior (Manager)*
+- [Area Manager Operations, Worldwide Operations](https://www.amazon.jobs/careers/jobs/10638164) · Amazon · *senior (Manager)*
+- [CCC Certified Pharm Tech, Clinical Customer Care - Amazon Pharmacy](https://www.amazon.jobs/careers/jobs/10634856) · Amazon · *not engineering (Customer Care)*
+- [Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820170) · JPMorgan Chase · Jersey City, NJ, United States; Wilmington, DE, United States; New York, NY, United States · *senior (Lead)*
+- [DevOps - Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820179) · JPMorgan Chase · Columbus, OH, United States; Plano, TX, United States · *senior (Lead)*
+- [Business Development Manager](https://www.amazon.jobs/careers/jobs/10638144) · Amazon · *senior (Manager)*
+- [Senior Manager, Email Programs and Audience Development](https://www.amazon.jobs/careers/jobs/10638139) · Amazon · *senior (Senior)*
+- [Manager - Mobility Support and Operations Center, Amazon Leo CXOP](https://www.amazon.jobs/careers/jobs/10638136) · Amazon · *senior (Manager)*
+- [Process Assistant](https://www.amazon.jobs/careers/jobs/10638133) · Amazon · *not engineering (Assistant)*
+- [Software Development Manager, AWS, ADC Networking](https://www.amazon.jobs/careers/jobs/10638128) · Amazon · *senior (Manager)*
+- [GBM - Private Dept-New York-Vice President-Quantitative Engineering New York · United States · Vice President](https://higher.gs.com/roles/165756) · Goldman Sachs · *senior (Vice President)*
+- [Senior Release Manager](https://jobs.ashbyhq.com/snowflake/0daa902f-64ce-4aba-a015-abcca5f867e8) · Snowflake · *senior (Senior)*
+- [Account Executive - Rotational, Uber Advertising](https://jobs.uber.com/en/jobs/307036/) · Uber · *not tech (Account Executive)*
+- [Quality Assurance Specialist](https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors) · Texas Health and Human Services (via SimplifyJobs New Grad) · Austin, TX · *not engineering (Specialist)*
+- [Founding Software Engineer](https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true) · Newtson Industries (via SimplifyJobs New Grad) · SF · *old (posted 2026-12-11)*
+- [HR Business Partner](https://www.amazon.jobs/careers/jobs/10638122) · Amazon · *not tech (Partner)*
+- [GM Administrative Assistant, IND1](https://www.amazon.jobs/careers/jobs/10638121) · Amazon · *not engineering (Administrative)*
+- [Engineering Operations Technician, ADC InfraOps DCEO](https://www.amazon.jobs/careers/jobs/10638113) · Amazon · *not tech (Technician)*
+- [Program Manager, Controls Management Menlo Park, CA ⋅ Seattle, WA ⋅ Washington, DC ⋅ New York, NY ⋅ San Francisco, CA AR/VR Artificial Intelligence Technical Program Management Technical Security Prog](https://www.metacareers.com/profile/job_details/2647717112305510) · Meta · *senior (Manager)*
+- [Business Controls RCSA Senior Analyst](https://sofi.com/careers/job/8243977003?gh_jid=8243977003) · SoFi · United States · *senior (Senior)*
+- [Assistant General Counsel - Subpoena Escalation Team - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804353) · JPMorgan Chase · Tampa, FL, United States · *senior (Vice President)*
+- [Business Relationship Manager Senior - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819825) · JPMorgan Chase · Farmington Hills, MI, United States · *senior (Manager)*
+- [Machine Learning Tech Lead](https://jobs.ashbyhq.com/1five/0ecfb889-92fb-472c-83a1-5f21aa13a70c/application?embed=true) · 1five (via SimplifyJobs New Grad) · SF · *senior (Lead)*
+- [Marketing Analyst](https://grupobimbo.eightfold.ai/careers/job/790319851002) · Grupo Bimbo (via SimplifyJobs New Grad) · Irving, TX · *not engineering (Marketing)*
+- [Sr. Technical Infrastructure Program Manager - RTS Retrofits, Robotics Technical Services Retrofits](https://www.amazon.jobs/careers/jobs/10638096) · Amazon · *senior (Sr)*
+- [Amazon Tour Leader, Amazon Robotics Fulfillment Center](https://www.amazon.jobs/careers/jobs/10638056) · Amazon · *senior (Leader)*
+- [Senior Risk Manager, Transportation Risk and Compliance](https://www.amazon.jobs/careers/jobs/10638045) · Amazon · *senior (Senior)*
+- [AI Risk Program Manager Menlo Park, CA Artificial Intelligence Security Program Management](https://www.metacareers.com/profile/job_details/1162184956309538) · Meta · *senior (Manager)*
+- [Principal, External Workforce Strategy & Construction Trades Menlo Park, CA Data Center Data Center Design, Engineering, & Construction](https://www.metacareers.com/profile/job_details/1139887762235474) · Meta · *senior (Principal)*
+- [US Immigration Program Manager (Strategy & Operations) Menlo Park, CA ⋅ Seattle, WA ⋅ New York, NY ⋅ San Francisco, CA People & Recruiting Operations HR Program Management](https://www.metacareers.com/profile/job_details/4779539398942214) · Meta · *senior (Manager)*
+- [Vice President, Relationship Manager (High-Net-Worth) - JPMorgan Private Client - Palo Alto, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817604) · JPMorgan Chase · Palo Alto, CA, United States · *senior (Vice President)*
+- [Sr. AI & Emerging Technology Specialist, AWS National Security Emerging Technology Team](https://www.amazon.jobs/careers/jobs/10637632) · Amazon · *senior (Sr)*
+- [Manager, Global Investigations](https://ripple.com/careers/all-jobs/job/8511637?gh_jid=8511637) · Ripple · New York, NY, United States · *senior (Manager)*
+- [Organic Growth Marketing Manager/ SEO & AEO Manager](https://ripple.com/careers/all-jobs/job/8511587?gh_jid=8511587) · Ripple · Chicago, Illinois, United States · *senior (Manager)*
+- [Organic Growth Marketing Manager/ SEO & AEO Manager](https://ripple.com/careers/all-jobs/job/8511566?gh_jid=8511566) · Ripple · New York, NY, United States · *senior (Manager)*
+- [Relationship Banker - Sauganash Branch - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818323) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Banker)*
+- [Product Manager, Markets Technology](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818720) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Manager)*
+- [Banker Associate - Commercial Bank – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819528) · JPMorgan Chase · Nashville, TN, United States · *not engineering (Banker)*
+- [Branch Operations Lead - Louisville Market - Louisville, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819579) · JPMorgan Chase · Louisville, KY, United States · *senior (Lead)*
+- [Branch Operations Lead, New Build Bartow Branch, Bartow, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820028) · JPMorgan Chase · Bartow, FL, United States · *senior (Lead)*
+- [Sr. Technical Program Manager, M&A Security](https://www.amazon.jobs/careers/jobs/10638014) · Amazon · *senior (Sr)*
+- [Product Marketing Manager III](https://www.amazon.jobs/careers/jobs/10638013) · Amazon · *senior (Manager)*
+- [Prime Air Maintenance Technician, Corporate Operations, Prime Air](https://www.amazon.jobs/careers/jobs/10638007) · Amazon · *not tech (Maintenance)*
+- [SSD Shift Area Manager, Amazon Logistics](https://www.amazon.jobs/careers/jobs/10638005) · Amazon · *senior (Manager)*
+- [Security Manager, Amazon Corporate Security](https://www.amazon.jobs/careers/jobs/10637997) · Amazon · *senior (Manager)*
+- [Regulatory Readiness Program Manager Menlo Park, CA AI Infrastructure Security Product Management Program Management Artificial Intelligence](https://www.metacareers.com/profile/job_details/2408326996652440) · Meta · *senior (Manager)*
+- [Senior Paralegal, Corporate Governance](https://sofi.com/careers/job/8243987003?gh_jid=8243987003) · SoFi · United States · *senior (Senior)*
+- [Branch Operations Lead Arcata Branch- Arcata, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819605) · JPMorgan Chase · Arcata, CA, United States · *senior (Lead)*
+- [Senior Manager, Product Management, Technical, Conversational Ads](https://www.amazon.jobs/careers/jobs/10637979) · Amazon · *senior (Senior)*
+- [Sr Drone Navigation Applied Scientist, Prime Air, Drone Guidance Navigation and Controls](https://www.amazon.jobs/careers/jobs/10637975) · Amazon · *senior (Sr)*
+- [Senior Data Scientist AI/ML, AWS Professional Services](https://www.amazon.jobs/careers/jobs/10635797) · Amazon · *senior (Senior)*
+- [Aerospace Hardware Service Engineer, Radio Systems, Prime Air](https://www.amazon.jobs/careers/jobs/10637973) · Amazon · *not software (Hardware)*
+- [Sr. Technical Business Developer - Drone Site Permits, Prime Air Expansion & Launch](https://www.amazon.jobs/careers/jobs/10637974) · Amazon · *senior (Sr)*
+- [Auto Commercial Banking Relationship Manager (NC, SC, & GA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819845) · JPMorgan Chase · Charlotte, NC, United States; Charleston, SC, United States; Atlanta, GA, United States · *senior (Manager)*
+- [Mechatronic Apprentice I](https://www.amazon.jobs/careers/jobs/10637955) · Amazon · *internship (Apprentice)*
+- [Risk Manager, Special Projects & Investigations](https://www.amazon.jobs/careers/jobs/10637945) · Amazon · *senior (Manager)*
+- [Principal Delivery Consultant - AI/ML, Professional Services - AWS Industries](https://www.amazon.jobs/careers/jobs/10637944) · Amazon · *senior (Principal)*
+- [Principal Engagement Manager](https://www.amazon.jobs/careers/jobs/10637946) · Amazon · *senior (Principal)*
+- [Principal Delivery Consultant - Data, Professional Services - AWS Industries](https://www.amazon.jobs/careers/jobs/10637942) · Amazon · *senior (Principal)*
+- [SEC Reporting Manager Menlo Park, CA Global Operations Finance](https://www.metacareers.com/profile/job_details/1461164175486256) · Meta · *senior (Manager)*
+- [Wealth Management-Bengaluru-Digital Operations - Specialist Bengaluru · India · Call Center Representative](https://higher.gs.com/roles/185331) · Goldman Sachs · *not engineering (Wealth)*
+- [Wealth Management-Bengaluru-Digital Operations - Specialist Bengaluru · India · Call Center Representative](https://higher.gs.com/roles/180809) · Goldman Sachs · *not engineering (Wealth)*
+- [Relationship Banker - Towne Center Branch - Baton Rouge, LA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818745) · JPMorgan Chase · Baton Rouge, LA, United States · *not engineering (Banker)*
+- [Strategic Sourcing Business Partner, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5520359008) · Anthropic · San Francisco, CA; Seattle, WA · *not tech (Partner)*
+- [AI Software Engineering Summer Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) · Intel · US, Arizona, Phoenix · *internship (Intern)*
+- [Engineering Operations Technician](https://www.amazon.jobs/careers/jobs/10637848) · Amazon · *not tech (Technician)*
+- [Engineering Operations Technician](https://www.amazon.jobs/careers/jobs/10637847) · Amazon · *not tech (Technician)*
+- [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) · SoFi · CA - San Francisco HQ; WA - Seattle; NY - New York City · *not tech (Recruiting)*
+- [Audio Preference Evaluation Annotator - Swedish](https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply) · e2f (via SimplifyJobs New Grad) · Remote in USA · *not engineering (Annotator)*
+- [Digital Experience Strategist](https://jobs.apple.com/en-us/details/200702865-0157/digital-experience-strategist?team=SLDEV) · Apple · *not engineering (Strategist)*
+- [Digital Experience Strategist](https://jobs.apple.com/en-us/details/200702865-0836/digital-experience-strategist?team=SLDEV) · Apple · *not engineering (Strategist)*
+- [Visual Merchandising 3D Producer](https://jobs.apple.com/en-us/details/200702868-0836/visual-merchandising-3d-producer?team=MKTG) · Apple · *not engineering (Producer)*
+- [Delivery Consultant - Security, ProServe, Global ProServe Security LATAM](https://www.amazon.jobs/careers/jobs/10637837) · Amazon · *not engineering (Consultant)*
+- [Scheduling Specialist, BR Trans Execution](https://www.amazon.jobs/careers/jobs/10637836) · Amazon · *not engineering (Specialist)*
+- [Senior Delivery Consultant - Security, ProServe, Global ProServe Security LATAM](https://www.amazon.jobs/careers/jobs/10637835) · Amazon · *senior (Senior)*
+- [Senior Delivery Practice Manager - Global ProServe Security, Global ProServe Security LATAM](https://www.amazon.jobs/careers/jobs/10637834) · Amazon · *senior (Senior)*
+- [Buying and Supplier Manager II, Robotics Supply Chain - Procurement](https://www.amazon.jobs/careers/jobs/10637298) · Amazon · *senior (Manager)*
+- [HR Partner, Human Resources, AMZL](https://www.amazon.jobs/careers/jobs/10637833) · Amazon · *not tech (Partner)*
+- [Account Manager I, Hub Delivery](https://www.amazon.jobs/careers/jobs/10637831) · Amazon · *senior (Manager)*
+- [Brand Designer - Instagram New York, NY ⋅ San Francisco, CA Design & User Experience Design](https://www.metacareers.com/profile/job_details/1518856123503740) · Meta · *not engineering (Brand)*
+- [Originations Specialist (OMS)](https://sofi.com/careers/job/8243875003?gh_jid=8243875003) · SoFi · FL-Jacksonville · *not engineering (Specialist)*
+- [Relationship Banker - Tacoma Narrows Branch - Tacoma, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819839) · JPMorgan Chase · Tacoma, WA, United States · *not engineering (Banker)*
+- [Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits](https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391) · Datadog · New York, New York, USA · *senior (Manager)*
+- [Sr. Staff Software Engineer, Client Backend - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1) · Salesforce · 3 Locations · *senior (Sr)*
+- [Content Editor, CS4 (Customer Service Stores Solutions) Content](https://www.amazon.jobs/careers/jobs/10637819) · Amazon · *not engineering (Content)*
+- [Branch Operations Lead - (New Build) Goodman Rd. - Olive Branch, MS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819840) · JPMorgan Chase · Olive Branch, MS, United States · *senior (Lead)*
+- [PT (20 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819853) · JPMorgan Chase · Olive Branch, MS, United States · *not engineering (Associate Banker)*
+- [Software Embedded Manager, Annapurna Labs](https://www.amazon.jobs/careers/jobs/10637818) · Amazon · *senior (Manager)*
+- [EHS Specialist, ORD4 WHS](https://www.amazon.jobs/careers/jobs/10637811) · Amazon · *not engineering (Specialist)*
+- [Manager, Machine Learning Engineering](https://paypal.eightfold.ai/careers/job/274924266782) · PayPal · *senior (Manager)*
+- [Global Banking & Markets – Dallas - Senior Associate, Project Management – 10329876 Dallas · United States · Senior Associate](https://higher.gs.com/roles/192266) · Goldman Sachs · *senior (Senior)*
+- [Customer Success Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813007) · JPMorgan Chase · Brooklyn, NY, United States · *not tech (Customer Success)*
+- [PT (30 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819862) · JPMorgan Chase · Olive Branch, MS, United States · *not engineering (Associate Banker)*
+- [PT (30 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819865) · JPMorgan Chase · Olive Branch, MS, United States · *not engineering (Associate Banker)*
+- [HR Partner - Chargé(e) de RH F/H (CDD), PXT team](https://www.amazon.jobs/careers/jobs/10637806) · Amazon · *not tech (Partner)*
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10637805) · Amazon · *not engineering (Specialist)*
+- [Engineering Operations Technician, AWS DC Ops](https://www.amazon.jobs/careers/jobs/10637803) · Amazon · *not tech (Technician)*
+- [Clearable Engineering Operations Technician, AWS DC Ops](https://www.amazon.jobs/careers/jobs/10637802) · Amazon · *not tech (Technician)*
+- [Technical Program Manager III, Supply Chain](https://www.amazon.jobs/careers/jobs/10637800) · Amazon · *senior (Manager)*
+- [Strategic Cost Manager, Infrastructure Data Centers Denver, CO ⋅ Bellevue, WA ⋅ Austin, TX ⋅ Reston, VA ⋅ Menlo Park, CA ⋅ +3 more Data Center Data Center Operations Finance Operations](https://www.metacareers.com/profile/job_details/1435584105043784) · Meta · *senior (Manager)*
+- [Digital Enablement Product Delivery Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819500) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Director)*
+- [Senior Partner Marketing Manager](https://careers.datadoghq.com/detail/8507283/?gh_jid=8507283) · Datadog · New York, New York, USA · *senior (Senior)*
+- [AHS Sr. Specialist - English & German, Account Health Support](https://www.amazon.jobs/careers/jobs/10637798) · Amazon · *senior (Sr)*
+- [Data Center Technician, ADC InfraOps DCO Tech](https://www.amazon.jobs/careers/jobs/10637791) · Amazon · *not tech (Technician)*
+- [AI/ML Engineer - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Senior)*
+- [Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) · JPMorgan Chase · Jersey City, NJ, United States · *senior (Senior)*
+- [Personalization Product Manager - Machine Learning Platform - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819796) · JPMorgan Chase · New York, NY, United States · *senior (Manager)*
+- [Network Planning Manager, Topology & NW Strategy](https://www.amazon.jobs/careers/jobs/10637782) · Amazon · *senior (Manager)*
+- [Manager/in für Arbeitssicherheit](https://www.amazon.jobs/careers/jobs/10637781) · Amazon · *senior (Manager)*
+- [Graduate Engineering Manager](https://www.amazon.jobs/careers/jobs/10637776) · Amazon · *senior (Manager)*
+- [Graduate Engineering Manager](https://www.amazon.jobs/careers/jobs/10637772) · Amazon · *senior (Manager)*
+- [Graduate Engineering Manager](https://www.amazon.jobs/careers/jobs/10637771) · Amazon · *senior (Manager)*
+- [Graduate Engineering Manager](https://www.amazon.jobs/careers/jobs/10637768) · Amazon · *senior (Manager)*
+- [Graduate Engineering Manager](https://www.amazon.jobs/careers/jobs/10637767) · Amazon · *senior (Manager)*
+- [Operations Supervisor](https://www.amazon.jobs/careers/jobs/10637763) · Amazon · *not engineering (Operations)*
+- [Senior Program Manager, NA Launch and Expansion](https://www.amazon.jobs/careers/jobs/10637761) · Amazon · *senior (Senior)*
+- [Ecommerce Operation Leader, APB Global Sourcing Business Management Service](https://www.amazon.jobs/careers/jobs/10637760) · Amazon · *senior (Leader)*
+- [Graphic Designer Intern - Taiwan, Global Operations — Picasso](https://www.amazon.jobs/careers/jobs/10637758) · Amazon · *internship (Intern)*
+- [Senior Customer Success Specialist, Amazon Connect](https://www.amazon.jobs/careers/jobs/10637757) · Amazon · *senior (Senior)*
+- [Manager II, Operations, Quick Commerce](https://www.amazon.jobs/careers/jobs/10635190) · Amazon · *senior (Manager)*
+- [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/careers/jobs/10637752) · Amazon · *not engineering (Specialist)*
+- [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/careers/jobs/10637713) · Amazon · *not engineering (Consultant)*
+- [Senior Manager, Software Development, Amazon Leo](https://www.amazon.jobs/careers/jobs/10637721) · Amazon · *senior (Senior)*
+- [Senior Manager, Software Development, Amazon Leo](https://www.amazon.jobs/careers/jobs/10637720) · Amazon · *senior (Senior)*
+- [Sr. Risk Manager, Sales Abuse, Sales Abuse Prevention](https://www.amazon.jobs/careers/jobs/10637717) · Amazon · *senior (Sr)*
+- [Controllers-Bengaluru-Senior Analyst-Product Controllers Bengaluru · India · Senior Analyst](https://higher.gs.com/roles/190879) · Goldman Sachs · *senior (Senior)*
+- [Controllers-Bengaluru-Senior Analyst- LEC (Service Ent & Cap Assets Mgmt) Bengaluru · India · Senior Analyst](https://higher.gs.com/roles/190881) · Goldman Sachs · *senior (Senior)*
+- [Indirect Tax Manager, E-Compliance Hub](https://www.amazon.jobs/careers/jobs/10637715) · Amazon · *senior (Manager)*
+- [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/careers/jobs/10637714) · Amazon · *not engineering (Specialist)*
+- [Procurement Executive](https://www.amazon.jobs/careers/jobs/10637702) · Amazon · *not engineering (Procurement)*
+- [Sr Seller Consultant, CN2BR NSR Team](https://www.amazon.jobs/careers/jobs/10637705) · Amazon · *senior (Sr)*
+- [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/careers/jobs/10637700) · Amazon · *not engineering (Specialist)*
+- [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/careers/jobs/10637701) · Amazon · *not engineering (Specialist)*
+- [Training Specialist, Last Mile - Training Team](https://www.amazon.jobs/careers/jobs/10637699) · Amazon · *not engineering (Specialist)*
+- [Transportation Specialist - Transportation, NOC Outbound](https://www.amazon.jobs/careers/jobs/10637697) · Amazon · *not engineering (Specialist)*
+- [Asset & Wealth Management - PWM Data Aggregation - Senior Analyst - Hyderabad Hyderabad · India · Senior Analyst](https://higher.gs.com/roles/191957) · Goldman Sachs · *senior (Senior)*
+- [2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231) · JPMorgan Chase · New York, NY, United States · *not tech (Investment Banking)*
+- [2028 Global Investment Banking Summer Analyst Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816694) · JPMorgan Chase · New York, NY, United States; Boston, MA, United States; Chicago, IL, United States; Houston, TX, United States; Dallas, TX, United States; San Francisco, CA, United States; Los Angeles, CA, United States · *internship (Summer Analyst)*
+- [Associate Relationship Banker - Ohio City - Cleveland, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817874) · JPMorgan Chase · Cleveland, OH, United States · *not engineering (Banker)*
+- [Associate Relationship Banker - Cedar Fairmount - Cleveland Heights, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817877) · JPMorgan Chase · Cleveland Heights, OH, United States · *not engineering (Banker)*
+- [Cybersecurity AI/ML Lead - Data Scientist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819558) · JPMorgan Chase · Mc Lean, VA, United States; Wilmington, DE, United States · *senior (Lead)*
+- [Head of Commercial Operations](https://job-boards.greenhouse.io/scaleai/jobs/4766925005) · Scale AI · San Francisco, CA · *senior (Head of)*
+- [Sr Developer Tools Product Designer, Human Interface Design - PA&T](https://jobs.apple.com/en-us/details/200701863-0836/sr-developer-tools-product-designer-human-interface-design-pa-t?team=SFTWR) · Apple · *senior (Sr)*
+- [Site WHS Coordinator / サイトWHSコーディネーター , Workplace Health and Safety (WHS), Workplace Health and Safety (WHS)](https://www.amazon.jobs/careers/jobs/10637683) · Amazon · *not engineering (Coordinator)*
+- [Program Manager I, Last Mile Analytics & Quality (LMAQ)](https://www.amazon.jobs/careers/jobs/10637674) · Amazon · *senior (Manager)*
+- [Part Time (20 Hours) Associate Banker, Amherst, NY - North Amherst Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819649) · JPMorgan Chase · Amherst, NY, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Irvine, CA - Woodbridge Village, Bilingual Mandarin Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819682) · JPMorgan Chase · Irvine, CA, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Beaumont, CA - Beaumont Highland Springs Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819700) · JPMorgan Chase · Beaumont, CA, United States · *not engineering (Associate Banker)*
+- [Part Time (30 hours) Associate Banker, City of Industry, CA - Hacienda Heights Branch, Bilingual Mandarin Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819803) · JPMorgan Chase · City of Industry, CA, United States · *not engineering (Associate Banker)*
+- [Part Time (20 hours) Associate Banker, Visalia, CA - Akers Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819863) · JPMorgan Chase · Visalia, CA, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hours) Associate Banker, Newington, CT - Newington Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819885) · JPMorgan Chase · Newington, CT, United States · *not engineering (Associate Banker)*
+- [Technical Area Manager, re:Cycle Reverse Logistics](https://www.amazon.jobs/careers/jobs/10637672) · Amazon · *senior (Manager)*
+- [Technical Area Manager, re:Cycle Reverse Logistics](https://www.amazon.jobs/careers/jobs/10637671) · Amazon · *senior (Manager)*
+- [Sr. Supply Chain Manager, Electrical Assemblies](https://www.amazon.jobs/careers/jobs/10637670) · Amazon · *senior (Sr)*
+- [Data Center Operations Program Technician - People with Disability (PwD), ICN](https://www.amazon.jobs/careers/jobs/10637665) · Amazon · *not tech (Technician)*
+- [Senior People Team Business Partner](https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152) · Cloudflare · Hybrid · *senior (Senior)*
+- [Research Scientist Intern, TPU(PhD) Menlo Park, CA AI Research Artificial Intelligence](https://www.metacareers.com/profile/job_details/2690374264750493) · Meta · *internship (Intern)*
+
+## 2026-12-27
+
+- [EHS Specialist](https://www.amazon.jobs/careers/jobs/10637664) · Amazon · *not engineering (Specialist)*
+- [Sr Staff Product Manager - Credit Ecosystem](https://jobs.intuit.com/job/charlotte/sr-staff-product-manager-credit-ecosystem/27595/105134583552) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Sr)*
+- [Senior Staff Product Manager, Credit Karma App Platform](https://jobs.intuit.com/job/charlotte/senior-staff-product-manager-credit-karma-app-platform/27595/105134583536) · Intuit (TurboTax / QuickBooks) · Multiple Locations · *senior (Senior)*
+- [CMMS/EAM Software & Training Consultant](https://cdg.bamboohr.com/careers/94) · MVP One (via speedyapply New Grad SWE) · Chicago, IL · *old (posted 2026-12-18)*
+- [Associate Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740646) · World Class Industries (via speedyapply New Grad SWE) · Hiawatha, IA · *old (posted 2026-12-18)*
+- [Software Design Engineer - On-Site Shakopee - MN](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656) · KEB America (via speedyapply New Grad SWE) · Shakopee, MN · *old (posted 2026-12-16)*
+- [Full Stack Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2b2a5668-937b-44ec-a477-89cd0fc7bb42&jobId=530798) · We Are 626 (via speedyapply New Grad SWE) · Boca Raton, FL · *old (posted 2026-12-16)*
+- [Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733198) · St. Luke's Cataract (via speedyapply New Grad SWE) · Tarpon Springs, FL · *old (posted 2026-12-15)*
+- [Developer](https://ats.rippling.com/grit-marketing/jobs/884e47ee-aa19-46db-96f6-0e269e23eb73) · Grit Marketing (via speedyapply New Grad SWE) · Lindon, UT · *old (posted 2026-11-13)*
+- [Junior Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019) · Philadelphia Corporation for Aging (via speedyapply New Grad SWE) · Philadelphia, PA · *old (posted 2026-10-17)*
+- [DIADS Novice Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528) · Avarint (via speedyapply New Grad SWE) · Buffalo, NY · *old (posted 2026-09-28)*
+- [Software Engineer I - Full Stack](https://midtown-home-improvements.breezy.hr/p/824adfc228b2-software-engineer-i-full-stack) · Midtown Home Improvements (via speedyapply New Grad SWE) · Wentzville, MO · *old (posted 2026-09-26)*
+- [Software Development Engineer - New Grad / Entry Level](https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc) · Qumulo (via speedyapply New Grad SWE) · Seattle, WA · *old (posted 2026-09-22)*
+- [Applications Developer](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10) · RTC (via speedyapply New Grad SWE) · Rolling Meadows, IL · *old (posted 2026-09-19)*
+- [Full Stack Developer I/II](https://specteraerospace.bamboohr.com/careers/152) · Specter Aerospace (via speedyapply New Grad SWE) · Boston, MA · *old (posted 2026-09-18)*
+- [Junior Algorithm Developer](https://jobs.jobvite.com/altamiracorps/job/oOgKAfw8) · Altamira Technologies (via speedyapply New Grad SWE) · Warrenton, VA +1 · *old (posted 2026-09-02)*
+- [Analyst/Associate - Investor Relations Sales Support - AI & Analytics](https://baincapital.wd1.myworkdayjobs.com/en-US/external_private/job/Boston/Analyst-Associate--Investor-Relations-Sales-Support--AI---Analytics-_REQ_108358-3) · Bain Capital (via speedyapply New Grad AI) · Boston, MA · *not tech (Sales)*
+- [Manufacturing Data Analyst - ARG Assembly Dept](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&jobId=598344) · Fuyao Glass America (via speedyapply New Grad AI) · Moraine, OH · *not engineering (Assembly)*
+- [AI Transformation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744507) · Helwig Carbon Products (via speedyapply New Grad AI) · USA · *old (posted 2026-12-18)*
+- [Paid Media Specialist - AI Platform](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742762) · ROR Partners (via speedyapply New Grad AI) · USA · *old (posted 2026-12-18)*
+- [Manufacturing Data Analyst - ARG Lamination Dept](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&jobId=599529) · Fuyao Glass America (via speedyapply New Grad AI) · Moraine, OH · *old (posted 2026-12-16)*
+- [Quant analytics associate - Wealth Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805684) · JPMorgan Chase (via speedyapply New Grad AI) · Plano, TX +1 · *old (posted 2026-12-10)*
+- [Data Analyst](https://ats.rippling.com/yieldstreet/jobs/e4f5009c-686a-4793-8907-91899e71732b) · Willow Wealth (via speedyapply New Grad AI) · New York City, NY · *old (posted 2026-12-10)*
+- [SAP Master Data Analyst](https://recruiting.ultipro.com/ref1001rbus/JobBoard/9dc59b6d-6dab-454e-883b-4c8c6d36d52d/OpportunityDetail?opportunityId=699ba8b6-dc6b-4747-9f14-771032e1a4c6) · Refresco (via speedyapply New Grad AI) · Tampa, FL · *old (posted 2026-12-09)*
+- [Quantitative Research - Wholesale Credit Risk - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802731) · JPMorgan Chase (via speedyapply New Grad AI) · Plano, TX · *old (posted 2026-12-08)*
+- [AI Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711908) · Depatie Fluid Power (via speedyapply New Grad AI) · Portage, MI · *old (posted 2026-12-05)*
+- [Data Analyst I](https://gupta.bamboohr.com/careers/211) · Gupta Media (via speedyapply New Grad AI) · Boston, MA · *old (posted 2026-11-18)*
+- [Data Scientist - PhD required - onsite Dallas - TX](https://recruiting.ultipro.com/wel1008wllt/JobBoard/30969ce4-3b7e-40a6-b86c-34d3616fe0ed/OpportunityDetail?opportunityId=f24fa738-9432-4025-b180-a74d39811565) · Welltower (via speedyapply New Grad AI) · Dallas, TX · *old (posted 2026-11-07)*
+- [Research Scientist](https://apply.workable.com/accuscansciences/j/B479918606/) · AccuScan Sciences (via speedyapply New Grad AI) · Milpitas, CA · *old (posted 2026-11-05)*
+- [Reporting & Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0fc500d9-eb90-4ef9-b3f8-e76654dcbd9e&jobId=967767) · Paul Logistics (via speedyapply New Grad AI) · Tulsa, OK · *old (posted 2026-10-31)*
+- [Manufacturing Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&jobId=594964) · Fuyao Glass America (via speedyapply New Grad AI) · Moraine, OH · *old (posted 2026-10-09)*
+- [Business Data Analyst](https://ats.rippling.com/aptnexus/jobs/93507859-bdba-4db5-8751-1fb321080dbc) · APTNEXUS (via speedyapply New Grad AI) · Washington, DC · *old (posted 2026-10-08)*
+- [Senior Corporate Counsel, AWS Legal](https://www.amazon.jobs/careers/jobs/10637653) · Amazon · *senior (Senior)*
+- [Sr Product Marketing Manager, 3P Measurement, Amazon Ads India](https://www.amazon.jobs/careers/jobs/10637652) · Amazon · *senior (Sr)*
+- [Team Lead](https://www.amazon.jobs/careers/jobs/10637651) · Amazon · *senior (Lead)*
+- [Channel Relationship Manager](https://www.amazon.jobs/careers/jobs/10637650) · Amazon · *senior (Manager)*
+- [Asset & Wealth Management, Marketing, Digital Experience Designer, Associate - New York - 2027 New York · United States · Associate](https://higher.gs.com/roles/180433) · Goldman Sachs · *not engineering (Wealth)*
+- [Sr. Cloud Technical Account Manager - Financial Services, ES - SI - Financial Services](https://www.amazon.jobs/careers/jobs/10591099) · Amazon · *senior (Sr)*
+- [Strategic Projects Lead, Engineering / Design / Architecture Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767076005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Strategic Projects Lead, Finance Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767072005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Strategic Projects Lead, Legal Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767070005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Strategic Projects Lead, Scientific Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767074005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Strategic Projects Lead, Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767068005) · Scale AI · San Francisco, CA; New York, NY · *senior (Lead)*
+- [Lead Software Engineer - Full Stack/Java/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793824) · JPMorgan Chase · Palo Alto, CA, United States · *senior (Lead)*
+- [Lead Software Engineer- Java Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796738) · JPMorgan Chase · Houston, TX, United States · *senior (Lead)*
+- [Branch Operations Lead - Garland Rockwall Market - Garland, TX.](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798573) · JPMorgan Chase · Garland, TX, United States · *senior (Lead)*
+- [Senior Product Delivery Associate - AI Foundations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798630) · JPMorgan Chase · Columbus, OH, United States · *senior (Senior)*
+- [Relationship Banker-Woodland Hills (Humble, TX Area) Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810278) · JPMorgan Chase · Humble, TX, United States · *not engineering (Banker)*
+- [Branch Manager - 19th St and Fritts Blvd (New Build) - Moore, OK](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812026) · JPMorgan Chase · Moore, OK, United States · *senior (Manager)*
+- [Sales Support Associate II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812270) · JPMorgan Chase · New York, NY, United States · *not tech (Sales)*
+- [Transactions Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812474) · JPMorgan Chase · Westerville, OH, United States · *not engineering (Specialist)*
+- [Private Client Banker- Southbelt Branch-Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813033) · JPMorgan Chase · Houston, TX, United States · *not engineering (Banker)*
+- [Relationship Banker-Southbelt Branch-Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813039) · JPMorgan Chase · Houston, TX, United States · *not engineering (Banker)*
+- [Senior Lead Cybersecurity Architect](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815010) · JPMorgan Chase · Plano, TX, United States · *senior (Senior)*
+- [Relationship Banker - Long Beach Market - Long Beach CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815362) · JPMorgan Chase · Long Beach, CA, United States; Buena Park, CA, United States · *not engineering (Banker)*
+- [Relationship Banker - Holly Springs Town Center - Holly Springs, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816243) · JPMorgan Chase · Holly Springs, NC, United States · *not engineering (Banker)*
+- [Relationship Banker - Raleigh Durham West Area - Durham, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816729) · JPMorgan Chase · Durham, NC, United States · *not engineering (Banker)*
+- [Associate Relationship Banker - Hermitage Hills - Hermitage, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816783) · JPMorgan Chase · Hermitage, TN, United States · *not engineering (Banker)*
+- [Private Client Banker - Parkwood Branch-Friendswood, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817067) · JPMorgan Chase · Friendswood, TX, United States · *not engineering (Banker)*
+- [Private Client Banker - La Mirada Mall - La Mirada, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817155) · JPMorgan Chase · La Mirada, CA, United States · *not engineering (Banker)*
+- [Relationship Banker - Longwood Plaza - Longwood, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817449) · JPMorgan Chase · Longwood, FL, United States · *not engineering (Banker)*
+- [Branch Manager - Austin Northwest Market - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817715) · JPMorgan Chase · Austin, TX, United States · *senior (Manager)*
+- [Private Client Banker - South Blvd - Charlotte, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818319) · JPMorgan Chase · Charlotte, NC, United States · *not engineering (Banker)*
+- [Branch Operations Lead - Charlotte Southpark - Charlotte, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818337) · JPMorgan Chase · Charlotte, NC, United States · *senior (Lead)*
+- [Branch Operations Lead - Berry Farms Branch - Franklin, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818754) · JPMorgan Chase · Franklin, TN, United States · *senior (Lead)*
+- [Personalization Experience & Strategy Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818849) · JPMorgan Chase · OH, United States; Plano, TX, United States; New York, NY, United States · *senior (Lead)*
+- [Relationship Banker - Greer Branch - Taylors, SC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818873) · JPMorgan Chase · Taylors, SC, United States · *not engineering (Banker)*
+- [Associate Relationship Banker - Firestone - Firestone, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818927) · JPMorgan Chase · Firestone, CO, United States · *not engineering (Banker)*
+- [Private Client Banker - Anaheim Hills - Anaheim, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818941) · JPMorgan Chase · Anaheim, CA, United States · *not engineering (Banker)*
+- [Branch Manager - Foothill Blvd Branch -Rialto, CA- Bilingual Spanish Speaking Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818945) · JPMorgan Chase · Rialto, CA, United States · *senior (Manager)*
+- [Embedded Finance Senior Business Development Associate - Payments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819080) · JPMorgan Chase · New York, NY, United States · *senior (Senior)*
+- [Lead Technical Program Manager - Infrastructure Platform Foundational Services](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819082) · JPMorgan Chase · Plano, TX, United States · *senior (Lead)*
+- [Relationship Banker - Manhattan Beach Village - Manhattan Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819298) · JPMorgan Chase · Manhattan Beach, CA, United States · *not engineering (Banker)*
+- [Home Lending Manager- Louisville, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819303) · JPMorgan Chase · Louisville, KY, United States · *senior (Manager)*
+- [Branch Manager - Southeast Market - Pearland, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819621) · JPMorgan Chase · Pearland, TX, United States · *senior (Manager)*
+- [Branch Operations Lead - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819677) · JPMorgan Chase · Clementon, NJ, United States · *senior (Lead)*
+- [Part Time (30 Hrs) Associate Banker - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819679) · JPMorgan Chase · Clementon, NJ, United States · *not engineering (Associate Banker)*
+- [Part Time (30 Hrs) Associate Banker - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819680) · JPMorgan Chase · Clementon, NJ, United States · *not engineering (Associate Banker)*
+- [Branch Manager - Newport Beach Market - Newport Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819691) · JPMorgan Chase · Newport Beach, CA, United States · *senior (Manager)*
+- [Relationship Banker - Shadowridge Branch - Vista, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819697) · JPMorgan Chase · Vista, CA, United States · *not engineering (Banker)*
+- [Relationship Banker-FM 1463 and Spring Green Branch- Katy ,TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819711) · JPMorgan Chase · Katy, TX, United States · *not engineering (Banker)*
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819775) · JPMorgan Chase · New York, NY, United States · *senior (Manager)*
+- [Private Client Banker- Kingwood Branch- Kingwood ,TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819875) · JPMorgan Chase · Kingwood, TX, United States · *not engineering (Banker)*
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819880) · JPMorgan Chase · Wellington, FL, United States · *senior (Manager)*
+- [Private Client Banker - State and Mulford Branch - Rockford, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819907) · JPMorgan Chase · Rockford, IL, United States · *not engineering (Banker)*
+- [Private Client Banker - Clark and Addison Branch - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819908) · JPMorgan Chase · Chicago, IL, United States · *not engineering (Banker)*
+- [Private Client Banker- Kingwood Branch- Kingwood TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819909) · JPMorgan Chase · Kingwood, TX, United States · *not engineering (Banker)*
+- [Digital Asset Intelligence Operations Manager - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913) · JPMorgan Chase · San Antonio, TX, United States; Newark, DE, United States; Columbus, OH, United States; Brooklyn, NY, United States · *senior (Manager)*
+- [Relationship Banker - Raleigh Austin Peay Branch - Memphis, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819953) · JPMorgan Chase · Memphis, TN, United States · *not engineering (Banker)*
+- [Sanctions Lead - Global Financial Crimes Compliance - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820001) · JPMorgan Chase · Newark, DE, United States · *senior (Lead)*
+- [Mapper 1](https://www.governmentjobs.com/careers/baldwincountyal/jobs/5576179-0) · Baldwin County (via SimplifyJobs New Grad) · Bay Minette, AL · *old (posted 2026-12-10)*
+- [Associate Integration Developer](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) · RealCold (via SimplifyJobs New Grad) · Polk City, FL · *old (posted 2026-11-02)*
+- [Digital Data Technician](https://www.governmentjobs.com/careers/columbiasc/jobs/5474941-0) · City of Columbia (via SimplifyJobs New Grad) · Columbia, SC · *not tech (Technician)*
+
+## 2026-12-26
+
+- [Data Center Technician](https://www.amazon.jobs/careers/jobs/10632148) · Amazon · *not tech (Technician)*
+- [GIS Technician](https://www.paycomonline.net/v4/ats/web.php/portal/345479c1b33987c13e5badc16ed76d20/jobs/361358) · Matador Resources (via SimplifyJobs New Grad) · Dallas, TX · *not tech (Technician)*
+- [Article Control Specialist](https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de) · Würth Industry USA (via SimplifyJobs New Grad) · Bondurant, IA; Greenwood, IN; Sanford, FL; Brooklyn Park, MN; Roanoke, VA; Gainesville, GA · *not engineering (Specialist)*
+- [Senior Solutions Architect - Integrations](https://www.amazon.jobs/careers/jobs/10632684) · Amazon · *senior (Senior)*
+- [Transportation Specialist, EU Fleet](https://www.amazon.jobs/careers/jobs/10628174) · Amazon · *not engineering (Specialist)*
+- [Associate Analyst - Operations Performance & Analytics](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108) · United Airlines (via SimplifyJobs New Grad) · Chicago, IL · *not engineering (Operations)*
+- [Student Marketing Analyst](https://asuep.wd5.myworkdayjobs.com/skysonginnovations/job/Scottsdale-AZ/Student-Marketing-Analyst_R1615) · Skysong Innovations (via SimplifyJobs New Grad) · Scottsdale, AZ · *not engineering (Marketing)*
+- [HCBS Data Analyst](https://www.governmentjobs.com/careers/wyoming/jobs/5545958-0) · State of Wyoming (via SimplifyJobs New Grad) · Cheyenne, WY · *old (posted 2026-11-10)*
+- [Records and Data Analyst](https://www.governmentjobs.com/careers/wyoming/jobs/5559409-0) · State of Wyoming (via SimplifyJobs New Grad) · Cheyenne, WY · *old (posted 2026-11-24)*
+- [Junior Data Analyst](https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836) · Booyah (via SimplifyJobs New Grad) · Denver, CO · *old (posted 2026-12-10)*
+- [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) · Anthropic · San Francisco, CA \| New York City, NY · *senior (Manager)*
+- [Associate Analytics Engineer](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Junior-Data-Engineer_R0200100) · Greystar Worldwide (via SimplifyJobs New Grad) · Dallas, TX; Chicago, IL; Charlotte, NC; Charleston, SC; Atlanta, GA; Michigan · *old (posted 2026-11-12)*
+- [Automation Developer](https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply) · Beemac Logistics (via SimplifyJobs New Grad) · Beaver, PA · *old (posted 2026-12-17)*
+- [Junior Software Developer - Research and Development](https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply) · Maverick Power (via SimplifyJobs New Grad) · Plano, TX · *old (posted 2026-11-04)*
+- [PIMS Specialist](https://vertexeducation.wd1.myworkdayjobs.com/vertexcareers/job/Glenside-PA/PIMS-Specialist_R12770) · Vertex Education (via SimplifyJobs New Grad) · Glenside, PA · *not engineering (Specialist)*
+- [Geographic Information System Specialist 1](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0) · Baltimore County (via SimplifyJobs New Grad) · Towson, MD · *not engineering (Specialist)*
+- [Pricing Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195f28e86970a5a&id=8a78879ea2397f4701a25c2d39b044ef) · GSMS (via SimplifyJobs New Grad) · Camarillo, CA · *not engineering (Pricing)*
+- [IT Web Developer and Support Specialist](https://www.governmentjobs.com/careers/sc/jobs/5558464-0) · State of South Carolina (via SimplifyJobs New Grad) · South Carolina · *old (posted 2026-11-23)*
+- [Junior Autonomy and Applied AI Software Engineer](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464) · Red Cat Holdings (via SimplifyJobs New Grad) · Fort Pierce, FL · *old (posted 2026-12-16)*
+- [Education Research Analyst 1](https://www.governmentjobs.com/careers/louisiana/jobs/5578192-0) · State of Louisiana (via SimplifyJobs New Grad) · Baton Rouge, LA · *old (posted 2026-12-16)*
